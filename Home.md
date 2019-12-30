@@ -4,7 +4,7 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation im i
 
 ***Windgeschwindigkeit über 30km/h --> fahre Markise ein***    
   
->### Bisher werden unterstüzt:
+### Bisher werden unterstüzt:
 * Innentemperatur
 * Aussentemperatur
 * Taupunkt
