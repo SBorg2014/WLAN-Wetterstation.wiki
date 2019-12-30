@@ -21,5 +21,7 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation im i
 * Regenmenge Woche
 * Regenmenge Monat
 * Sonnenstrahlung
-* UV_Index
+* UV Index
 * Zeitpunkt der Messung (UTC)
+
+[weiter zur Installation](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation)
