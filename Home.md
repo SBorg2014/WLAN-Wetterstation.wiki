@@ -21,14 +21,14 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation im i
 * Regenmenge Woche
 * Regenmenge Monat
 * Sonnenstrahlung
-* UV_Index
+* UV-Index
 * Zeitpunkt der Messung (UTC)
 
 ### Einstellungen in der WS VIEW App 
 
 Um die Daten der WLAN-Wetterstation einlesen zu können, sind in der App einige Einstellungen vorzunehmen. Dies kann entweder bei der Erstinstallation oder auch später erfolgen (In den App-Einstellungen unter "Device List"). Aktuelle Version der App erforderlich, damit "customized server" überhaupt erst erscheint (am Ende der möglichen Wetterdienste). 
 
-![Relevante Einstellungen in WS View](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/WS_View_Config_Felder.png)
+![Relevante Einstellungen in WS View](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/WS_View_Config_Felder.png)
 
 1) Customized Server: muss eingeschaltet sein (Enable)
 2) Protocol type same as: Wunderground auswählen
