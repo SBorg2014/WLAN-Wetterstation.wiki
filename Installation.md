@@ -28,6 +28,15 @@ Um die Daten der WLAN-Wetterstation einlesen zu können, sind in der App einige 
 ### Vorbereitung zur Installation
 Zuerst laden wir uns das kpl. Package von GitHub herunter: auf der Hauptseite des Projektes **Clone or Download** --> __Download ZIP__
 
+
+### Benötigte Adapter
+
+Um WLAN-Wetterstation verwenden zu können ist der Simple RESTful API Adapter zu installieren (Im ioBroker links auf "Adapter" und in Suchfeld "Filter" "simple" eingeben, den Adapter auswählen und unter "Installieren" auf das PLUS-Symbol klicken). Nach der Installation des Adapters sind keine weiteren Einstellungen nötig, zu **notieren** ist allerdings die Portnummer des Adapters. Dazu links auf "Instanzen" und den simple-api.x (x steht für eine Zahl meist 0, je nach Anzahl der Instanzen) mit einem Klick auf den Gabelschlüssel öffnen. Hieraus kann der Port entnommen werden (meist 8087). Dieser Port wird in der Datei wetterstation.conf benötigt.
+
+### Benötigte Packages
+
+Das Vorhandensein der Funktion "bc" ist notwendig, ist diese Funktion nicht installiert muss sie mit root-Rechten installiert werden. Dazu "sudo apt-get install -y bc" (sofern aktuell keine root-Rechte des Users vorliegen) ausführen.
+
 @work...
  ```
  Install: bc (apt install -y bc)<br>
