@@ -6,8 +6,27 @@ Die Installation bedarf zwar etwas Aufwand, stellt aber selbst für Ungeübte ke
 - ein Netzwerk (Device -- Windows-PC -- WLAN-Wetterstation)
 - zumindest temporär einen Internetzugang
 - einen Terminal-Client zum verbinden Windows-PC <--> Linux-Device wie bspw. *Putty* oä.
+- eine WLAN fähige Wetterstation die ihre Daten im "Wunderground"-Format sendet
 
 Das Linux-Device kann z.B. der ioBroker-Server selbst sein (solange er unter Linux läuft), ein Raspberry PI, ein x-beliebiger Linux-Rechner usw. Wenn wir die Daten durchgängig haben möchten, muss er eben nur 24/7* laufen. Die Hardwareausstattung des Systems ist dabei nicht entscheidend. Es wird bei der Abarbeitung nur kurzfristig etwas CPU-Leistung und Arbeitsspeicher gefordert, diese sind aber minimal und nur extrem kurz. Keine Sorge, ein Uralt-PI ist dafür mehr als überdimensioniert, selbst wenn er gleichzeitig noch andere Dinge verrichten soll.
+
+### Einstellungen in der WS VIEW App 
+
+Um die Daten der WLAN-Wetterstation einlesen zu können, sind in der App einige Einstellungen vorzunehmen. Dies kann entweder bei der Erstinstallation oder auch später erfolgen (In den App-Einstellungen unter "Device List"). Aktuelle Version der App erforderlich, damit "customized server" überhaupt erst erscheint (am Ende der möglichen Wetterdienste). 
+
+![Relevante Einstellungen in WS View](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/WS_View_Config_Felder.png)
+
+1) Customized Server: muss eingeschaltet sein (Enable)
+2) Protocol type same as: Wunderground auswählen
+3) Server IP/Hostname: IP-Adresse des Rechners der die Daten verarbeiten soll (im Format xxx.xxx.xxx.xxx), dorthin werden die Daten gesendet
+4) Path: wird wie angegeben belassen
+5) Station ID: Name der Wetterstation, wird derzeit nicht benötigt, kann jedoch beliebig eingegeben werden
+6) Station Key: Passwort der Wetterstation, wird derzeit nicht benötigt, kann jedoch beliebig eingegeben werden
+7) Port: Die Portnummer ist innerhalb des zulässigen Bereichs beliebig wählbar, wird später in der Datei _wetterstation.conf_ benötigt (_**WS_PORT**_)
+8) Upload interval: zeitliche Schrittweite der Datensendung, wird ebenso in der Datei _wetterstation.conf_ benötigt (_**WS_POLL**_)
+
+### Vorbereitung zur Installation
+Zuerst laden wir uns das kpl. Package von GitHub herunter: auf der Hauptseite des Projektes **Clone or Download** --> __Download ZIP__
 
 @work...
  ```
