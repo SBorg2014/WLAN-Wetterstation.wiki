@@ -21,7 +21,7 @@ Um die Daten der WLAN-Wetterstation einlesen zu können, sind in der App einige 
 
 1) Customized Server: muss eingeschaltet sein (Enable)
 2) Protocol type same as: Wunderground auswählen
-3) Server IP/Hostname: IP-Adresse des Rechners der die Daten verarbeiten soll (im Format xxx.xxx.xxx.xxx), dorthin werden die Daten gesendet. Wird später in der Datei _wetterstation.conf_ benötigt (_**IPP Teil1 vor ":"*_)
+3) Server IP/Hostname: IP-Adresse des Rechners der die Daten verarbeiten soll (im Format xxx.xxx.xxx.xxx), dorthin werden die Daten gesendet. Wird später in der Datei _wetterstation.conf_ benötigt (_**IPP Teil1 vor ":"**_)
 4) Path: wird wie angegeben belassen
 5) Station ID: Name der Wetterstation, wird derzeit nicht benötigt, kann jedoch beliebig eingegeben werden
 6) Station Key: Passwort der Wetterstation, wird derzeit nicht benötigt, kann jedoch beliebig eingegeben werden
@@ -34,7 +34,7 @@ Zuerst laden wir uns das kpl. Package von GitHub herunter: auf der Hauptseite de
 
 **Benötigte Adapter**
 
-Um WLAN-Wetterstation verwenden zu können ist der **Simple RESTful API** Adapter zu installieren (Im ioBroker links auf "Adapter" und in Suchfeld "Filter" "simple" eingeben, den Adapter auswählen und unter "Installieren" auf das PLUS-Symbol klicken). Nach der Installation des Adapters sind keine weiteren Einstellungen nötig, zu **notieren** ist allerdings die Portnummer des Adapters. Dazu links auf "Instanzen" und den simple-api.x (x steht für eine Zahl meist 0, je nach Anzahl der Instanzen) mit einem Klick auf den Gabelschlüssel öffnen. Hieraus kann der Port entnommen werden (meist 8087). Dieser Port wird in der Datei _wetterstation.conf_ benötigt (_**IPP Teil2 nach ":"*_).
+Um WLAN-Wetterstation verwenden zu können ist der **Simple RESTful API** Adapter zu installieren (Im ioBroker links auf "Adapter" und in Suchfeld "Filter" "simple" eingeben, den Adapter auswählen und unter "Installieren" auf das PLUS-Symbol klicken). Nach der Installation des Adapters sind keine weiteren Einstellungen nötig, zu **notieren** ist allerdings die Portnummer des Adapters. Dazu links auf "Instanzen" und den simple-api.x (x steht für eine Zahl meist 0, je nach Anzahl der Instanzen) mit einem Klick auf den Gabelschlüssel öffnen. Hieraus kann der Port entnommen werden (meist 8087). Dieser Port wird in der Datei _wetterstation.conf_ benötigt (_**IPP Teil2 nach ":"**_).
 
 **Benötigte Packages**
 
