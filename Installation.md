@@ -5,9 +5,11 @@ Die Installation bedarf zwar etwas Aufwand, stellt aber selbst für Ungeübte ke
 - ein PC zum einrichten (wir nehmen hier mal einen Rechner mit Windows)
 - ein Netzwerk (Device -- Windows-PC -- WLAN-Wetterstation)
 - zumindest temporär einen Internetzugang
-- einen Terminal-Client zum verbinden Windows-PC <--> Linux-Device wie bspw. *Putty* oä.
-- der Einfachheit halber ein Datentransferprogramm wie bspw. WinSCP
-- eine WLAN fähige Wetterstation die ihre Daten im "Wunderground"-Format sendet
+- einen Terminal-Client zum verbinden Windows-PC <--> Linux-Device wie bspw. *Putty** oä.
+- der Einfachheit halber ein Datentransferprogramm wie bspw. WinSCP*
+- eine WLAN fähige Wetterstation die ihre Daten im "Wunderground"-Format sendet  
+
+\* In der Anleitung werden diese beiden Programme nun exemplarisch genannt
 
 Das Linux-Device kann z.B. der ioBroker-Server selbst sein (solange er unter Linux läuft), ein Raspberry PI, ein x-beliebiger Linux-Rechner usw. Wenn wir die Daten durchgängig haben möchten, muss er eben nur 24/7* laufen. Die Hardwareausstattung des Systems ist dabei nicht entscheidend. Es wird bei der Abarbeitung nur kurzfristig etwas CPU-Leistung und Arbeitsspeicher gefordert, diese sind aber minimal und nur extrem kurz. Keine Sorge, ein Uralt-PI ist dafür mehr als überdimensioniert, selbst wenn er gleichzeitig noch andere Dinge verrichten soll.  
 
@@ -34,11 +36,11 @@ Zuerst laden wir uns das kpl. Package von GitHub herunter: auf der Hauptseite de
 
 **Benötigte Adapter**
 
-Um WLAN-Wetterstation verwenden zu können ist der **Simple RESTful API** Adapter zu installieren (Im ioBroker links auf "Adapter" und in Suchfeld "Filter" "simple" eingeben, den Adapter auswählen und unter "Installieren" auf das PLUS-Symbol klicken). Nach der Installation des Adapters sind keine weiteren Einstellungen nötig, zu **notieren** ist allerdings die Portnummer des Adapters. Dazu links auf "Instanzen" und den simple-api.x (x steht für eine Zahl meist 0, je nach Anzahl der Instanzen) mit einem Klick auf den Gabelschlüssel öffnen. Hieraus kann der Port entnommen werden (meist 8087). Dieser Port wird in der Datei _wetterstation.conf_ benötigt.
+Um WLAN-Wetterstation verwenden zu können ist der **Simple RESTful API** Adapter im ioBroker zu installieren (im ioBroker links auf "Adapter" und in Suchfeld "Filter" "simple" eingeben, den Adapter auswählen und unter "Installieren" auf das PLUS-Symbol klicken). Nach der Installation des Adapters sind keine weiteren Einstellungen nötig, zu **notieren** ist allerdings die Portnummer des Adapters. Dazu links auf "Instanzen" und den simple-api.x (x steht für eine Zahl meist 0, je nach Anzahl der Instanzen) mit einem Klick auf den Gabelschlüssel öffnen. Hieraus kann der Port entnommen werden (meist 8087). Dieser Port wird in der Datei _wetterstation.conf_ unter _**IPP**_ benötigt.
 
-**Benötigte Packages**
+**Benötigte Packages für den Linux-Client**
 
-Das Vorhandensein der Funktion "bc" ist notwendig. Ist diese Funktion nicht installiert, muss sie mit root-Rechten installiert werden. Dazu `sudo apt-get install -y bc` (sofern aktuell keine root-Rechte des Users vorliegen) ausführen.
+Das Vorhandensein der Funktion "bc" ist notwendig. Ist diese Funktion nicht installiert, muss sie mit root-Rechten installiert werden. Dazu verbinden wir uns mittels Putty mit dem Linux-Client und führen ein `sudo apt-get install -y bc` (sofern aktuell keine root-Rechte des Users vorliegen) aus.
 
 @work...
  ```
