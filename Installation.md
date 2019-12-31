@@ -1,13 +1,14 @@
 Die Installation bedarf zwar etwas Aufwand, stellt aber selbst für Ungeübte kein unüberwindbares Hindernis dar und sollte binnen kurzer Zeit erledigt sein.
 
 **Voraussetzung:** 
-- ein Device auf dem Linux (welches ist nicht maßgeblich) läuft, auf dem später die Datenaufbereitung erfolgt
+- ein Device auf dem Linux (welches ist nicht maßgeblich) läuft, auf dem später die Datenaufbereitung erfolgt. Im folgenden _Linux-Client_ genannt
 - ein PC zum einrichten (wir nehmen hier mal einen Rechner mit Windows)
 - ein Netzwerk (Device -- Windows-PC -- WLAN-Wetterstation)
 - zumindest temporär einen Internetzugang
-- einen Terminal-Client zum verbinden Windows-PC <--> Linux-Device wie bspw. *Putty* oä.
-- der Einfachheit halber ein Datentransferprogramm wie bspw. WinSCP
-- eine WLAN fähige Wetterstation die ihre Daten im "Wunderground"-Format sendet
+- einen Terminal-Client zum verbinden Windows-PC <--> Linux-Device wie bspw. *Putty** oä.
+- der Einfachheit halber ein Datentransferprogramm wie bspw. WinSCP*
+- eine WLAN fähige Wetterstation die ihre Daten im "Wunderground"-Format sendet  
+\* in der weiteren Anleitung gehen wir von diesen Programmen aus
 
 Das Linux-Device kann z.B. der ioBroker-Server selbst sein (solange er unter Linux läuft), ein Raspberry PI, ein x-beliebiger Linux-Rechner usw. Wenn wir die Daten durchgängig haben möchten, muss er eben nur 24/7* laufen. Die Hardwareausstattung des Systems ist dabei nicht entscheidend. Es wird bei der Abarbeitung nur kurzfristig etwas CPU-Leistung und Arbeitsspeicher gefordert, diese sind aber minimal und nur extrem kurz. Keine Sorge, ein Uralt-PI ist dafür mehr als überdimensioniert, selbst wenn er gleichzeitig noch andere Dinge verrichten soll.  
 
@@ -34,11 +35,11 @@ Zuerst laden wir uns das kpl. Package von GitHub herunter: auf der Hauptseite de
 
 **Benötigte Adapter**
 
-Um WLAN-Wetterstation verwenden zu können ist der **Simple RESTful API** Adapter zu installieren (Im ioBroker links auf "Adapter" und in Suchfeld "Filter" "simple" eingeben, den Adapter auswählen und unter "Installieren" auf das PLUS-Symbol klicken). Nach der Installation des Adapters sind keine weiteren Einstellungen nötig, zu **notieren** ist allerdings die Portnummer des Adapters. Dazu links auf "Instanzen" und den simple-api.x (x steht für eine Zahl meist 0, je nach Anzahl der Instanzen) mit einem Klick auf den Gabelschlüssel öffnen. Hieraus kann der Port entnommen werden (meist 8087). Dieser Port wird in der Datei _wetterstation.conf_ benötigt (_**IPP** Teil2 nach ":"_).
+Um WLAN-Wetterstation verwenden zu können ist der **Simple RESTful API** Adapter im ioBroker zu installieren (Im ioBroker links auf "Adapter" und in Suchfeld "Filter" "simple" eingeben, den Adapter auswählen und unter "Installieren" auf das PLUS-Symbol klicken). Nach der Installation des Adapters sind keine weiteren Einstellungen nötig, zu **notieren** ist allerdings die Portnummer des Adapters. Dazu links auf "Instanzen" und den simple-api.x (x steht für eine Zahl meist 0, je nach Anzahl der Instanzen) mit einem Klick auf den Gabelschlüssel öffnen. Hieraus kann der Port entnommen werden (meist 8087). Dieser Port wird in der Datei _wetterstation.conf_ benötigt (_**IPP** Teil2 nach ":"_).
 
 **Benötigte Packages**
 
-Das Vorhandensein der Funktion "bc" ist notwendig. Ist diese Funktion nicht installiert, muss sie mit root-Rechten installiert werden. Dazu `sudo apt-get install -y bc` (sofern aktuell keine root-Rechte des Users vorliegen) ausführen.
+Das Vorhandensein der Funktion "bc" ist auf dem Linux-Client notwendig. Wir öffnen eine Terminal-Sitzung mittels Putty zum Linux-Client und prüfen das Vorhandensein von "bc" mittels `which bc`. Bei einer Rückmeldung von bspw. "/usr/bin/bc" ist "bc" installiert, passiert nichts, müsst ihr es installieren. Im Zweifel ist eine Installation empfehlenswert. Dabei wird es entweder installiert, geupdated oder es passiert einfach nichts. Die Installation erfolgt mit root-Rechten. Dazu `sudo apt-get install -y bc` (sofern aktuell keine root-Rechte des Users vorliegen) ausführen.
 
 @work...
  ```
