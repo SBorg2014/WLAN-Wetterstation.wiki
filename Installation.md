@@ -42,4 +42,4 @@ Um WLAN-Wetterstation verwenden zu können ist der **Simple RESTful API** Adapte
 
 Das Vorhandensein der Funktion "bc" ist auf dem Linux-Client notwendig. Wir öffnen eine Terminal-Sitzung mittels Putty zum Linux-Client und prüfen das Vorhandensein von "bc" mittels `which bc`. Bei einer Rückmeldung von bspw. "/usr/bin/bc" ist "bc" installiert, passiert nichts, muss es installiert werden. Im Zweifel ist eine Installation empfehlenswert. Dabei wird es entweder installiert, geupdated oder es passiert einfach nichts. Die Installation erfolgt mit root-Rechten. Dazu `sudo apt-get install -y bc` (sofern aktuell keine root-Rechte des Users vorliegen) ausführen.
 
-
+[weiter zur Installation Teil-2](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---Teil-2)
