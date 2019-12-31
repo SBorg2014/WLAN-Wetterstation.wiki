@@ -42,13 +42,13 @@ Das Vorhandensein der Funktion "bc" ist notwendig. Ist diese Funktion nicht inst
 
 @work...
  ```
- Install: bc (apt install -y bc)<br>
+ Install: bc (apt install -y bc) - done<br>
  DP Broker --> JS-Skript<br>
  conf + sh in ein Verzeichnis<br>
  chmod +x wetterstation.sh<br>
- Simple-Restful Adapter installieren<br>
+ Simple-Restful Adapter installieren - done<br>
  crontab -e (root) erweitern @reboot /home/iobroker/wetterstation.sh &<br>
- Einstellungen in WS View vornehmen <br>
+ Einstellungen in WS View vornehmen - done<br>
  Zeitstempel im UTC-Format <br>
 ```
 
