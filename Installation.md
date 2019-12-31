@@ -5,11 +5,9 @@ Die Installation bedarf zwar etwas Aufwand, stellt aber selbst für Ungeübte ke
 - ein PC zum einrichten (wir nehmen hier mal einen Rechner mit Windows)
 - ein Netzwerk (Device -- Windows-PC -- WLAN-Wetterstation)
 - zumindest temporär einen Internetzugang
-- einen Terminal-Client zum verbinden Windows-PC <--> Linux-Device wie bspw. *Putty** oä.
-- der Einfachheit halber ein Datentransferprogramm wie bspw. WinSCP*
-- eine WLAN fähige Wetterstation die ihre Daten im "Wunderground"-Format sendet  
-
-\* In der Anleitung werden diese beiden Programme nun exemplarisch genannt
+- einen Terminal-Client zum verbinden Windows-PC <--> Linux-Device wie bspw. *Putty* oä.
+- der Einfachheit halber ein Datentransferprogramm wie bspw. WinSCP
+- eine WLAN fähige Wetterstation die ihre Daten im "Wunderground"-Format sendet
 
 Das Linux-Device kann z.B. der ioBroker-Server selbst sein (solange er unter Linux läuft), ein Raspberry PI, ein x-beliebiger Linux-Rechner usw. Wenn wir die Daten durchgängig haben möchten, muss er eben nur 24/7* laufen. Die Hardwareausstattung des Systems ist dabei nicht entscheidend. Es wird bei der Abarbeitung nur kurzfristig etwas CPU-Leistung und Arbeitsspeicher gefordert, diese sind aber minimal und nur extrem kurz. Keine Sorge, ein Uralt-PI ist dafür mehr als überdimensioniert, selbst wenn er gleichzeitig noch andere Dinge verrichten soll.  
 
@@ -23,7 +21,7 @@ Um die Daten der WLAN-Wetterstation einlesen zu können, sind in der App einige 
 
 1) Customized Server: muss eingeschaltet sein (Enable)
 2) Protocol type same as: Wunderground auswählen
-3) Server IP/Hostname: IP-Adresse des Rechners der die Daten verarbeiten soll (im Format xxx.xxx.xxx.xxx), dorthin werden die Daten gesendet
+3) Server IP/Hostname: IP-Adresse des Rechners der die Daten verarbeiten soll (im Format xxx.xxx.xxx.xxx), dorthin werden die Daten gesendet. Wird später in der Datei _wetterstation.conf_ benötigt (_**IPP Teil1 vor ":"*_)
 4) Path: wird wie angegeben belassen
 5) Station ID: Name der Wetterstation, wird derzeit nicht benötigt, kann jedoch beliebig eingegeben werden
 6) Station Key: Passwort der Wetterstation, wird derzeit nicht benötigt, kann jedoch beliebig eingegeben werden
@@ -36,11 +34,11 @@ Zuerst laden wir uns das kpl. Package von GitHub herunter: auf der Hauptseite de
 
 **Benötigte Adapter**
 
-Um WLAN-Wetterstation verwenden zu können ist der **Simple RESTful API** Adapter im ioBroker zu installieren (im ioBroker links auf "Adapter" und in Suchfeld "Filter" "simple" eingeben, den Adapter auswählen und unter "Installieren" auf das PLUS-Symbol klicken). Nach der Installation des Adapters sind keine weiteren Einstellungen nötig, zu **notieren** ist allerdings die Portnummer des Adapters. Dazu links auf "Instanzen" und den simple-api.x (x steht für eine Zahl meist 0, je nach Anzahl der Instanzen) mit einem Klick auf den Gabelschlüssel öffnen. Hieraus kann der Port entnommen werden (meist 8087). Dieser Port wird in der Datei _wetterstation.conf_ unter _**IPP**_ benötigt.
+Um WLAN-Wetterstation verwenden zu können ist der **Simple RESTful API** Adapter zu installieren (Im ioBroker links auf "Adapter" und in Suchfeld "Filter" "simple" eingeben, den Adapter auswählen und unter "Installieren" auf das PLUS-Symbol klicken). Nach der Installation des Adapters sind keine weiteren Einstellungen nötig, zu **notieren** ist allerdings die Portnummer des Adapters. Dazu links auf "Instanzen" und den simple-api.x (x steht für eine Zahl meist 0, je nach Anzahl der Instanzen) mit einem Klick auf den Gabelschlüssel öffnen. Hieraus kann der Port entnommen werden (meist 8087). Dieser Port wird in der Datei _wetterstation.conf_ benötigt (_**IPP Teil2 nach ":"*_).
 
-**Benötigte Packages für den Linux-Client**
+**Benötigte Packages**
 
-Das Vorhandensein der Funktion "bc" ist notwendig. Ist diese Funktion nicht installiert, muss sie mit root-Rechten installiert werden. Dazu verbinden wir uns mittels Putty mit dem Linux-Client und führen ein `sudo apt-get install -y bc` (sofern aktuell keine root-Rechte des Users vorliegen) aus.
+Das Vorhandensein der Funktion "bc" ist notwendig. Ist diese Funktion nicht installiert, muss sie mit root-Rechten installiert werden. Dazu `sudo apt-get install -y bc` (sofern aktuell keine root-Rechte des Users vorliegen) ausführen.
 
 @work...
  ```
