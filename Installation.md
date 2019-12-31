@@ -8,6 +8,7 @@ Die Installation bedarf zwar etwas Aufwand, stellt aber selbst für Ungeübte ke
 - einen Terminal-Client zum verbinden Windows-PC <--> Linux-Device wie bspw. *Putty** oä.
 - der Einfachheit halber ein Datentransferprogramm wie bspw. WinSCP*
 - eine WLAN fähige Wetterstation die ihre Daten im "Wunderground"-Format sendet  
+
 \* in der weiteren Anleitung gehen wir von diesen Programmen aus
 
 Das Linux-Device kann z.B. der ioBroker-Server selbst sein (solange er unter Linux läuft), ein Raspberry PI, ein x-beliebiger Linux-Rechner usw. Wenn wir die Daten durchgängig haben möchten, muss er eben nur 24/7* laufen. Die Hardwareausstattung des Systems ist dabei nicht entscheidend. Es wird bei der Abarbeitung nur kurzfristig etwas CPU-Leistung und Arbeitsspeicher gefordert, diese sind aber minimal und nur extrem kurz. Keine Sorge, ein Uralt-PI ist dafür mehr als überdimensioniert, selbst wenn er gleichzeitig noch andere Dinge verrichten soll.  
@@ -39,17 +40,6 @@ Um WLAN-Wetterstation verwenden zu können ist der **Simple RESTful API** Adapte
 
 **Benötigte Packages**
 
-Das Vorhandensein der Funktion "bc" ist auf dem Linux-Client notwendig. Wir öffnen eine Terminal-Sitzung mittels Putty zum Linux-Client und prüfen das Vorhandensein von "bc" mittels `which bc`. Bei einer Rückmeldung von bspw. "/usr/bin/bc" ist "bc" installiert, passiert nichts, müsst ihr es installieren. Im Zweifel ist eine Installation empfehlenswert. Dabei wird es entweder installiert, geupdated oder es passiert einfach nichts. Die Installation erfolgt mit root-Rechten. Dazu `sudo apt-get install -y bc` (sofern aktuell keine root-Rechte des Users vorliegen) ausführen.
+Das Vorhandensein der Funktion "bc" ist auf dem Linux-Client notwendig. Wir öffnen eine Terminal-Sitzung mittels Putty zum Linux-Client und prüfen das Vorhandensein von "bc" mittels `which bc`. Bei einer Rückmeldung von bspw. "/usr/bin/bc" ist "bc" installiert, passiert nichts, muss es installiert werden. Im Zweifel ist eine Installation empfehlenswert. Dabei wird es entweder installiert, geupdated oder es passiert einfach nichts. Die Installation erfolgt mit root-Rechten. Dazu `sudo apt-get install -y bc` (sofern aktuell keine root-Rechte des Users vorliegen) ausführen.
 
-@work...
- ```
- Install: bc (apt install -y bc) - done<br>
- DP Broker --> JS-Skript<br>
- conf + sh in ein Verzeichnis<br>
- chmod +x wetterstation.sh<br>
- Simple-Restful Adapter installieren - done<br>
- crontab -e (root) erweitern @reboot /home/iobroker/wetterstation.sh &<br>
- Einstellungen in WS View vornehmen - done<br>
- Zeitstempel im UTC-Format <br>
-```
 
