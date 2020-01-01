@@ -7,5 +7,5 @@ Konfiguration des Skriptes:
  ```
  DP Broker --> JS-Skript
  crontab -e (root) erweitern @reboot /home/iobroker/wetterstation.sh &
- Zeitstempel im UTC-Format
+ Testrun mit --debug
 ```
