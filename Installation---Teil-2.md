@@ -1,7 +1,19 @@
 ### Einrichtung des Skriptes auf dem Linux-Client
 Wir kopieren die beiden Dateien *wetterstation.sh* und *wetterstation.conf* aus dem entpackten Package mittels WinSCP in ein Verzeichnis auf dem Linux-Client. Dafür eignet sich ein "home"-Verzeichnis (wie nehmen mal **/home/iobroker** an). 
 Beide Dateien müssen "ausführbar" sein (WinSCP) oder per Putty: `chmod +x wetterstation.*` im /home/iobroker - Verzeichnis ausführen.
-Konfiguration des Skriptes:
+
+## Konfiguration des Skriptes:
+
+Um die Konfiguration anpassen zu können ist die Datei *wetterstation.conf* zu editieren (z.B. mittels "nano"). Folgende Parameter sind den eigenen Gegebenheiten einzustellen:
+
+- debug: Ausgabe der Messwerte, mögliche Parameter sind true oder false, default false. Für den Erstversuch hilfreich, um zu sehen ob die Daten korrekt ankommen
+- IPP: IP-Adresse des empfangenden Servers (an den die Wetterstation sendet) samt Port des Simple-RESTful Adapters. Format ist xxx.xxx.xxx.xxx:port_nr (z.B. 192.168.1.100:8087)
+- WS_PORT: Port an den die Wetterstation senden. Dies wird in der WS View App eingestellt (Punkt 7 der Einstellungen)
+- WS_POLL: Abfrageintervall der Wetterstation. Hier ist der Wert aus der WS View App zu übernehmen (Punkt 8 der Einstellungen)
+- PRE_DP: Ort, wo die Datenpunkte mit den Wetterinformationen angelegt werden soll (z.B. javascript.0.Wetterstation)
+- DP_*abcd*: Namen der Datenpunkte,  wobei *abcd* den jeweiligen Messpunkt benennt
+
+Das war´s auch schon mit der Konfiguration des Skripts.
 
 @work...
  ```
