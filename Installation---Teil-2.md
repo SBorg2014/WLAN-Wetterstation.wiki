@@ -22,6 +22,11 @@ Am einfachsten wird das Script mit der Option `debug` gestartet:
 Dabei sollte der Block "Temperatur Innen" ... "Zeitstempel" plausible, aktuelle Werte enthalten. Über "Messwerteblock" werden wir aber Fehler erhalten!? Wir müssen noch die Datenpunkte im ioBroker anlegen...
 
 **Anlegen der Datenobjekte im ioBroker:**
+...
+
+Erneuter Test mit `./wetterstation.sh --debug` Nun sollten alle Fehler weg sein und im ioBroker sollte unter "javascript.0" zu finden sein:
+![Datenobjekte in ioBroker](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/iobroker_objekte.png)
+
 
 @work...
  ```
