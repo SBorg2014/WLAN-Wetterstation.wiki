@@ -15,6 +15,11 @@ Um die Konfiguration anpassen zu können ist die Datei *wetterstation.conf* zu e
 
 Das war´s auch schon mit der Konfiguration des Skriptes.
 
+**Erster Test:**
+Am einfachsten wird das Script mit der Option `debug` gestartet: `./wetterstation.sh --debug`
+Je nachdem wann die Wetterstation das letzte Datenpaket gesendet hat, kann es nun bis zum eingestellten Intervall dauern bis Daten empfangen werden. Im Beispiel sollten also spätestens nach 60 Sekunden ein Datenpaket eintreffen. Dies sollte dann so aussehen:
+
+
 @work...
  ```
  DP Broker --> JS-Skript
