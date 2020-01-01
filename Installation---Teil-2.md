@@ -13,7 +13,7 @@ Um die Konfiguration anpassen zu können ist die Datei *wetterstation.conf* zu e
 - PRE_DP: Ort, wo die Datenpunkte mit den Wetterinformationen angelegt werden soll (z.B. javascript.0.Wetterstation)
 - DP_*abcd*: Namen der Datenpunkte,  wobei *abcd* den jeweiligen Messpunkt benennt
 
-Das war´s auch schon mit der Konfiguration des Skripts.
+Das war´s auch schon mit der Konfiguration des Skriptes.
 
 @work...
  ```
