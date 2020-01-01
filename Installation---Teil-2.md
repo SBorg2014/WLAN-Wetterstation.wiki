@@ -1,5 +1,5 @@
 ### Einrichtung des Skriptes auf dem Linux-Client
-Wir kopieren die beiden Dateien *wetterstation.sh* und *wetterstation.conf* aus dem entpackten Package mittels WinSCP in ein Verzeichnis auf dem Linux-Client. Dafür eignet sich ein "home"-Verzeichnis (wie nehmen mal **/home/iobroker** an). 
+Wir kopieren die beiden Dateien *wetterstation.sh* und *wetterstation.conf* aus dem entpackten Package mittels WinSCP in ein Verzeichnis auf dem Linux-Client. Dafür eignet sich ein "home"-Verzeichnis (wir nehmen mal **/home/iobroker** an). 
 Beide Dateien müssen "ausführbar" sein (WinSCP) oder per Putty: `chmod +x wetterstation.*` im /home/iobroker - Verzeichnis ausführen.
 
 **Konfiguration des Skriptes:**
@@ -16,13 +16,15 @@ Um die Konfiguration anpassen zu können ist die Datei *wetterstation.conf* zu e
 Das war´s auch schon mit der Konfiguration des Skriptes.
 
 **Erster Test:**
-Am einfachsten wird das Script mit der Option `debug` gestartet: `./wetterstation.sh --debug`
-Je nachdem wann die Wetterstation das letzte Datenpaket gesendet hat, kann es nun bis zum eingestellten Intervall dauern bis Daten empfangen werden. Im Beispiel sollten also spätestens nach 60 Sekunden ein Datenpaket eintreffen. Dies sollte dann so aussehen:
+Am einfachsten wird das Script mit der Option `debug` gestartet:  
+`./wetterstation.sh --debug` Je nachdem wann die Wetterstation das letzte Datenpaket gesendet hat, kann es nun bis zum eingestellten Intervall dauern bis Daten empfangen werden. Im Beispiel sollten also spätestens nach 60 Sekunden ein Datenpaket eintreffen. Dies sollte dann etwa so aussehen:
+![Ausgabe der Daten mit Debug-Option](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/debug.png)
+Dabei sollte der Block "Temperatur Innen" ... "Zeitstempel" plausible, aktuelle Werte enthalten. Über "Messwerteblock" werden wir aber Fehler erhalten!? Wir müssen noch die Datenpunkte im ioBroker anlegen...
 
+**Anlegen der Datenobjekte im ioBroker:**
 
 @work...
  ```
  DP Broker --> JS-Skript
  crontab -e (root) erweitern @reboot /home/iobroker/wetterstation.sh &
- Testrun mit --debug
-```
+ ```
