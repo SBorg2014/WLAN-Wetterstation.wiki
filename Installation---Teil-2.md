@@ -17,11 +17,12 @@ Das war´s auch schon mit der Konfiguration des Skriptes.
 
 **Erster Test:**
 Am einfachsten wird das Script mit der Option `debug` gestartet:  
-`./wetterstation.sh --debug` Je nachdem wann die Wetterstation das letzte Datenpaket gesendet hat, kann es nun bis zum eingestellten Intervall dauern bis Daten empfangen werden. Im Beispiel sollten also spätestens nach 60 Sekunden ein Datenpaket eintreffen. Dies sollte dann etwa so aussehen:
+`./wetterstation.sh --debug` Je nachdem wann die Wetterstation das letzte Datenpaket gesendet hat, kann es nun bis zum eingestellten Intervall dauern bis Daten empfangen werden. Im Beispiel sollten also spätestens nach 60 Sekunden ein Datenpaket eintreffen, und da noch nicht alles installiert wurde, dauert es jetzt zusätzlich noch etwas länger. Dies sollte dann etwa so aussehen:
 ![Ausgabe der Daten mit Debug-Option](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/debug.png)
-Dabei sollte der Block "Temperatur Innen" ... "Zeitstempel" plausible, aktuelle Werte enthalten. Über "Messwerteblock" werden wir aber Fehler erhalten!? Wir müssen noch die Datenpunkte im ioBroker anlegen...
+Dabei sollte der Block "Temperatur Innen" ... "Zeitstempel" plausible, aktuelle Werte enthalten. Über "Messwerteblock" werden wir aber Fehler erhalten (der Grund warum es zusätzlich nochmals länger dauert)!? Wir müssen noch die Datenpunkte im ioBroker anlegen...
 
 **Anlegen der Datenobjekte im ioBroker:**
+Wir öffnen _wetterstation.js_ aus dem Paket mit einem Texteditor und kopieren uns den gesamten Inhalt in die Zwischenablage und wechseln zum ioBroker. Dort wählen wir "Skripte" und legen per Klick auf das "+" ein neues Javascript vom Typ "Javascript" an. Speicherort und Bezeichnung sind frei wählbar. In dieses leere Skript fügt ihr nun euren Inhalt der Zwischenablage ein. Falls ihr eine andere Instanz des Javascript-Adapters benutzt habt oder eine andere Datenobjektstruktur nutzen wollt, müsst ihr nun noch **let DP="javascript.0.Wetterstation."** anpassen (identische Einstellung wie in der _wetterstation.conf_ unter **PRE_DP**).
 ...
 
 Erneuter Test mit `./wetterstation.sh --debug` Nun sollten alle Fehler weg sein und im ioBroker sollte unter "javascript.0" zu finden sein:
