@@ -2,8 +2,11 @@
 
 Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation im ioBroker zur weiteren Verwendung darzustellen. Sie können somit zur Steuerung verschiedenster Arten benutzt werden, oder einfach nur zur Darstellung mittels bspw. VIS und Flot:
 
-***Windgeschwindigkeit über 30km/h --> fahre Markise ein***    
-  
+> ***Windgeschwindigkeit > 30km/h --> fahre Markise ein***   
+> ***aktuelle Regenmenge > 0mm --> stelle Gartenbewässerung ein***    
+> ***Sonneneinstrahlung < 3W/m² --> schließe Rollläden***    
+> ***...*** 
+
 ### Bisher werden unterstützt:
 * Innentemperatur
 * Aussentemperatur
