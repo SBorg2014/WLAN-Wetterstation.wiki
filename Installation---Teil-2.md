@@ -38,7 +38,7 @@ Wir benutzen im Terminalfenster einen beliebigen Editor (z.B. nano) und bearbeit
 
 **@reboot /home/iobroker/wetterstation.sh &** 
 
-(`/home/iobroker`ist das Installationsverzeichnis, ersichtlich in der debug-Ausgabe, `wetterstation.sh`ist der Name des Skriptes)
+(*/home/iobroker*ist das Installationsverzeichnis, ersichtlich in der debug-Ausgabe, *wetterstation.sh* ist der Name des Skriptes)
 
 Wichtig ist hierbei, dass nach dem *&* eine **Leerzeile** folgt!
 
