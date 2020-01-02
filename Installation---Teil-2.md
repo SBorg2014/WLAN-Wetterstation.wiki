@@ -28,12 +28,12 @@ Nun klickt ihr auf "Speichern" und in der linken Liste auf das "rote Pausezeiche
 Wir sind jetzt schon auf der Zielgeraden...   
 
 Wir wechseln wieder ins Terminalfester und fahren einen erneuten Test mit `./wetterstation.sh --debug`  
-Nun sollten alle Fehler weg sein, die Verarbeitung maximal ein Pollintervall der Wetterstation dauern. Nach Ausgabe und Fertigstellung durch das Skript sollte nun im ioBroker unter "javascript.x" (x=die Instanz unter dem alles läuft) zu finden sein:
+Nun sollten alle Fehler weg sein und die Verarbeitung maximal ein Pollintervall der Wetterstation dauern. Nach Ausgabe und Fertigstellung durch das Skript sollte im ioBroker unter "javascript.x" (x=die Instanz unter dem alles läuft) zu finden sein:
 ![Datenobjekte in ioBroker](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/iobroker_objekte.png)
 
 
 @work...
  ```
- DP Broker --> JS-Skript
+ name ändern!
  crontab -e (root) erweitern @reboot /home/iobroker/wetterstation.sh &
  ```
