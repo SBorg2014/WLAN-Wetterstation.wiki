@@ -31,8 +31,14 @@ Wir wechseln wieder ins Terminalfester und fahren einen erneuten Test mit `./wet
 Nun sollten alle Fehler weg sein und die Verarbeitung maximal ein Pollintervall der Wetterstation dauern. Nach Ausgabe und Fertigstellung durch das Skript sollte im ioBroker unter "javascript.x" (x=die Instanz unter dem alles läuft) zu finden sein:
 ![Datenobjekte in ioBroker](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/iobroker_objekte.png)
 
+Sofern bis hierhin alles geklappt hat, macht es Sinn die Datenaufzeichnung dauerhaft laufen zu lassen. Dazu muss das Skript als *Autostart* angelegt werden.
 
-@work...
- ```
- crontab -e (root) erweitern @reboot /home/iobroker/wetterstation.sh &
- ```
+**Einstellung als Autostart**
+Wir benutzen im Terminalfenster einen beliebigen Editor (z.B. nano) und bearbeiten den *Autostart* mit crontab -e (als Benutzer mit root-Rechten) oder sudo crontab -e (falls keine root-Rechte) und erweitern das Dokument ganz am Ende mit folgender Zeile:
+
+@reboot /home/iobroker/wetterstation.sh & 
+
+Wichtig ist hierbei, dass nach dem & eine Leerzeile folgt!
+
+Nach dem Speichern der Datei und einem Neustart des Servers läuft die Datenübertragung automatisch und die Wetterdaten werden im eingestellten Zeitintervall übermittelt (dies kann im Datenpunkt *Zeitstempel* überprüft werden)
+
