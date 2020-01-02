@@ -33,6 +33,7 @@ Um die Daten der WLAN-Wetterstation einlesen zu können, sind in der App einige 
 ### Vorbereitung zur Installation
 Zuerst laden wir uns das kpl. Package von GitHub herunter: auf der Hauptseite des Projektes **Clone or Download** --> __Download ZIP__, speichern und entpacken diese.
 
+> _**Wichtiger Hinweis:**_ Die Dateien _wetterstation.sh_ und _wetterstation.conf_ dürfen **nicht** umbenannt werden!
 
 **Benötigte Adapter**
 
