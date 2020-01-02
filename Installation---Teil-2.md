@@ -33,13 +33,12 @@ Nun sollten alle Fehler weg sein und die Verarbeitung maximal ein Pollintervall 
 
 Sofern bis hierhin alles geklappt hat, macht es Sinn die Datenaufzeichnung dauerhaft laufen zu lassen. Dazu muss das Skript als *Autostart* angelegt werden.
 
-**Einstellung als Autostart**
-
+**Einstellung als Autostart:**
 Wir benutzen im Terminalfenster einen beliebigen Editor (z.B. nano) und bearbeiten den *Autostart* mit `crontab -e` (als Benutzer mit root-Rechten) oder `sudo crontab -e` (falls keine root-Rechte) und erweitern das Dokument ganz am Ende mit folgender Zeile:
 
-@reboot /home/iobroker/wetterstation.sh & 
+**@reboot /home/iobroker/wetterstation.sh &** 
 
-Wichtig ist hierbei, dass nach dem *&* eine Leerzeile folgt!
+Wichtig ist hierbei, dass nach dem *&* eine **Leerzeile** folgt!
 
 Nach dem Speichern der Datei und einem Neustart des Servers läuft die Datenübertragung automatisch und die Wetterdaten werden im eingestellten Zeitintervall übermittelt (dies kann im Datenpunkt *Zeitstempel* überprüft werden).
 
