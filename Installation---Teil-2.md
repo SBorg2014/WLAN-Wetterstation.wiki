@@ -25,9 +25,10 @@ Dabei sollte der Block "Temperatur Innen" ... "Zeitstempel" plausible, aktuelle 
 Wir öffnen _wetterstation.js_ aus dem Paket mit einem Texteditor und kopieren uns den gesamten Inhalt in die Zwischenablage und wechseln zum ioBroker. Dort wählen wir "Skripte" und legen per Klick auf das "+" ein neues Javascript vom Typ "Javascript" an. Speicherort und Bezeichnung sind frei wählbar. In dieses leere Skript fügt ihr nun euren Inhalt der Zwischenablage ein. Falls ihr eine andere Instanz des Javascript-Adapters benutzt habt oder eine andere Datenobjektstruktur nutzen wollt, müsst ihr nun noch **let DP="javascript.0.Wetterstation."** anpassen (identische Einstellung wie in der _wetterstation.conf_ unter **PRE_DP**). Beachtet unbedingt den Punkt hinter "Wetterstation"!
 ![Datenobjekte in ioBroker](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/objekte_iobroker.png)
 Nun klickt ihr auf "Speichern" und in der linken Liste auf das "rote Pausezeichen" bei eurem neu angelegtem Skript. Nach ein paar Sekunden könnt ihr dann das Skript durch anklicken des nun "grünen Playsymbols" wieder stoppen. Das Skript legt lediglich die Ordnerstruktur und die Datenobjekte an, damit man dies nicht einzeln per Hand erledigen muss 😉
-...
+Wir sind jetzt schon auf der Zielgeraden...   
 
-Erneuter Test mit `./wetterstation.sh --debug` Nun sollten alle Fehler weg sein und im ioBroker sollte unter "javascript.0" zu finden sein:
+Wir wechseln wieder ins Terminalfester und fahren einen erneuten Test mit `./wetterstation.sh --debug`  
+Nun sollten alle Fehler weg sein, die Verarbeitung maximal ein Pollintervall der Wetterstation dauern. Nach Ausgabe und Fertigstellung durch das Skript sollte nun im ioBroker unter "javascript.x" (x=die Instanz unter dem alles läuft) zu finden sein:
 ![Datenobjekte in ioBroker](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/iobroker_objekte.png)
 
 
