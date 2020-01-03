@@ -25,8 +25,8 @@ Um die Daten der WLAN-Wetterstation einlesen zu können, sind in der App einige 
 2) Protocol type same as: Wunderground auswählen
 3) Server IP/Hostname: IP-Adresse des Rechners der die Daten verarbeiten soll (im Format xxx.xxx.xxx.xxx), dorthin werden die Daten gesendet. Wird später in der Datei _wetterstation.conf_ benötigt (_**IPP** Teil1 vor ":"_)
 4) Path: wird wie angegeben belassen
-5) Station ID: Name der Wetterstation, wird derzeit nicht benötigt, kann jedoch beliebig eingegeben werden
-6) Station Key: Passwort der Wetterstation, wird derzeit nicht benötigt, kann jedoch beliebig eingegeben werden
+5) Station ID: Name der Wetterstation (derzeit nicht benutzt), Eingabe jedoch erforderlich
+6) Station Key: Passwort der Wetterstation (derzeit nicht benutzt), Eingabe jedoch erforderlich
 7) Port: Die Portnummer ist innerhalb des zulässigen Bereichs beliebig wählbar, muss aber frei sein. Wird später in der Datei _wetterstation.conf_ benötigt (_**WS_PORT**_)
 8) Upload interval: zeitliche Schrittweite der Datensendung, wird ebenso in der Datei _wetterstation.conf_ benötigt (_**WS_POLL**_)
 
