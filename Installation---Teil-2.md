@@ -7,11 +7,11 @@ Die _wetterstation.sh_ muss "ausführbar" sein (WinSCP) oder per Putty: `chmod +
 Um die Konfiguration anpassen zu können ist die Datei *wetterstation.conf* zu editieren (z.B. mittels "nano"). Folgende Parameter sind den eigenen Gegebenheiten einzustellen:
 
 - debug: Ausgabe der Messwerte, mögliche Parameter sind true oder false, default false. Für den Erstversuch hilfreich, um zu sehen ob die Daten korrekt ankommen (gleiche Funktion wie der Aufruf mittels _--debug_)
-- IPP: IP-Adresse des ioBrokers samt Port des Simple-RESTful Adapters. Format ist xxx.xxx.xxx.xxx:port_nr (z.B. 192.168.1.100:8087)
-- WS_PORT: Port an den die Wetterstation senden. Dies wird in der WS View App eingestellt (Punkt 7 der Einstellungen)
-- WS_POLL: Abfrageintervall der Wetterstation. Hier ist der Wert aus der WS View App zu übernehmen (Punkt 8 der Einstellungen)
-- PRE_DP: Ort, wo die Datenpunkte mit den Wetterinformationen angelegt werden soll (z.B. javascript.0.Wetterstation)
-- DP_*abcd*: Namen der Datenpunkte,  wobei *abcd* den jeweiligen Messpunkt benennt
+- **IPP**: IP-Adresse des ioBrokers samt Port des Simple-RESTful Adapters. Format ist xxx.xxx.xxx.xxx:port_nr (z.B. 192.168.1.100:8087)
+- **WS_PORT**: Port an den die Wetterstation senden. Dies wird in der WS View App eingestellt (Punkt 7 der Einstellungen)
+- **WS_POLL**: Abfrageintervall der Wetterstation. Hier ist der Wert aus der WS View App zu übernehmen (Punkt 8 der Einstellungen)
+- **PRE_DP**: Ort, wo die Datenpunkte mit den Wetterinformationen im ioBroker angelegt werden soll (z.B. javascript.0.Wetterstation)
+- **DP_*abcd***: Namen der Datenpunkte,  wobei *abcd* den jeweiligen Messpunkt benennt
 
 Das war´s auch schon mit der Konfiguration des Skriptes.
 
