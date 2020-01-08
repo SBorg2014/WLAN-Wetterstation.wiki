@@ -23,7 +23,7 @@ Um die Daten der WLAN-Wetterstation einlesen zu können, sind in der App einige 
 
 1) Customized Server: muss eingeschaltet sein (Enable)
 2) Protocol type same as: Wunderground auswählen
-3) Server IP/Hostname: IP-Adresse des Rechners der die Daten verarbeiten soll (im Format xxx.xxx.xxx.xxx), dorthin werden die Daten gesendet. Wird später in der Datei _wetterstation.conf_ benötigt (_**IPP** Teil1 vor ":"_)
+3) Server IP/Hostname: IP-Adresse des Rechners (_**"Linux-Client"**_) der die Daten verarbeiten soll (im Format xxx.xxx.xxx.xxx), dorthin werden die Daten gesendet.
 4) Path: wird wie angegeben belassen
 5) Station ID: Name der Wetterstation (derzeit nicht benutzt), Eingabe jedoch erforderlich
 6) Station Key: Passwort der Wetterstation (derzeit nicht benutzt), Eingabe jedoch erforderlich
