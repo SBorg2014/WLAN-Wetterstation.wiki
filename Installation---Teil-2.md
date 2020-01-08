@@ -6,7 +6,7 @@ Die _wetterstation.sh_ muss "ausführbar" sein (WinSCP) oder per Putty: `chmod +
 
 Um die Konfiguration anpassen zu können ist die Datei *wetterstation.conf* zu editieren (z.B. mittels "nano"). Folgende Parameter sind den eigenen Gegebenheiten einzustellen:
 
-- debug: Ausgabe der Messwerte, mögliche Parameter sind true oder false, default false. Für den Erstversuch hilfreich, um zu sehen ob die Daten korrekt ankommen (gleiche Funktion wie der Aufruf mittels _--debug_)
+- **debug**: Ausgabe der Messwerte, mögliche Parameter sind true oder false, default false. Für den Erstversuch hilfreich, um zu sehen ob die Daten korrekt ankommen (gleiche Funktion wie der Aufruf mittels _--debug_)
 - **IPP**: IP-Adresse des ioBrokers samt Port des Simple-RESTful Adapters. Format ist xxx.xxx.xxx.xxx:port_nr (z.B. 192.168.1.100:8087)
 - **WS_PORT**: Port an den die Wetterstation senden. Dies wird in der WS View App eingestellt (Punkt 7 der Einstellungen)
 - **WS_POLL**: Abfrageintervall der Wetterstation. Hier ist der Wert aus der WS View App zu übernehmen (Punkt 8 der Einstellungen)
@@ -31,7 +31,7 @@ Wir wechseln wieder ins Terminalfester und fahren einen erneuten Test mit `./wet
 Nun sollten alle Fehler weg sein und die Verarbeitung maximal ein Pollintervall der Wetterstation dauern. Nach Ausgabe und Fertigstellung durch das Skript sollte im ioBroker unter "javascript.x" (x=die Instanz unter dem alles läuft) zu finden sein:
 ![Datenobjekte in ioBroker](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/iobroker_objekte.png)
 
-Sofern bis hierhin alles geklappt hat, macht es Sinn die Datenaufzeichnung dauerhaft laufen zu lassen. Dazu muss das Skript als *Autostart* angelegt werden, vorher noch sicherstellen, dass in der Datei *wetterstation.conf* der Parameter *debug=false* gesetzt ist (bei *true* läuft das Skript nur einmalig!).
+Sofern bis hierhin alles geklappt hat, macht es Sinn die Datenaufbereitung dauerhaft laufen zu lassen. Dazu muss das Skript als *Autostart* angelegt werden, vorher noch sicherstellen, dass in der Datei *wetterstation.conf* der Parameter *debug=false* gesetzt ist (bei *true* läuft das Skript nur einmalig!).
 
 **Einstellung als Autostart:**
 Wir benutzen im Terminalfenster einen beliebigen Editor (z.B. nano) und bearbeiten den *Autostart* mit `crontab -e` (als Benutzer mit root-Rechten) oder `sudo crontab -e` (falls keine root-Rechte) und erweitern das Dokument ganz am Ende mit folgender Zeile:
