@@ -34,13 +34,13 @@ Nun sollten alle Fehler weg sein und die Verarbeitung maximal ein Pollintervall 
 Sofern bis hierhin alles geklappt hat, macht es Sinn die Datenaufbereitung dauerhaft laufen zu lassen. Dazu muss das Skript als *Autostart* angelegt werden, vorher noch sicherstellen, dass in der Datei *wetterstation.conf* der Parameter *debug=false* gesetzt ist (bei *true* läuft das Skript nur einmalig!).
 
 **Einstellung als Autostart:**
-Wir benutzen im Terminalfenster einen beliebigen Editor (z.B. nano) und bearbeiten den *Autostart* mit `crontab -e` (als Benutzer mit root-Rechten) oder `sudo crontab -e` (falls keine root-Rechte) und erweitern das Dokument ganz am Ende mit folgender Zeile:
+Wir benutzen im Terminalfenster einen beliebigen Editor (z.B. nano) und bearbeiten den *Autostart* mit `crontab -e` (als Benutzer mit root-Rechten) oder `sudo crontab -e` (falls keine root-Rechte) und erweitern das Dokument zB. ganz am Ende, oder an einer gewünschten Stelle, mit folgender Zeile:
 
 **@reboot /home/iobroker/wetterstation.sh &** 
 
 (*/home/iobroker* ist das Installationsverzeichnis, ersichtlich in der debug-Ausgabe, *wetterstation.sh* ist der Name des Skriptes)
 
-Wichtig ist hierbei, dass nach dem *&* eine **Leerzeile** folgt!
+Wichtig ist hierbei, falls es am Ende eingefügt wurde, dass nach dem *&* noch mindestens eine **Leerzeile** folgt, sonst laufen sämtliche cronjobs nicht mehr!
 
-Nach dem Speichern der Datei und einem Neustart des Servers läuft die Datenübertragung automatisch und die Wetterdaten werden im eingestellten Zeitintervall übermittelt (dies kann im Datenpunkt *Zeitstempel* überprüft werden).
+Nach dem Speichern der Datei und einem Neustart des Linux-Clients läuft die Datenübertragung automatisch und die Wetterdaten werden im eingestellten Zeitintervall übermittelt (dies kann im Datenpunkt *Zeitstempel* überprüft werden).
 
