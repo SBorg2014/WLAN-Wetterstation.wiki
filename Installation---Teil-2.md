@@ -8,7 +8,7 @@ Um die Konfiguration anpassen zu können ist die Datei *wetterstation.conf* zu e
 
 - **debug**: Ausgabe der Messwerte, mögliche Parameter sind true oder false, default _false_. Für den Erstversuch hilfreich, um zu sehen ob die Daten korrekt ankommen (gleiche Funktion wie der Aufruf mittels _--debug_). Bei _true_ wird die Ausführung des Skriptes aber nach einem Durchlauf abgebrochen!
 - **IPP**: IP-Adresse des ioBrokers samt Port des Simple-RESTful Adapters. Format ist xxx.xxx.xxx.xxx:port_nr (z.B. 192.168.1.100:8087)
-- **WS_PORT**: Port an den die Wetterstation senden. Dies wird in der WS View App eingestellt (Punkt 7 der Einstellungen)
+- **WS_PORT**: Port an den die Wetterstation sendet. Dies wird in der WS View App eingestellt (Punkt 7 der Einstellungen)
 - **WS_POLL**: Abfrageintervall der Wetterstation. Hier ist der Wert aus der WS View App zu übernehmen (Punkt 8 der Einstellungen)
 - **PRE_DP**: Ort, wo die Datenpunkte mit den Wetterinformationen im ioBroker angelegt werden soll (z.B. javascript.0.Wetterstation)
 - **DP_*abcd***: Namen der Datenpunkte,  wobei *abcd* den jeweiligen Messpunkt benennt
@@ -16,22 +16,22 @@ Um die Konfiguration anpassen zu können ist die Datei *wetterstation.conf* zu e
 Das war´s auch schon mit der Konfiguration des Skriptes.
 
 **Erster Test:**
-Am einfachsten wird das Script mit der Option `debug` gestartet:  
+Am einfachsten wird das Script mit der Option `--debug` gestartet:  
 `./wetterstation.sh --debug` Je nachdem wann die Wetterstation das letzte Datenpaket gesendet hat, kann es nun bis zum eingestellten Intervall dauern bis Daten empfangen werden. Im Beispiel sollten also spätestens nach 60 Sekunden ein Datenpaket eintreffen, und da noch nicht alles installiert wurde, dauert es jetzt zusätzlich noch etwas länger. Also noch eine Minute länger Geduld mitbringen, dann sollte es in etwa so aussehen:
 ![Ausgabe der Daten mit Debug-Option](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/debug.png)
-Dabei sollte der Block "Temperatur Innen" ... "Zeitstempel" plausible, aktuelle Werte enthalten. Über "Messwerteblock" werden wir aber Fehler erhalten (der Grund warum es zusätzlich nochmals länger dauert)!? Wir müssen noch die Datenpunkte im ioBroker anlegen...
+Dabei sollte der Block "Temperatur Innen" ... "Zeitstempel" plausible, aktuelle Werte enthalten. Über "Messwerteblock" werden wir aber Fehler erhalten (der Grund warum es zusätzlich nochmals länger dauerte)!? Wir müssen noch die Datenpunkte im ioBroker anlegen...
 
 **Anlegen der Datenobjekte im ioBroker:**
 Wir öffnen _wetterstation.js_ aus dem Paket mit einem Texteditor, kopieren uns den gesamten Inhalt in die Zwischenablage und wechseln zum ioBroker. Dort wählen wir "Skripte" und legen per Klick auf das "+" ein neues Javascript vom Typ "Javascript" an. Speicherort (unter **common**) und Bezeichnung sind frei wählbar. In dieses leere Skript fügen wir nun den Inhalt der Zwischenablage ein. Falls eine andere Instanz des Javascript-Adapters oder eine andere Datenobjektstruktur benutzt wird, muss noch **let DP="javascript.0.Wetterstation."** angepasst (identische Einstellung wie in der _wetterstation.conf_ unter **PRE_DP**) werden. Beachtet unbedingt den Punkt hinter "Wetterstation"!
 ![Datenobjekte in ioBroker](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/objekte_iobroker.png)
-Nun klicken wir auf "Speichern" und in der linken Liste auf das "rote Pausezeichen" bei dem neu angelegtem Skript. Nach ein paar Sekunden können wir dann das Skript durch anklicken des nun "grünen Playsymbols" wieder stoppen. Das Skript legt lediglich die Ordnerstruktur und die Datenobjekte an, damit man dies nicht einzeln per Hand erledigen muss 😉  
+Nun klicken wir auf "Speichern" und in der linken Liste auf das "rote Pausezeichen" bei dem neu angelegtem Skript. Nach ein paar Sekunden können wir dann das Skript durch anklicken des nun "grünen Playsymbols" wieder stoppen. Das Skript legt lediglich die Ordnerstruktur und die Datenobjekte an, damit man dies nicht einzeln per Hand erledigen muss 😉 Es muss nicht laufen und wird nicht mehr gebraucht (kann also sogar gelöscht werden).  
 Wir sind jetzt schon auf der Zielgeraden...   
 
 Wir wechseln wieder ins Terminalfester und fahren einen erneuten Test mit `./wetterstation.sh --debug`  
 Nun sollten alle Fehler weg sein und die Verarbeitung maximal ein Pollintervall der Wetterstation dauern. Nach Ausgabe und Fertigstellung durch das Skript sollte im ioBroker unter "javascript.x" (x=die Instanz unter dem alles läuft) zu finden sein:
 ![Datenobjekte in ioBroker](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/iobroker_objekte.png)
 
-Sofern bis hierhin alles geklappt hat, macht es Sinn die Datenaufbereitung dauerhaft laufen zu lassen. Dazu muss das Skript als *Autostart* angelegt werden, vorher noch sicherstellen, dass in der Datei *wetterstation.conf* der Parameter *debug=false* gesetzt ist (bei *true* läuft das Skript nur einmalig!).
+Sofern bis hierhin alles geklappt hat, macht es Sinn die Datenaufbereitung dauerhaft laufen zu lassen. Dazu muss das Skript als *Autostart* angelegt werden. Vorher noch sicherstellen, dass in der Datei *wetterstation.conf* der Parameter *debug=false* gesetzt ist (bei *true* läuft das Skript nur einmalig!).
 
 **Einstellung als Autostart:**
 Wir benutzen im Terminalfenster einen beliebigen Editor (z.B. nano) und bearbeiten den *Autostart* mit `crontab -e` (als Benutzer mit root-Rechten) oder `sudo crontab -e` (falls keine root-Rechte) und erweitern das Dokument zB. ganz am Ende, oder an einer gewünschten Stelle, mit folgender Zeile:
@@ -42,5 +42,5 @@ Wir benutzen im Terminalfenster einen beliebigen Editor (z.B. nano) und bearbeit
 
 Wichtig ist hierbei, falls es am Ende eingefügt wurde, dass nach dem *&* noch mindestens eine **Leerzeile** folgt, sonst laufen sämtliche cronjobs nicht mehr!
 
-Nach dem Speichern der Datei und einem Neustart des Linux-Clients läuft die Datenübertragung automatisch und die Wetterdaten werden im eingestellten Zeitintervall übermittelt (dies kann im Datenpunkt *Zeitstempel* überprüft werden).
+Nach dem Speichern der Datei und einem Neustart des Linux-Clients läuft die Datenübertragung automatisch und die Wetterdaten werden im eingestellten Zeitintervall übermittelt (dies kann im Datenpunkt *Zeitstempel* überprüft werden). Kleiner Hinweis am Rande: Es funktioniert **nicht** das Skript in einer Putty-Session dauerhaft zu starten. Solange die Sitzung aktiv ist läuft es zwar, mit beenden der Sitzung wird dann aber auch das Skript beendet...
 
