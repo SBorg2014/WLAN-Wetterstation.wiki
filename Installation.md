@@ -3,10 +3,10 @@ Die Installation bedarf zwar etwas Aufwand, stellt aber selbst für Ungeübte ke
 **Voraussetzung:** 
 - ein Device auf dem Linux (welches ist nicht maßgeblich) läuft, auf dem später die Datenaufbereitung erfolgt. Im folgenden _Linux-Client_ genannt
 - ein PC zum einrichten (wir nehmen hier mal einen Rechner mit Windows)
-- ein Netzwerk (Device -- Windows-PC -- WLAN-Wetterstation)
+- ein Netzwerk (Linux-Device -- Windows-PC -- WLAN-Wetterstation)
 - zumindest temporär einen Internetzugang
 - einen Terminal-Client zum verbinden Windows-PC <--> Linux-Device wie bspw. *Putty** oä.
-- der Einfachheit halber ein Datentransferprogramm wie bspw. WinSCP*
+- der Einfachheit halber ein Datentransferprogramm wie bspw. *WinSCP**
 - eine WLAN fähige Wetterstation die ihre Daten im "Wunderground"-Format sendet  
 
 \* in der weiteren Anleitung gehen wir von diesen Programmen aus
@@ -41,6 +41,6 @@ Um WLAN-Wetterstation verwenden zu können ist der **Simple RESTful API** Adapte
 
 **Benötigte Packages**
 
-Das Vorhandensein der Funktion "bc" ist auf dem Linux-Client notwendig. Wir öffnen eine Terminal-Sitzung mittels Putty zum Linux-Client und prüfen das Vorhandensein von "bc" mittels `which bc`. Bei einer Rückmeldung von bspw. "/usr/bin/bc" ist "bc" installiert, passiert nichts, muss es installiert werden. Im Zweifel ist eine Installation empfehlenswert. Dabei wird es entweder installiert, geupdated oder es passiert einfach nichts. Die Installation erfolgt mit root-Rechten. Dazu `sudo apt-get install -y bc` (sofern aktuell keine root-Rechte des Users vorliegen) ausführen.
+Das Vorhandensein der Funktion "bc" ist auf dem Linux-Client notwendig. Wir öffnen eine Terminal-Sitzung mittels Putty zum Linux-Client und prüfen das Vorhandensein von "bc" mittels `which bc` Bei einer Rückmeldung von bspw. "/usr/bin/bc" ist "bc" installiert, passiert nichts, muss es installiert werden. Im Zweifel ist eine Installation empfehlenswert. Dabei wird es entweder installiert, geupdated oder es passiert einfach nichts. Die Installation erfolgt mit root-Rechten. Dazu `sudo apt-get install -y bc` (sofern aktuell keine root-Rechte des Users vorliegen) ausführen.
 
 [weiter zur Installation Teil-2](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---Teil-2)
