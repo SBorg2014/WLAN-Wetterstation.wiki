@@ -27,8 +27,10 @@ Um die Daten der WLAN-Wetterstation einlesen zu können, sind in der App einige 
 4) Path: wird wie angegeben belassen
 5) Station ID: Name der Wetterstation (derzeit nicht benutzt), Eingabe jedoch erforderlich
 6) Station Key: Passwort der Wetterstation (derzeit nicht benutzt), Eingabe jedoch erforderlich
-7) Port: Die Portnummer ist innerhalb des zulässigen Bereichs beliebig wählbar, muss aber frei sein. Wird später in der Datei _wetterstation.conf_ benötigt (_**WS_PORT**_)
-8) Upload interval: zeitliche Schrittweite der Datensendung, wird ebenso in der Datei _wetterstation.conf_ benötigt (_**WS_POLL**_)
+7) Port: Die Portnummer ist innerhalb des zulässigen Bereichs beliebig wählbar, muss aber frei\* sein. Wird später in der Datei _wetterstation.conf_ benötigt (_**WS_PORT**_)
+8) Upload interval: zeitliche Schrittweite der Datensendung, wird ebenso in der Datei _wetterstation.conf_ benötigt (_**WS_POLL**_)  
+
+\* Bei einigen Linux-Distributionen benötigen Ports unter 1025 root-Rechte. Sollte es beim testen zu einem Fehler wie **nc: permission denied** kommen, dann einen Port größer als 1024 nutzen.
 
 ### Vorbereitung zur Installation
 Zuerst laden wir uns das kpl. Package von GitHub herunter: auf der Hauptseite des Projektes **Clone or Download** --> __Download ZIP__, speichern und entpacken diese.
