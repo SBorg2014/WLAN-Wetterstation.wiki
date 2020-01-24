@@ -34,11 +34,12 @@ Nun sollten alle Fehler weg sein und die Verarbeitung maximal ein Pollintervall 
 Sofern bis hierhin alles geklappt hat, macht es Sinn die Datenaufbereitung dauerhaft laufen zu lassen. Dazu muss das Skript als *Autostart* angelegt werden. Vorher noch sicherstellen, dass in der Datei *wetterstation.conf* der Parameter *debug=false* gesetzt ist (bei *true* läuft das Skript nur einmalig!).
 
 **Einstellung als Autostart:**
-Wir benutzen im Terminalfenster einen beliebigen Editor (z.B. nano) und bearbeiten den *Autostart* mit `crontab -e` (als Benutzer mit root-Rechten) oder `sudo crontab -e` (falls keine root-Rechte) und erweitern das Dokument zB. ganz am Ende, oder an einer gewünschten Stelle, mit folgender Zeile:
+Wir benutzen im Terminalfenster einen beliebigen Editor (z.B. nano) und bearbeiten den *Autostart* mit `crontab -e` (als Benutzer mit root-Rechten) oder `sudo crontab -e` (falls keine root-Rechte) und erweitern das Dokument zB. ganz am Ende, oder an einer gewünschten Stelle, mit folgenden Zeilen:
 
-**@reboot /home/iobroker/wetterstation.sh &** 
+**@reboot /home/iobroker/wetterstation.sh &**   
+**2 0 \* \* \* pkill -9 wetterstation.\* && /home/iobroker/wetterstation.sh &**
 
-(*/home/iobroker* ist das Installationsverzeichnis, ersichtlich in der debug-Ausgabe, *wetterstation.sh* ist der Name des Skriptes)
+(*/home/iobroker* ist das Installationsverzeichnis, ersichtlich in der debug-Ausgabe, *wetterstation.sh* ist der Name des Skriptes). Die zweite Zeile beendet und startet jede Nacht um 0:02 Uhr das Skript neu. 
 
 Wichtig ist hierbei, falls es am Ende eingefügt wurde, dass nach dem *&* noch mindestens eine **Leerzeile** folgt, sonst laufen sämtliche cronjobs nicht mehr!
 
