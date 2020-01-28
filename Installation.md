@@ -33,7 +33,7 @@ Um die Daten der WLAN-Wetterstation einlesen zu können, sind in der App einige 
 \* Bei einigen Linux-Distributionen benötigen Ports unter 1025 root-Rechte. Sollte es beim testen zu einem Fehler wie **nc: permission denied** kommen, dann einen Port größer als 1024 nutzen.
 
 ### Vorbereitung zur Installation
-Zuerst laden wir uns das kpl. Package von GitHub herunter: auf der Hauptseite des Projektes **Clone or Download** --> __Download ZIP__, speichern und entpacken diese.
+Zuerst laden wir uns das kpl. Package von GitHub herunter. Am besten das aktuelle Release: auf der Hauptseite des Projektes klicken wir auf **1 release** --> __Source code (zip)__, speichern und entpacken dieses (_zip_ da wir auf von einem Windows-Rechner aus installieren wollen). 
 
 > _**Wichtiger Hinweis:**_ Die Dateien _wetterstation.sh_ und _wetterstation.conf_ dürfen **nicht** umbenannt werden!
 
