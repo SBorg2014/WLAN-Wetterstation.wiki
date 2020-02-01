@@ -1,6 +1,6 @@
 ## Willkommen im WLAN-Wetterstation Wiki!
 
-Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation im ioBroker zur weiteren Verwendung darzustellen. Sie können somit zur Steuerung verschiedenster Arten benutzt werden, oder einfach nur zur Darstellung mittels bspw. VIS und Flot:
+Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation im ioBroker zur weiteren Verwendung darzustellen. Sie können somit zur Steuerung verschiedenster Arten benutzt werden, oder einfach nur zur Anzeige der Wetterdaten mittels bspw. VIS und Flot:
 
 > ***Windgeschwindigkeit > 30km/h --> fahre Markise ein***   
 > ***aktuelle Regenmenge > 0mm --> stelle Gartenbewässerung ein***    
@@ -23,8 +23,11 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation im i
 * Regenmenge Tag
 * Regenmenge Woche
 * Regenmenge Monat
+* Regenmenge Jahr <sup>(1)</sup>
 * Sonnenstrahlung
 * UV Index
 * Zeitpunkt der Messung
+
+<sup>(1)</sup> sofern dies die Wetterstation unterstützt  
 
 [weiter zur Installation](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation)
