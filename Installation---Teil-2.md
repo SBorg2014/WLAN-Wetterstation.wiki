@@ -18,12 +18,13 @@ Das war´s auch schon mit der Konfiguration des Skriptes.
 
 **Erster Test:**
 Am einfachsten wird das Script mit der Option `--debug` gestartet:  
-`./wetterstation.sh --debug` Je nachdem wann die Wetterstation das letzte Datenpaket gesendet hat, kann es nun bis zum eingestellten Intervall dauern bis Daten empfangen werden. Im Beispiel sollten also spätestens nach 60 Sekunden ein Datenpaket eintreffen, und da noch nicht alles installiert wurde, dauert es jetzt zusätzlich noch etwas länger. Also noch eine Minute länger Geduld mitbringen, dann sollte es in etwa so aussehen:
+Wir geben im /home/iobroker-Verzeichnis ein `./wetterstation.sh --debug` Je nachdem wann die Wetterstation das letzte Datenpaket gesendet hat, kann es nun bis zum eingestellten Intervall dauern bis Daten empfangen werden. Im Beispiel sollten also spätestens nach 60 Sekunden ein Datenpaket eintreffen, und da noch nicht alles installiert wurde, dauert es jetzt zusätzlich noch etwas länger. Also noch eine Minute länger Geduld mitbringen, dann sollte es in etwa so aussehen:
 ![Ausgabe der Daten mit Debug-Option](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/debug.png)
 Dabei sollte der Block "Temperatur Innen" ... "Zeitstempel" plausible, aktuelle Werte enthalten. Über "Messwerteblock" werden wir aber Fehler erhalten (der Grund warum es zusätzlich nochmals länger dauerte)!? Wir müssen noch die Datenpunkte im ioBroker anlegen...
 
 **Anlegen der Datenobjekte im ioBroker:**
 Wir öffnen _wetterstation.js_ aus dem Paket mit einem Texteditor, kopieren uns den gesamten Inhalt in die Zwischenablage und wechseln zum ioBroker. Dort wählen wir "Skripte" und legen per Klick auf das "+" ein neues Javascript vom Typ "Javascript" an. Speicherort (unter **common**) und Bezeichnung sind frei wählbar. In dieses leere Skript fügen wir nun den Inhalt der Zwischenablage ein. Falls eine andere Instanz des Javascript-Adapters oder eine andere Datenobjektstruktur benutzt wird, muss noch **let DP="javascript.0.Wetterstation."** angepasst (identische Einstellung wie in der _wetterstation.conf_ unter **PRE_DP**) werden. Beachtet unbedingt den Punkt hinter "Wetterstation"!
+<br /><br />
 ![Datenobjekte in ioBroker](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/objekte_iobroker.png)
 Nun klicken wir auf "Speichern" und in der linken Liste auf das "rote Pausezeichen" bei dem neu angelegtem Skript. Nach ein paar Sekunden können wir dann das Skript durch anklicken des nun "grünen Playsymbols" wieder stoppen. Das Skript legt lediglich die Ordnerstruktur und die Datenobjekte an, damit man dies nicht einzeln per Hand erledigen muss 😉 Es muss nicht laufen und wird nicht mehr gebraucht (kann also sogar gelöscht werden).  
 Wir sind jetzt schon auf der Zielgeraden...   
