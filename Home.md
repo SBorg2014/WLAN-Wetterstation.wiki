@@ -19,7 +19,7 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation im i
 * Windrichtung
 * Luftdruck absolut
 * Luftdruck relativ
-* Regenmenge aktuell
+* Regenrate pro Stunde
 * Regenmenge Tag
 * Regenmenge Woche
 * Regenmenge Monat
