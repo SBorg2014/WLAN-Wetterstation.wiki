@@ -17,6 +17,7 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation im i
 * Windgeschwindigkeit
 * Windgeschwindigkeit maximal
 * Windrichtung
+* Windrichtung als Text <sup>(2)</sup>
 * Luftdruck absolut
 * Luftdruck relativ
 * Regenrate pro Stunde
@@ -24,10 +25,12 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation im i
 * Regenmenge Woche
 * Regenmenge Monat
 * Regenmenge Jahr <sup>(1)</sup>
+* Regenmenge Jahr kumuliert <sup>(2)</sup>
 * Sonnenstrahlung
 * UV Index
 * Zeitpunkt der Messung
 
 <sup>(1)</sup> sofern dies die Wetterstation unterstützt  
+<sup>(2)</sup> wird vom Shell-Skript berechnet
 
 [weiter zur Installation](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation)
