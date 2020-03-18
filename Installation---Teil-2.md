@@ -1,5 +1,5 @@
 ### Einrichtung des Skriptes auf dem Linux-Client
-Wir kopieren die drein Dateien *wetterstation.sh*, *wetterstation.sub* und *wetterstation.conf* aus dem entpackten Package mittels WinSCP in ein Verzeichnis auf dem Linux-Client. Dafür eignet sich ein "home"-Verzeichnis (wir nehmen mal **/home/iobroker** an). 
+Wir kopieren die drei Dateien *wetterstation.sh*, *wetterstation.sub* und *wetterstation.conf* aus dem entpackten Package mittels WinSCP in ein Verzeichnis auf dem Linux-Client. Dafür eignet sich ein "home"-Verzeichnis (wir nehmen mal **/home/iobroker** an). 
 Die _wetterstation.sh_ muss "ausführbar" sein (WinSCP) oder per Putty: `chmod +x wetterstation.sh` im /home/iobroker - Verzeichnis ausführen.
 
 **Konfiguration des Skriptes:**
