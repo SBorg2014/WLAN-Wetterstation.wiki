@@ -35,7 +35,7 @@ Um die Daten der WLAN-Wetterstation einlesen zu können, sind in der App einige 
 ### Vorbereitung zur Installation
 Zuerst laden wir uns das kpl. Package von GitHub herunter. Am besten das aktuelle Release: auf der Hauptseite des Projektes klicken wir auf **[releases](https://github.com/SBorg2014/WLAN-Wetterstation/releases)** --> __Source code (zip)__, speichern und entpacken dieses (_zip_ da wir von einem Windows-Rechner aus installieren wollen). 
 
-> _**Wichtiger Hinweis:**_ Die Dateien _wetterstation.sh_ und _wetterstation.conf_ dürfen **nicht** umbenannt werden!
+> _**Wichtiger Hinweis:**_ Die Dateien _wetterstation.sh_, _wetterstation.sub_ und _wetterstation.conf_ dürfen **nicht** umbenannt werden!
 
 **Benötigte Adapter**
 
