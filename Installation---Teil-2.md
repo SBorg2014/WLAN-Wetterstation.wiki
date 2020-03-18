@@ -1,5 +1,5 @@
 ### Einrichtung des Skriptes auf dem Linux-Client
-Wir kopieren die beiden Dateien *wetterstation.sh* und *wetterstation.conf* aus dem entpackten Package mittels WinSCP in ein Verzeichnis auf dem Linux-Client. Dafür eignet sich ein "home"-Verzeichnis (wir nehmen mal **/home/iobroker** an). 
+Wir kopieren die drein Dateien *wetterstation.sh*, *wetterstation.sub* und *wetterstation.conf* aus dem entpackten Package mittels WinSCP in ein Verzeichnis auf dem Linux-Client. Dafür eignet sich ein "home"-Verzeichnis (wir nehmen mal **/home/iobroker** an). 
 Die _wetterstation.sh_ muss "ausführbar" sein (WinSCP) oder per Putty: `chmod +x wetterstation.sh` im /home/iobroker - Verzeichnis ausführen.
 
 **Konfiguration des Skriptes:**
@@ -39,7 +39,7 @@ Sofern bis hierhin alles geklappt hat, macht es Sinn die Datenaufbereitung dauer
 Wir benutzen im Terminalfenster einen beliebigen Editor (z.B. nano) und bearbeiten den *Autostart* mit `crontab -e` (als Benutzer mit root-Rechten) oder `sudo crontab -e` (falls keine root-Rechte) und erweitern das Dokument zB. ganz am Ende, oder an einer gewünschten Stelle, mit folgenden Zeilen:
 
 **@reboot /home/iobroker/wetterstation.sh &**   
-**2 0 \* \* \* pkill -9 wetterstation.\* && /home/iobroker/wetterstation.sh &**
+**2 0 \* \* \* pkill -9 wetterstation.sh && /home/iobroker/wetterstation.sh &**
 
 (*/home/iobroker* ist das Installationsverzeichnis, ersichtlich in der debug-Ausgabe, *wetterstation.sh* ist der Name des Skriptes). Die zweite Zeile beendet und startet jede Nacht um 0:02 Uhr das Skript neu. 
 
