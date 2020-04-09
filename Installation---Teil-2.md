@@ -35,7 +35,35 @@ Nun sollten alle Fehler weg sein und die Verarbeitung maximal ein Pollintervall 
 
 Sofern bis hierhin alles geklappt hat, macht es Sinn die Datenaufbereitung dauerhaft laufen zu lassen. Dazu muss das Skript als *Autostart* angelegt werden. Vorher noch sicherstellen, dass in der Datei *wetterstation.conf* der Parameter *debug=false* gesetzt ist (bei *true* läuft das Skript nur einmalig!).
 
-**Einstellung als Autostart:**
+***
+
+**Einstellung als Autostart (Möglichkeit #1 per systemd):**
+Sofern möglich sollte diese Variante benutzt werden, da sie wesentlich Anwender freundlicher ist.
+Wir legen zuerst im Terminalfenster die nötige Datei an `sudo nano /etc/systemd/system/wetterstation.service`   
+Diese bekommt folgenden Inhalt:
+>[Unit]  
+>Description=Service für ioBroker Wetterstation   
+>   
+>[Service]   
+>ExecStart=/home/iobroker/wetterstation.sh    
+>   
+>[Install]   
+>WantedBy=multi-user.target   
+
+Die *Beschreibung* ist frei wählbar, der *Service* muss ggf. entsprechend Eurem Pfades angepasst werden, ja nach dem wo Ihr das Skript liegen habt.
+Speichern und mittels `sudo chmod +x /etc/systemd/system/wetterstation.service` ausführbar machen.  
+Damit das Skript verfügbar ist den Daemon neu laden: `sudo systemctl daemon-reload`   
+Damit es beim booten automatisch geladen wird: `sudo systemctl enable wetterstation.service`   
+
+Steuern kann man das Skript dann folgendermaßen:   
+Start: `sudo systemctl start wetterstation`   
+Stop: `sudo systemctl stop wetterstation`   
+Neustart (zB. bei Änderungen): `sudo systemctl restart wetterstation`   
+Status: `sudo systemctl status wetterstation`
+
+***
+
+**Einstellung als Autostart (Möglichkeit #2 per cronjob):**
 Wir benutzen im Terminalfenster einen beliebigen Editor (z.B. nano) und bearbeiten den *Autostart* mit `crontab -e` (als Benutzer mit root-Rechten) oder `sudo crontab -e` (falls keine root-Rechte) und erweitern das Dokument zB. ganz am Ende, oder an einer gewünschten Stelle, mit folgenden Zeilen:
 
 **@reboot /home/iobroker/wetterstation.sh &**   
