@@ -5,4 +5,4 @@ Dieser sollte im Regelfall immer auf *false* stehen. Beim Starten des Skriptes w
 Dahinter steckt einfache Mathematik. *Hole letzten Jahreswert, addiere den aktuellen Tageswert hinzu und schreibe das Ergebnis wieder in den Datenpunkt zurück.* Dies geschieht nur einmal täglich zwischen 23:58 und 0:00 Uhr. Im neuen Jahr muss man dann den Datenpunkt per Hand wieder auf "0" setzen (ev. möchte man ja den Vorjahreswert noch zur Verfügung haben und sich diesen notieren). Genauso muss man bei einem Einstieg mitten im Jahr logischerweise den bisher gefallenen Regen nachtragen, sofern man am Jahresende die korrekte Menge haben möchte. Sonst wird die Regenmenge erst ab Start des Skriptes gezählt 😉
 
 ## Ist es möglich den Batteriestatus der Außeneinheit anzuzeigen ?
-Derzeit leider nein, denn diesen Wert sendet die Außeneinheit nicht (Stand Firmware 1.4.7). 
+Derzeit leider nein, denn diesen Wert sendet die Außeneinheit nicht (Stand Firmware 1.4.9). 
