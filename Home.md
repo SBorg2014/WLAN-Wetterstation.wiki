@@ -32,7 +32,7 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation im i
 * UV Index
 * Zeitpunkt der Messung
 * Wettertrend <sup>(2)</sup>
-* aktuelles Wetter<sup>(2)</sup>
+* aktuelles Wetter <sup>(2)</sup>
 
 <sup>(1)</sup> sofern dies die Wetterstation unterstützt  
 <sup>(2)</sup> wird vom Shell-Skript berechnet
