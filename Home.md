@@ -20,7 +20,9 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation im i
 * Windrichtung als Text <sup>(2)</sup>
 * Luftdruck absolut
 * Luftdruck relativ
+* Luftdrucktendenz <sup>(2)</sup>
 * Regenrate pro Stunde
+* Regenstatus <sup>(2)</sup>
 * Regenmenge Tag
 * Regenmenge Woche
 * Regenmenge Monat
@@ -29,6 +31,8 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation im i
 * Sonnenstrahlung
 * UV Index
 * Zeitpunkt der Messung
+* Wettertrend <sup>(2)</sup>
+* aktuelles Wetter<sup>(2)</sup>
 
 <sup>(1)</sup> sofern dies die Wetterstation unterstützt  
 <sup>(2)</sup> wird vom Shell-Skript berechnet
