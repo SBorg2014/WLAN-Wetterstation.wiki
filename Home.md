@@ -33,8 +33,14 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation im i
 * Zeitpunkt der Messung
 * Wettertrend <sup>(2)</sup>
 * aktuelles Wetter <sup>(2)</sup>
+* Firmwareupgrade verfügbar <sup>(2)</sup>
+* Firmwareversion
+* Sonnenscheindauer Heute, Woche, Monat, Jahr <sup>(2)</sup>
+* UV-Belastung <sup>(2)</sup>
+* Solarenergie Heute, Woche, Monat, Jahr <sup>(2)</sup>
+* Vorjahreswerte von Regenmenge, Sonnenscheindauer und Solarenergie <sup>(2)</sup>
 
 <sup>(1)</sup> sofern dies die Wetterstation unterstützt  
-<sup>(2)</sup> wird vom Shell-Skript berechnet
+<sup>(2)</sup> wird vom Shell-Skript berechnet / erzeugt
 
 [weiter zur Installation](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation)
