@@ -23,6 +23,7 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation im i
 * Luftdrucktendenz <sup>(2)</sup>
 * Regenrate pro Stunde
 * Regenstatus <sup>(2)</sup>
+* letztes Regenereignis und -menge <sup>(2)</sup>
 * Regenmenge Tag
 * Regenmenge Woche
 * Regenmenge Monat
@@ -35,9 +36,9 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation im i
 * aktuelles Wetter <sup>(2)</sup>
 * Firmwareupgrade verfügbar <sup>(2)</sup>
 * Firmwareversion
-* Sonnenscheindauer Heute, Woche, Monat, Jahr <sup>(2)</sup>
+* Sonnenscheindauer Gestern, Heute, Woche, Monat, Jahr <sup>(2)</sup>
 * UV-Belastung <sup>(2)</sup>
-* Solarenergie Heute, Woche, Monat, Jahr <sup>(2)</sup>
+* Solarenergie Gestern, Heute, Woche, Monat, Jahr <sup>(2)</sup>
 * Vorjahreswerte von Regenmenge, Sonnenscheindauer und Solarenergie <sup>(2)</sup>
 
 <sup>(1)</sup> sofern dies die Wetterstation unterstützt  
