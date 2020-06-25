@@ -2,7 +2,10 @@
 Dieser sollte im Regelfall immer auf *false* stehen. Beim Starten des Skriptes wird er **immer** automatisch auf *false* gesetzt. Können zwei aufeinander folgende Datenpakete der Wetterstation nicht empfangen oder dekodiert werden, wird ein interner Fehlerzähler um eins erhöht. Sollte dieser vor dem nächsten Reset (=Neustart des Skriptes) einen Wert von fünf erreichen, wird der Datenpunkt auf *true* gesetzt und weist damit auf einen Fehler hin (bspw. schwache Batterien in der Außeneinheit).
 
 ## Der Datenpunkt "Regen_Jahr_kumuliert" aktualisiert sich nicht bzw. zeigt einen falschen Wert
-Dahinter steckt einfache Mathematik. *Hole letzten Jahreswert, addiere den aktuellen Tageswert hinzu und schreibe das Ergebnis wieder in den Datenpunkt zurück.* Dies geschieht nur einmal täglich zwischen 23:58 und 0:00 Uhr. Im neuen Jahr muss man dann den Datenpunkt per Hand wieder auf "0" setzen (ev. möchte man ja den Vorjahreswert noch zur Verfügung haben und sich diesen notieren). Genauso muss man bei einem Einstieg mitten im Jahr logischerweise den bisher gefallenen Regen nachtragen, sofern man am Jahresende die korrekte Menge haben möchte. Sonst wird die Regenmenge erst ab Start des Skriptes gezählt 😉
+Dahinter steckt einfache Mathematik. *Hole letzten Jahreswert, addiere den aktuellen Tageswert hinzu und schreibe das Ergebnis wieder in den Datenpunkt zurück.* Dies geschieht nur einmal täglich zwischen 23:58 und 0:00 Uhr. Genauso muss man bei einem Einstieg mitten im Jahr logischerweise den bisher gefallenen Regen nachtragen, sofern man am Jahresende die korrekte Menge haben möchte. Sonst wird die Regenmenge erst ab Start des Skriptes gezählt 😉
+
+## Der Datenpunkt "Firmwareversion" zeigt nichts an ##
+Da sich die Firmwareversion nicht sehr häufig ändert wird diese nur einmal täglich gegen 23:58 Uhr (hier laufen verschiedene Routinen ab die nur einmal pro Tag nötig sind) ausgelesen und auf ein Update überprüft. Gegen 0:00 Uhr steht sie dann zur Verfügung.
 
 ## Ist es möglich den Batteriestatus der Außeneinheit anzuzeigen ?
-Derzeit leider nein, denn diesen Wert sendet die Außeneinheit nicht (Stand Firmware 1.4.9). 
+Derzeit leider nein, denn diesen Wert sendet die Außeneinheit nicht (Stand Firmware 1.5.0). 
