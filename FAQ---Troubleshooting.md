@@ -11,6 +11,6 @@ Da sich die Firmwareversion nicht sehr häufig ändert wird diese nur einmal tä
 Derzeit leider nein, denn diesen Wert sendet die Außeneinheit nicht (Stand Firmware 1.5.0). 
 
 ## Trotz Einrichtung nach Anleitung bekomme ich keine Verbindung / Daten
-Eine mögliche Ursache kann eine "falsche" Version des benutzten netcats *nc* sein. Dies ist je nach genutzter Linux-Distribution unterschiedlich. Gerade Proxmox scheint in seiner PVE die **traditional**-Version zu nutzen. Ein Indiz dafür ist, wenn man folgendes probiert: `./wetterstation.sh --data` und ein "...xyz...[xxx.xxx.xxx.xxx] xxx (?) open" erhält.
-Korrekt wäre "Connection to xxx.xxx.xxx.xxx xxxx port [tcp/*] succeeded!"
+Eine mögliche Ursache kann eine "falsche" Version des benutzten netcats *nc* sein. Dieser ist je nach genutzter Linux-Distribution unterschiedlich. Gerade Proxmox scheint in seiner PVE die **traditional**-Version zu nutzen. Ein Indiz dafür ist, wenn man folgendes probiert:<br /> `./wetterstation.sh --data` und ein "...xyz...[xxx.xxx.xxx.xxx] xxx **(?) open**" erhält.<br />
+Korrekt wäre "Connection to xxx.xxx.xxx.xxx xxxx port **[tcp/*] succeeded!**"<br />
 Dann sollte man mal auf die Openbsd-Variante switchen und den Test wiederholen: `[sudo] apt-get install netcat-openbsd`
