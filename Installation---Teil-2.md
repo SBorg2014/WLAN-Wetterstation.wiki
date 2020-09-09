@@ -11,7 +11,7 @@ Um die Konfiguration anpassen zu können ist die Datei *wetterstation.conf* zu e
 - **WS_PORT**: Port an den die Wetterstation sendet. Dies wird in der WS View App eingestellt (Punkt 7 der Einstellungen)
 - **WS_POLL**: Abfrageintervall der Wetterstation. Hier ist der Wert aus der WS View App zu übernehmen (Punkt 8 der Einstellungen)
 - **WS_ID**: Name der Wetterstation. Hier ist der Wert aus der WS View App zu übernehmen (Punkt 5 der Einstellungen)
-- **PRE_DP**: Ort, wo die Datenpunkte mit den Wetterinformationen im ioBroker angelegt werden soll (z.B. javascript.0.Wetterstation, 0_userdata.0.MeinWetter oä.)
+- **PRE_DP**: Ort, wo die Datenpunkte mit den Wetterinformationen im ioBroker angelegt werden soll (z.B. *javascript.0.Wetterstation, 0_userdata.0.MeinWetter* oä.)
 - **SONNENSCHEIN_TXTFORMAT**: in welchem Format die Textanzeige der Sonnenscheindauer erfolgen soll
 
 Das war´s auch schon mit der Konfiguration des Skriptes.
