@@ -8,7 +8,7 @@ Dahinter steckt einfache Mathematik. *Hole letzten Jahreswert, addiere den aktue
 Da sich die Firmwareversion nicht sehr häufig ändert wird diese nur einmal täglich gegen 23:58 Uhr (hier laufen verschiedene Routinen ab die nur einmal pro Tag nötig sind) ausgelesen und auf ein Update überprüft. Gegen 0:00 Uhr steht sie dann zur Verfügung.
 
 ## Ist es möglich den Batteriestatus der Außeneinheit anzuzeigen ?
-Derzeit leider nein, denn diesen Wert sendet die Außeneinheit nicht (Stand Firmware 1.5.0). 
+Derzeit leider nein, denn diesen Wert sendet die Außeneinheit nicht (Stand Firmware 1.5.3). 
 
 ## Trotz Einrichtung nach Anleitung bekomme ich keine Verbindung / Daten
 Eine mögliche Ursache kann eine "falsche" Version des benutzten netcats *nc* sein. Dieser ist je nach genutzter Linux-Distribution unterschiedlich. Gerade Proxmox scheint in seiner PVE die **traditional**-Version zu nutzen. Ein Indiz dafür ist, wenn man folgendes probiert:<br /> `./wetterstation.sh --data` und ein "...xyz...[xxx.xxx.xxx.xxx] xxx **(?) open**" erhält.<br />
