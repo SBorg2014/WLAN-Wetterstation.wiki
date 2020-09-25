@@ -2,4 +2,5 @@
 [Installation - Teil I](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation)<br/>
 [Installation - Teil II](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---Teil-2)<br/>
 [Update auf neue Version](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Update-auf-eine-neue-Version)<br/>
+[Wetterstation-Statistik](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Wetterstation-Statistik)<br/>
 [FAQ / Troubleshooting](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/FAQ---Troubleshooting)<br/>
