@@ -18,10 +18,15 @@ Wir können das Skript nun starten und die Datenpunkte werden im angegebenen Ord
 ![Übersicht der Datenpunkte](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/Wetterstatistik_DP_Uebersicht.png)<br><br>
 Die Datenpunkte im Einzelnen:
  1. **Control** - zeigt einige Informationen an und dient zur weiteren Konfiguration des Skriptes (Einstellungen die man ggf. öfters ändert oder zB. über die VIS verändern möchte). ***Änderungen werden aus Sicherheitsgründen erst zum Schedule ausgeführt!*** Sonst ein falscher Klick und die Daten wären sofort weg...<br>![Datenpunktordner Control](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/Wetterstatistik_DP_Control.png)<br>
-  1.1. *AutoDelete_Data* - wann sollen Daten in **Data** (siehe Punkt 2.) gelöscht werden? (Beispiel 36 wären also nach 3 Jahren). Man sollte 12 Monate vorhalten, Erklärung warum folgt weiter unten.
+  1.1. *AutoDelete_Data* - **[Zahl: 0...n]** wann sollen Daten in **Data** (siehe Punkt 2.) gelöscht werden? (Beispiel 36 wären also nach 3 Jahren). Man sollte mindestens 12 Monate vorhalten, Erklärung warum folgt weiter unten.<br>
+  1.2. *Reset_Jahresstatistik* - **[Boolean: true/false]** bei *true* wird die komplette Jahresstatistik zum Schedule resettet. Die Werte werden "genullt" und ggf. (zB. Höchst-/Tiefstwert) auf Extreme gesetzt, damit dann wieder korrekte Höchst-/Tiefstwerte oä. ermittelt werden können.<br>
+  1.3. *ScriptVersion* - **[Infotext]** zeigt die aktuelle Versionsnummer des Skriptes an<br>
+  1.4. *ScriptVersion_Update* - **[Infotext]** **---** = kein Update auf GitHub verfügbar / **URL** = direkte URL zu GitHub auf das Update<br>
+  1.5. *ScriptVersion_UpdateCheck* - **[Boolean: true/false]** bei *false* wird der automatische Update-Check auf GitHub abgeschaltet. Bei *true* wird die Abfrage ausgeführt (nur zum Schedule).<br>
+  1.6. *Statusmeldung* - **[Infotext]** Meldungen vom Skript: "Skript gestartet", "erfolgreich", *Fehlermeldung*<br>
 
  2. **Data**
 
-
+99999 Werte...
 Bitte daran denken: **Es handelt sich hierbei um eine Statistik, d.h. die Daten können immer erst mit einem Tag Verspätung angezeigt werden!** Ich kann erst bspw. eine Durchschnittstemperatur des Tages berechnen, wenn ich auch alle Messwerte von 0:00 Uhr bis 23:59 Uhr des entsprechenden Tages habe, was erst am Folgetag um 0:00 Uhr der Fall ist.
 <br><br>@work ...
