@@ -53,7 +53,7 @@ Diese bekommt folgenden Inhalt:
 >[Install]   
 >WantedBy=multi-user.target   
 
-Die *Beschreibung* ist frei wählbar, der *Service* muss ggf. entsprechend Eurem Pfades angepasst werden, ja nach dem wo Ihr das Skript liegen habt.
+Die *Beschreibung* ist frei wählbar, der *Service* muss ggf. entsprechend Eurem Pfades angepasst werden, je nach dem wo Ihr das Skript liegen habt.
 Speichern und mittels `sudo chmod +x /etc/systemd/system/wetterstation.service` ausführbar machen.  
 Damit das Skript verfügbar ist den Daemon neu laden: `sudo systemctl daemon-reload`   
 Damit es beim booten automatisch geladen wird: `sudo systemctl enable wetterstation.service`   
