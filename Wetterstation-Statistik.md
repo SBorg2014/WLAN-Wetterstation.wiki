@@ -5,7 +5,7 @@ Die Datenpunkte müssen also unter *javascript* oder *0_userdata* liegen. Die In
 > javascript.1.test.meinWetter.Aussentemperatur <br>
 > 0_userdata.0.Daten.Wetterstation.Aussentemperatur<br>
 ***   
-**Voraussetzung:** laufendes WLAN-Wetterstation Shellscript, laufender Javascript-Adapter im ioBroker, laufende InfluxDB [inkl. logging der benötigten Datenpunkte "Aussentemperatur", "Wind_max" und "Regen_Tag"]<br><br>
+**Voraussetzung:** laufendes WLAN-Wetterstation Shellscript, laufender Javascript- und InfluxDB-Adapter im ioBroker, aktiviertes logging per InfluxDB der drei benötigten Datenpunkte "Aussentemperatur", "Wind_max" und "Regen_Tag" (falls diese noch nicht für Grafana oä. schon geloggt werden)<br><br>
 **Installation:** wir legen ein neues Javascript (siehe zB. beim [Shell-Skript](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---Teil-2) *"Anlegen der Datenobjekte im ioBroker"*) im Ordner *common* an. Wie ihr es nennt, und ob ihr es ggf. in einen Unterordner packt, ist euch überlassen. Ihr kopiert nun einfach den gesamten Inhalt von `wetterstation-statistik.js` in das soeben neu angelegte Javascript und speichert es.<br><br>
 **Begrifflichkeiten** 
   * **Schedule** = Der Zeitpunkt wann das Skript ausgeführt wird ("Zeitplan" im Skript). Per Default 1:03 Uhr
