@@ -5,7 +5,7 @@ Die _wetterstation.sh_ muss "ausführbar" sein (WinSCP) oder per Putty: `chmod +
 **Konfiguration des Skriptes:**
 
 Um die Konfiguration anpassen zu können ist die Datei *wetterstation.conf* zu editieren (z.B. mittels "nano").
- > **Wichtig:** Möchte man später das Addon `Wetterstation-Statistik` nutzen, so **müssen** die Datenpunkte unter *javascript.x* oder *0_userdate.x* (x = Instanz; normalerweise "0") verbleiben, da nur hier der Javascript-Adapter das anlegen von Ordnern/Datenpunkten zulässt! Auch die Bezeichnungen wie bspw. "Aussentemperatur" der Datenpunkte dürfen nicht geändert werden, da dass Addon genau auf diese Bezeichnung später zugreift.
+ > **Wichtig:** Möchte man später das Addon `Wetterstation-Statistik` nutzen, so **müssen** die Datenpunkte unter *javascript.x* oder *0_userdata.x* (x = Instanz; normalerweise "0") verbleiben, da nur hier der Javascript-Adapter das anlegen von Ordnern/Datenpunkten zulässt! Auch die Bezeichnungen wie bspw. "Aussentemperatur" der Datenpunkte dürfen nicht geändert werden, da dass Addon genau auf diese Bezeichnung später zugreift.
 
 Folgende Parameter sind den eigenen Gegebenheiten einzustellen:
 
