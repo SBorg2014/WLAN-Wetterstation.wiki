@@ -6,8 +6,8 @@ Bei der User-Registrierung sollte man wie üblich ein Passwort benutzen welches 
 
 ## Installation
 Wir öffnen ein Terminal und wechseln in das Installationsverzeichnis des WLAN-Shellskriptes. Dort rufen wir `./wetterstation.sh --osem_reg` auf. Dies kann bei laufender Wetterstation-Instanz erfolgen, ein vorheriges beenden ist nicht nötig.<br>
-Sollte "jq" (siehe oben) nicht auf dem System installiert sein, wird dies nun versucht. Dafür ist die Eingabe des root-Passworts nötig. Ansonsten muss man "jq" selbst von Hand passend zur eigenen Distribution installieren. Ohne "jq" funktioniert OSEM nicht!
->Für alle Eingaben gilt: drücken von `ENTER` hat dieselbe Auswirkung bei [Ja/Nein] - Eingaben wie die Eingabe von **Nein**. Die Eingabe muss so stattfinden wie in der Auswahl angegeben. Ein "J" genügt bspw. nicht bei "Ja". Alle Eingaben mit `ENTER` bestätigt beendet das Skript ohne jegliche Änderungen durchzuführen.<br>Eine Syntax-Prüfung ob die Eingaben valide sind erfolgt nicht! Dies bekommt man spätestens durch eine abschließende Fehlermeldung bei der Ausführung mitgeteilt. 
+Sollte "jq" (siehe oben) nicht auf dem System installiert sein, wird nun versucht diesen zu installieren. Dafür ist die Eingabe des root-Passwortes nötig. Ansonsten muss man "jq" selbst von Hand passend zur eigenen Distribution installieren. Ohne "jq" funktioniert OSEM nicht!
+>Für alle Eingaben gilt: drücken von `ENTER` hat dieselbe Auswirkung bei [Ja/Nein] - Eingaben wie die Eingabe von **Nein**. Die Eingabe muss so stattfinden wie in der Auswahl angegeben. Ein "J" genügt bspw. nicht bei "Ja". Werden alle Eingaben mit `ENTER` bestätigt beendet sich das Skript ohne jegliche Änderungen durchzuführen.<br>Eine Syntax-Prüfung ob die Eingaben valide sind erfolgt nicht! Dies bekommt man spätestens durch eine abschließende Fehlermeldung bei der Ausführung mitgeteilt. 
 
 ### 1. Useraccount registrieren
 Falls man schon einen Account hat oder diesen lieber über die Webseite anlegen möchte (dann jetzt durchführen und erst dann hier weiter machen: `ENTER` drücken und direkt zu Punkt #2 springen), sonst mit der Einrichtung eines neuen User-Accounts beginnen.<br>
