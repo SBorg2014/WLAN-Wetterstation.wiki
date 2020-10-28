@@ -26,7 +26,7 @@ Wir loggen uns in unseren Account auf OSEM ein und kopieren uns unter
 * und unter der gewählten SenseBox noch --> Editieren --> Sicherheit >> den "Schlüssel" (=Security-Token; Anzeige über das "Auge" aktivieren)  
 und setzen gleich noch bei *Box Authentifizierung aktivieren* einen Haken (damit nicht *jeder* einfach Daten in unsere SenseBox schicken kann)
 
-Beides tragen wir nun mittels Editors wie bspw. "nano" in die wetterstation.conf ein und speichern die Änderungen ab: 'nano ./wetterstation.conf':
+Beides tragen wir nun mittels Editors wie bspw. "nano" in die wetterstation.conf ein und speichern die Änderungen ab: `nano ./wetterstation.conf`:
 ![wetterstation.conf](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/OSEM%20Wetterstation_conf.png)
 
 ### 3. Sensoren registrieren
