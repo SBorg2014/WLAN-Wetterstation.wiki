@@ -11,8 +11,23 @@ Wir öffnen ein Terminal und wechseln in das Installationsverzeichnis des WLAN-S
 ### 1. Useraccount registrieren
 Falls man schon einen Account hat oder diesen lieber über die Webseite anlegen möchte (dann jetzt durchführen und erst dann hier weiter machen): `ENTER` und zu Punkt #2 springen.<br>
 Die Einrichtung ist selbsterklärend:
+![Userregistrierung](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/OSEM_User.png)
+
+Mit dem abschließendem `J` wird der Account angelegt und man muss nun die Email-Adresse per Link in der empfangenen Email im Posteingang der hinterlegten Email-Adresse bestätigen. Da dort auch weitere Emails landen falls man Änderungen vornimmt, sollte dies keine Einmal-/Wegwerf-Email-Adresse sein.
 
 ### 2. SenseBox registrieren
+Im Installationsverzeichnis des WLAN-Shellskriptes rufen wir (kommend von #1 abermals) `./wetterstation.sh --osem_reg` auf und überspringen die Abfrage *Neuen SenseBox-User registrieren* mittels `ENTER`.<br>
+Die Geolocation lässt sich bspw. über [https://www.gpskoordinaten.de/](https://www.gpskoordinaten.de/) oder ähnliche ermitteln:
+![SenseBox-Registrierung](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/OSEM%20SenseBox.png)
+
+Wir loggen uns in unseren Account auf OSEM ein und kopieren uns unter
+* Usermenü (ganz rechts oben auf der Seite) --> Dashboard die SenseBox-ID
+* und unter der gewählten SenseBox noch --> Editieren --> Sicherheit den "Schlüssel" (=Security-Token; Anzeige über das "Auge" aktivieren)  
+und setzen gleich noch bei *Box Authentifizierung aktivieren* einen Haken (damit nicht *jeder* einfach Daten in unsere SenseBox schicken kann)
+
+Beides tragen wir nun mittels Editors wie bspw. "nano" in die wetterstation.conf ein: 'nano ./wetterstation.conf':
+![wetterstation.conf](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/OSEM%20Wetterstation_conf.png)
+
 ### 3. Sensoren registrieren
 
 <br>@work...
