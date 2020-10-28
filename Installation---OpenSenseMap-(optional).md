@@ -9,7 +9,7 @@ Wir öffnen ein Terminal und wechseln in das Installationsverzeichnis des WLAN-S
 >Für alle Eingaben gilt: drücken von `ENTER` hat dieselbe Auswirkung bei [Ja/Nein] - Eingaben wie die Eingabe von **Nein**. Die Eingabe muss so stattfinden wie in der Auswahl angegeben. Ein "J" genügt bspw. nicht bei "Ja". Alle Eingaben mit `ENTER` bestätigt beendet das Skript ohne jegliche Änderungen durchzuführen.
 
 ### 1. Useraccount registrieren
-Falls man schon einen Account hat oder diesen lieber über die Webseite anlegen möchte (dann jetzt durchführen und erst dann hier weiter machen): `ENTER` und zu Punkt #2 springen.<br>
+Falls man schon einen Account hat oder diesen lieber über die Webseite anlegen möchte (dann jetzt durchführen und erst dann hier weiter machen: `ENTER` und zu Punkt #2 springen)<br>
 Die Einrichtung ist selbsterklärend:
 ![Userregistrierung](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/OSEM_User.png)
 
