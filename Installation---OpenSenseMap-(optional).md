@@ -1,6 +1,6 @@
-Die Bereitstellung der Messdaten auf [OpenSenseMap](https://opensensemap.org) ist optional und lässt sich jederzeit aktivieren oder auch wieder deaktivieren. OpenSenseMap (im folgenden OSEM genannt) wird erst ab Version 1.4.0 des WLAN-Shellskriptes unterstützt. Benötigt wird noch "jq" für Linux. Dies ist ein wenige kByte großer JSON-Parser und wird vom Skript installiert falls auf dem System nicht vorhanden.
+Die Bereitstellung der Messdaten auf [OpenSenseMap](https://opensensemap.org) ist optional und lässt sich jederzeit aktivieren oder auch wieder deaktivieren. OpenSenseMap (im folgenden OSEM genannt) wird erst ab Version 1.4.0 des WLAN-Shellskriptes unterstützt. Benötigt wird noch "jq" für Linux. Dies ist ein wenige kByte großer JSON-Parser und wird beim Aufruf des Shell-Skriptes installiert falls auf dem System nicht vorhanden.
 
-Die Installation kann komplett durch das WLAN-Shellskript erfolgen (neuen User, SenseBox und Sensoren registrieren) oder auch nur in Teilen, bei bestehendem User-Account oder bereits bestehender SenseBox.
+Die Installation von OSEM kann komplett durch das WLAN-Shellskript erfolgen (neuen User, SenseBox und Sensoren registrieren) oder auch nur in Teilen, bei bestehendem User-Account oder bereits bestehender SenseBox.
 
 Bei der User-Registrierung sollte man wie üblich ein Passwort benutzen welches sonst nirgends Anwendung findet. So ist im Zweifelsfall bei einer Kompromittierung nur ein Dienst betroffen. Außerdem wird das Passwort im Klartext in der Konfigurationsdatei gespeichert. Somit *könnte* jeder der Zugriff auf das System erlangt und weiß wonach er zu suchen hat das Passwort herausfinden.
 
