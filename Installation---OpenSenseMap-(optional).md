@@ -31,5 +31,8 @@ Beides tragen wir nun mittels Editors wie bspw. "nano" in die wetterstation.conf
 
 ### 3. Sensoren registrieren
 Im Installationsverzeichnis des WLAN-Shellskriptes rufen wir (letztmalig) `./wetterstation.sh --osem_reg` auf und überspringen die Abfrage *Neuen SenseBox-User registrieren* und *Neue SenseBox registrieren* jeweils mittels `ENTER`.<br>
+![OSEM Sensoren](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/OSEM%20Sensoren.png)
 
-<br>@work...
+Ist die Registrierung der Sensoren abgeschlossen, bleibt die Beantwortung der letzten Frage übrig. Soll OSEM nun aktiviert werden und der dafür nötige Neustart des Service (cronjob-User müssen per Hand neu starten) durchgeführt werden?
+
+Die jederzeit mögliche (De-)Aktivierung erfolgt in der "wetterstation.conf" über den Parameter **openSenseMap=[true/false]** und Neustart des Services/Skriptes.
