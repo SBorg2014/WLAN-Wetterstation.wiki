@@ -1,4 +1,4 @@
-Die Bereitstellung der Messdaten auf [OpenSenseMap](https://opensensemap.org) ist optional und lässt sich jederzeit aktivieren oder auch wieder deaktivieren. OpenSenseMap (im folgenden OSEM genannt) wird erst ab Version 1.4.0 des WLAN-Shellskriptes unterstützt.
+Die Bereitstellung der Messdaten auf [OpenSenseMap](https://opensensemap.org) ist optional und lässt sich jederzeit aktivieren oder auch wieder deaktivieren. OpenSenseMap (im folgenden OSEM genannt) wird erst ab Version 1.4.0 des WLAN-Shellskriptes unterstützt. Benötigt wird noch "jq" für Linux. Dies ist ein wenige kByte großer JSON-Parser und wird vom Skript installiert falls auf dem System nicht vorhanden.
 
 Die Installation kann komplett durch das WLAN-Shellskript erfolgen (neuen User, SenseBox und Sensoren registrieren) oder auch nur in Teilen, bei bestehendem User-Account oder bereits bestehender SenseBox.
 
@@ -6,6 +6,7 @@ Bei der User-Registrierung sollte man wie üblich ein Passwort benutzen welches 
 
 ## Installation
 Wir öffnen ein Terminal und wechseln in das Installationsverzeichnis des WLAN-Shellskriptes. Dort rufen wir `./wetterstation.sh --osem_reg` auf. Dies kann bei laufender Wetterstation-Instanz erfolgen, ein vorheriges beenden ist nicht nötig.<br>
+Sollte "jq" (siehe oben) nicht auf dem System installiert sein, wird dies nun versucht. Dafür ist die Eingabe des root-Passworts nötig. Ansonsten muss man "jq" selbst von Hand passend zur eigenen Distribution installieren. Ohne "jq" funktioniert OSEM nicht!
 >Für alle Eingaben gilt: drücken von `ENTER` hat dieselbe Auswirkung bei [Ja/Nein] - Eingaben wie die Eingabe von **Nein**. Die Eingabe muss so stattfinden wie in der Auswahl angegeben. Ein "J" genügt bspw. nicht bei "Ja". Alle Eingaben mit `ENTER` bestätigt beendet das Skript ohne jegliche Änderungen durchzuführen.<br>Eine Syntax-Prüfung ob die Eingaben valide sind erfolgt nicht! Dies bekommt man spätestens durch eine abschließende Fehlermeldung bei der Ausführung mitgeteilt. 
 
 ### 1. Useraccount registrieren
@@ -21,13 +22,14 @@ Die Geolocation lässt sich bspw. über [https://www.gpskoordinaten.de/](https:/
 ![SenseBox-Registrierung](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/OSEM%20SenseBox.png)
 
 Wir loggen uns in unseren Account auf OSEM ein und kopieren uns unter
-* Usermenü (ganz rechts oben auf der Seite) --> Dashboard die SenseBox-ID
-* und unter der gewählten SenseBox noch --> Editieren --> Sicherheit den "Schlüssel" (=Security-Token; Anzeige über das "Auge" aktivieren)  
+* Usermenü (ganz rechts oben auf der Seite) --> Dashboard >> die SenseBox-ID
+* und unter der gewählten SenseBox noch --> Editieren --> Sicherheit >> den "Schlüssel" (=Security-Token; Anzeige über das "Auge" aktivieren)  
 und setzen gleich noch bei *Box Authentifizierung aktivieren* einen Haken (damit nicht *jeder* einfach Daten in unsere SenseBox schicken kann)
 
-Beides tragen wir nun mittels Editors wie bspw. "nano" in die wetterstation.conf ein: 'nano ./wetterstation.conf':
+Beides tragen wir nun mittels Editors wie bspw. "nano" in die wetterstation.conf ein und speichern die Änderungen ab: 'nano ./wetterstation.conf':
 ![wetterstation.conf](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/OSEM%20Wetterstation_conf.png)
 
 ### 3. Sensoren registrieren
+Im Installationsverzeichnis des WLAN-Shellskriptes rufen wir (letztmalig) `./wetterstation.sh --osem_reg` auf und überspringen die Abfrage *Neuen SenseBox-User registrieren* und *Neue SenseBox registrieren* jeweils mittels `ENTER`.<br>
 
 <br>@work...
