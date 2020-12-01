@@ -44,4 +44,6 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation im i
 <sup>(1)</sup> sofern dies die Wetterstation unterstützt  
 <sup>(2)</sup> wird vom Shell-Skript berechnet / erzeugt
 
+Alternativ können als Option die Daten auch ab V1.4.0 an [OpenSenseMap](https://opensensemap.org) übertragen werden.
+
 [weiter zur Installation](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation)
