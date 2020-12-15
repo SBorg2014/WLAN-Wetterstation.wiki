@@ -7,7 +7,7 @@ Die Installation bedarf zwar etwas Aufwand, stellt aber selbst für Ungeübte ke
 - zumindest temporär einen Internetzugang
 - einen Terminal-Client zum verbinden Windows-PC <--> Linux-Device wie bspw. *Putty** oä.
 - der Einfachheit halber ein Datentransferprogramm wie bspw. *WinSCP**
-- eine WLAN fähige Wetterstation die ihre Daten im "Wunderground"-Format sendet  
+- eine WLAN fähige Wetterstation die ihre Daten im "Wunderground"- oder "Ecowitt"-Format sendet  
 
 \* in der weiteren Anleitung gehen wir von diesen Programmen aus
 
@@ -19,6 +19,7 @@ Das Linux-Device kann z.B. der ioBroker-Server selbst sein (solange er unter Lin
 
 Um die Daten der WLAN-Wetterstation einlesen zu können, sind in der App einige Einstellungen vorzunehmen. Dies kann entweder bei der Erstinstallation oder auch später erfolgen (In den App-Einstellungen unter "Device List"). Aktuelle Version der App erforderlich, damit "customized server" überhaupt erst erscheint (am Ende der möglichen Wetterdienste). 
 
+Bei Nutzung des "Wunderground"-Protokolles:<br>
 ![Relevante Einstellungen in WS View](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/WS_View_Config_Felder.png)
 
 1) Customized Server: muss eingeschaltet sein (Enable)
