@@ -9,9 +9,9 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation im i
 
 ### Bisher werden unterstützt:
 * Innentemperatur
-* Aussentemperatur
+* Außentemperatur
 * Taupunkt
-* Chillfaktor
+* gefühlte Temperatur
 * Luftfeuchtigkeit Innen
 * Luftfeuchtigkeit Außen
 * Windgeschwindigkeit
