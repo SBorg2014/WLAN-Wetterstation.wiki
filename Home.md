@@ -1,6 +1,6 @@
 ## Willkommen im WLAN-Wetterstation Wiki!
 
-Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation im ioBroker zur weiteren Verwendung darzustellen. Sie können somit zur Steuerung verschiedenster Arten benutzt werden, oder einfach nur zur Anzeige der Wetterdaten mittels bspw. VIS und Flot:
+Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/oder mit Hilfe eines Gateways und Zusatzsensoren im ioBroker zur weiteren Verwendung darzustellen. Sie können somit zur Steuerung verschiedenster Arten benutzt werden, oder einfach nur zur Anzeige der Wetterdaten mittels bspw. VIS und Flot:
 
 > ***Windgeschwindigkeit > 30km/h --> fahre Markise ein***   
 > ***aktuelle Regenmenge > 0mm --> stelle Gartenbewässerung ein***    
@@ -10,8 +10,8 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation im i
 ### Bisher werden unterstützt:
 * Innentemperatur
 * Außentemperatur
-* Taupunkt
-* gefühlte Temperatur
+* Taupunkt <sup>(3)</sup>
+* gefühlte Temperatur <sup>(3)</sup>
 * Luftfeuchtigkeit Innen
 * Luftfeuchtigkeit Außen
 * Windgeschwindigkeit
@@ -39,10 +39,18 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation im i
 * Sonnenscheindauer Gestern, Heute, Woche, Monat, Jahr <sup>(2)</sup>
 * UV-Belastung <sup>(2)</sup>
 * Solarenergie Gestern, Heute, Woche, Monat, Jahr <sup>(2)</sup>
-* Vorjahreswerte von Regenmenge, Sonnenscheindauer und Solarenergie <sup>(2)</sup>
-
+* Vorjahreswerte von Regenmenge, Sonnenscheindauer und Solarenergie <sup>(2)</sup>   
+   
+   
+**Zusatzsensoren (mittels Station oder Gateway DP1500/GW1000):**
+- bis zu 8 Stück DP50/WH31 Temperatur-/Luftfeuchtigkeit-Sensoren
+- ein DP60/WH57 Blitzsensor
+- bis zu 8 Stück DP100/WH51 Bodenfeuchte-Sensoren   
+   
+   
 <sup>(1)</sup> sofern dies die Wetterstation unterstützt  
-<sup>(2)</sup> wird vom Shell-Skript berechnet / erzeugt
+<sup>(2)</sup> wird vom Shell-Skript berechnet / erzeugt   
+<sup>(3)</sup> bei Nutzung des Ecowitt-Protokolls vom Skript berechnet   
 
 Alternativ können als Option die Daten auch ab V1.4.0 an [OpenSenseMap](https://opensensemap.org) übertragen werden.
 
