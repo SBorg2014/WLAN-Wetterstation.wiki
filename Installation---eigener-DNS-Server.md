@@ -12,5 +12,5 @@ Nichts anderes macht auch die Wetterstation, nur eben mit anderer Adresse und IP
 
 Hier setzt nun der "Trick" an. Wir nutzen einen eigenen DNS-Server wie bspw. *dnsmasq* oder *Pi-hole*, um die Anfragen an Wunderground/Ecowitt nicht mehr ins WWW zu lassen, sondern "verbiegen" sie in unser eigens Netzwerk auf unseren eigenen Wetterdienst-Server (oder einfach ausgedrückt auf den Rechner, auf dem das WLAN-Wetterstationskript läuft).
 
-@work
+Für Pi-hole hat **XxJooO** freundlicherweise eine sehr ausführliche Beschreibung erstellt: [ioBroker-Forum](https://forum.iobroker.net/topic/41901/wlan-wetterstation-sborg-alternative-installation)
 
