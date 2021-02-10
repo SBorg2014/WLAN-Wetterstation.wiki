@@ -39,6 +39,7 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/
 * Sonnenscheindauer Gestern, Heute, Woche, Monat, Jahr <sup>(2)</sup>
 * UV-Belastung <sup>(2)</sup>
 * Hitzeindex <sup>(2)</sup>
+* Min/Max/Avg Aussentemperatur vor einem Jahr <sup>(2)</sup>
 * Solarenergie Gestern, Heute, Woche, Monat, Jahr <sup>(2)</sup>
 * Vorjahreswerte von Regenmenge, Sonnenscheindauer und Solarenergie <sup>(2)</sup>   
    
@@ -46,6 +47,7 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/
 **Zusatzsensoren (mittels Station oder Gateway DP1500/GW1000):**
 - bis zu 8 Stück DP50/WH31 Temperatur-/Luftfeuchtigkeit-Sensoren
 - ein DP60/WH57 Blitzsensor
+- bis zu 4 Stück DP70/WH55 Wasserleckage-Sensoren
 - bis zu 8 Stück DP100/WH51 Bodenfeuchte-Sensoren
 - bis zu 4 Stück DP200/WH43 PM2.5 Feinstaub-Sensoren      
    
