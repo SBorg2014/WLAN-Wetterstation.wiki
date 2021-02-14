@@ -19,7 +19,7 @@ Folgende Parameter sind den eigenen Gegebenheiten einzustellen:
 - **WS_POLL**: Abfrageintervall der Wetterstation. Hier ist der Wert aus der WS View App zu übernehmen (Punkt 8 der Einstellungen)
 - **WS_ID**: Name der Wetterstation. Hier ist der Wert aus der WS View App zu übernehmen (Punkt 5 der Einstellungen)
 - **PRE_DP**: Ort, wo die Datenpunkte mit den Wetterinformationen im ioBroker angelegt werden soll (z.B. ***javascript.0.Wetterstation*** oder ***0_userdata.0.MeinWetter*** oä.)
-- **INFLUX_xxx**: IP, Port, Name der Datenbank, (ggf. Username und Passwort) der Influxdatenbank. Wird für die Datenpunkte Min-/Max-Aussentemperatur der letzten 24 Stunden und Min-/Max-/AVG-Aussentemperatur vor einem Jahr benötigt (diiese bleiben sonst leer).
+- **INFLUX_xxx**: IP, Port, Name der Datenbank, (ggf. Username und Passwort) der Influxdatenbank. Wird für die Datenpunkte Min-/Max-Aussentemperatur der letzten 24 Stunden und Min-/Max-/AVG-Aussentemperatur vor einem Jahr benötigt (diese bleiben sonst leer).
 - **SONNENSCHEIN_TXTFORMAT**: in welchem Format die Textanzeige der Sonnenscheindauer erfolgen soll
 - **OpenSenseMap**: siehe bei Installation OpenSenseMap
 
