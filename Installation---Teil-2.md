@@ -10,7 +10,7 @@ Um die Konfiguration anpassen zu können ist die Datei *wetterstation.conf* zu e
 Folgende Parameter sind den eigenen Gegebenheiten einzustellen:
 
 - **debug**: Ausgabe der Messwerte, mögliche Parameter sind true oder false, default _false_. Für den Erstversuch hilfreich, um zu sehen ob die Daten korrekt ankommen (gleiche Funktion wie der Aufruf mittels _--debug_). Bei _true_ wird die Ausführung des Skriptes aber nach einem Durchlauf abgebrochen!
-- **IPP**: IP-Adresse des ioBrokers samt Port des Simple-RESTful Adapters. Format ist xxx.xxx.xxx.xxx:port_nr (z.B. 192.168.1.3:8087)
+- **IPP**: IP-Adresse des ioBrokers samt Port des Simple-RESTful Adapters. Format ist xxx.xxx.xxx.xxx:port_nr (z.B. 192.168.1.100:8087)
 - **WS_PROTOKOLL**: je nach gewähltem Protokoll in der APP
 - **ANZAHL_DPxxx**: Anzahl der benutzten DP50/60/70/100/200 Zusatzsensoren
 - **WEB**<sup>(1)</sup>: HTTP oder HTTPS, je nachdem ob die Übertragung der Daten (un)verschlüsselt erfolgen soll. Dies muss natürlich dann auch im Simple-RESTful Adapter des ioBrokers aktiviert sein.
@@ -19,7 +19,7 @@ Folgende Parameter sind den eigenen Gegebenheiten einzustellen:
 - **WS_POLL**: Abfrageintervall der Wetterstation. Hier ist der Wert aus der WS View App zu übernehmen (Punkt 8 der Einstellungen)
 - **WS_ID**: Name der Wetterstation. Hier ist der Wert aus der WS View App zu übernehmen (Punkt 5 der Einstellungen)
 - **PRE_DP**: Ort, wo die Datenpunkte mit den Wetterinformationen im ioBroker angelegt werden soll (z.B. ***javascript.0.Wetterstation*** oder ***0_userdata.0.MeinWetter*** oä.)
-- **INFLUX_xxx**: IP, Port, Name der Datenbank, (ggf. Username und Passwort) der Influxdatenbank. Wird für die Datenpunkte Min-/Max-Aussentemperatur der letzten 24 Stunden und Min-/Max-/AVG-Aussentemperatur vor einem Jahr benötigt (bleiben sonst leer).
+- **INFLUX_xxx**: IP, Port, Name der Datenbank, (ggf. Username und Passwort) der Influxdatenbank. Wird für die Datenpunkte Min-/Max-Aussentemperatur der letzten 24 Stunden und Min-/Max-/AVG-Aussentemperatur vor einem Jahr benötigt (diiese bleiben sonst leer).
 - **SONNENSCHEIN_TXTFORMAT**: in welchem Format die Textanzeige der Sonnenscheindauer erfolgen soll
 - **OpenSenseMap**: siehe bei Installation OpenSenseMap
 
