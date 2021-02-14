@@ -29,7 +29,7 @@ Das war´s auch schon mit der Konfiguration des Skriptes.
 
 **Anlegen der Datenobjekte im ioBroker:**
 Wir öffnen _wetterstation.js_ aus dem Paket mit einem Texteditor, kopieren uns den gesamten Inhalt in die Zwischenablage und wechseln zum ioBroker. Dort wählen wir "Skripte" und legen per Klick auf das "+" ein neues Javascript vom Typ "Javascript" an. Speicherort (unter **common**) und Bezeichnung sind frei wählbar. In dieses leere Skript fügen wir nun den Inhalt der Zwischenablage ein. Falls eine andere Instanz des Javascript-Adapters oder eine andere Datenobjektstruktur benutzt wird, muss noch **let DP="javascript.0.Wetterstation."** angepasst (identische Einstellung wie in der _wetterstation.conf_ unter **PRE_DP**) werden. Beachtet unbedingt den Punkt hinter "Wetterstation"!
-Falls das Gateway und/oder Zusatzsensoren (DP50/60/100) benutzt werden muss noch **let GATEWAY=false;** auf *true* umgestellt werden.
+Falls das Gateway und/oder Zusatzsensoren (DP50/60/70/100/200) benutzt werden muss deren Anzahl nun noch eingetragen werden.
 <br /><br />
 ![Datenobjekte in ioBroker](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/objekte_iobroker.png)
 Nun klicken wir auf "Speichern" und in der linken Liste auf das "rote Pausezeichen" bei dem neu angelegtem Skript. Nach ein paar Sekunden können wir dann das Skript durch anklicken des nun "grünen Playsymbols" wieder stoppen. Das Skript legt lediglich die Ordnerstruktur und die Datenobjekte an, damit man dies nicht einzeln per Hand erledigen muss 😉 Es muss nicht laufen und wird nicht mehr gebraucht (kann also sogar gelöscht werden).  
