@@ -39,7 +39,8 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/
 * Sonnenscheindauer Gestern, Heute, Woche, Monat, Jahr <sup>(2)</sup>
 * UV-Belastung <sup>(2)</sup>
 * Hitzeindex <sup>(2)</sup>
-* Min/Max/Avg Aussentemperatur vor einem Jahr <sup>(2)</sup>
+* Min/Max Außentemperatur der letzten 24 Stunden<sup>(2)</sup>
+* Min/Max/Avg Außentemperatur vor einem Jahr <sup>(2)</sup>
 * Solarenergie Gestern, Heute, Woche, Monat, Jahr <sup>(2)</sup>
 * Vorjahreswerte von Regenmenge, Sonnenscheindauer und Solarenergie <sup>(2)</sup>   
    
