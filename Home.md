@@ -39,8 +39,8 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/
 * Sonnenscheindauer Gestern, Heute, Woche, Monat, Jahr <sup>(2)</sup>
 * UV-Belastung <sup>(2)</sup>
 * Hitzeindex <sup>(2)</sup>
-* Min/Max Außentemperatur der letzten 24 Stunden<sup>(2)</sup>
-* Min/Max/Avg Außentemperatur vor einem Jahr <sup>(2)</sup>
+* Min/Max Außentemperatur der letzten 24 Stunden <sup>(2)(4)</sup>
+* Min/Max/Avg Außentemperatur vor einem Jahr <sup>(2)(4)</sup>
 * Solarenergie Gestern, Heute, Woche, Monat, Jahr <sup>(2)</sup>
 * Vorjahreswerte von Regenmenge, Sonnenscheindauer und Solarenergie <sup>(2)</sup>   
    
@@ -52,9 +52,12 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/
 - bis zu 8 Stück DP100/WH51 Bodenfeuchte-Sensoren
 - bis zu 4 Stück DP200/WH43 PM2.5 Feinstaub-Sensoren      
    
+***   
+      
 <sup>(1)</sup> sofern dies die Wetterstation unterstützt  
 <sup>(2)</sup> wird vom Shell-Skript berechnet / erzeugt   
 <sup>(3)</sup> bei Nutzung des Ecowitt-Protokolls vom Skript berechnet   
+<sup>(4)</sup> benötigt logging per InfluxDB + Aktivierung in der wetterstation.conf   
 
 Alternativ können als Option die Daten auch ab V1.4.0 an [OpenSenseMap](https://opensensemap.org) übertragen werden.
 
