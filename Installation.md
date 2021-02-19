@@ -34,10 +34,24 @@ Bei Nutzung des "Wunderground"-Protokolles:<br>
 \* Bei einigen Linux-Distributionen benötigen Ports unter 1025 root-Rechte. Sollte es beim testen zu einem Fehler wie **nc: permission denied** kommen, dann einen Port größer als 1024 nutzen.
 <br>
 
+
+***
+
+
 Bei Nutzung des "Ecowitt"-Protokolles:<br>
 ![Relevante Einstellungen in WS View](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/WS_View_Config_Ecowitt.png)
+   
+* Customized Server: muss eingeschaltet sein (Enable)   
+* Protocol type same as: Ecowitt auswählen
+* Server IP/Hostname: IP-Adresse des Rechners (_**"Linux-Client"**_) der die Daten verarbeiten soll (im Format xxx.xxx.xxx.xxx), dorthin werden die Daten gesendet. [Beispiel: 192.168.1.3]
+* Path: **/**
+* Port: Die Portnummer ist innerhalb des zulässigen Bereichs beliebig wählbar, muss aber frei\* sein. Wird später in der Datei _wetterstation.conf_ benötigt (_**WS_PORT**_) [Beispiel: 1080]
+* Upload interval: zeitliche Schrittweite der Datensendung, wird ebenso in der Datei _wetterstation.conf_ benötigt (_**WS_POLL**_). Mindestwert sind 16 Sekunden. Einige Stationen senden im Mindestintervall von 30 Sekunden, obwohl lt. App der Mindestwert 16 Sekunden beträgt.  
 
+\* Bei einigen Linux-Distributionen benötigen Ports unter 1025 root-Rechte. Sollte es beim testen zu einem Fehler wie **nc: permission denied** kommen, dann einen Port größer als 1024 nutzen.
+<br>
 
+***
 
 ### Vorbereitung zur Installation
 Zuerst laden wir uns das kpl. Package von GitHub herunter. Am besten das aktuelle Release: auf der Hauptseite des Projektes klicken wir auf **[releases](https://github.com/SBorg2014/WLAN-Wetterstation/releases)** --> __Source code (zip)__, speichern und entpacken dieses (_zip_ da wir von einem Windows-Rechner aus installieren wollen). 
@@ -53,3 +67,5 @@ Um WLAN-Wetterstation verwenden zu können ist der **Simple RESTful API** Adapte
 Das Vorhandensein der Funktion "bc" und "jq" ist auf dem Linux-Client notwendig. Wir öffnen eine Terminal-Sitzung mittels Putty zum Linux-Client und prüfen das Vorhandensein von "bc" mittels `which bc` und "jq" mittels `which jq` Bei einer Rückmeldung von bspw. "/usr/bin/bc" ist "bc" (analog "jq") installiert, passiert nichts, muss es installiert werden. Im Zweifel ist eine Installation empfehlenswert. Dabei wird es entweder installiert, geupdated oder es passiert einfach nichts. Die Installation erfolgt mit root-Rechten. Dazu `sudo apt-get install -y bc jq` (sofern aktuell keine root-Rechte des Users vorliegen) ausführen.
 
 [weiter zur Installation Teil-2](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---Teil-2)
+
+
