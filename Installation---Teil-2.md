@@ -40,7 +40,7 @@ Wir sind jetzt schon auf der Zielgeraden...
 Am einfachsten wird das Script mit der Option `--debug` gestartet:  
 Wir geben im /home/iobroker-Verzeichnis ein `./wetterstation.sh --debug` Je nachdem wann die Wetterstation das letzte Datenpaket gesendet hat, kann es nun bis zum eingestellten Intervall dauern bis Daten empfangen werden. Im Beispiel sollten also spätestens nach 60 Sekunden ein Datenpaket eintreffen. Dann sollte es in etwa so aussehen:<br>
 ![Ausgabe der Daten mit Debug-Option](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/debug.png)<br><br>
-Dabei sollte der Block "Temperatur Innen" ... "Zeitstempel" plausible, aktuelle Werte enthalten und im ioBroker unter "javascript.x" (x=die Instanz unter dem alles läuft) zu finden sein:
+Dabei sollte der Block "Temperatur Innen" ... "Zeitstempel" plausible, aktuelle Werte enthalten und im ioBroker unter "javascript.x" bzw. "0_userdata.x" (x=die Instanz unter dem alles läuft) zu finden sein:
 ![Datenobjekte in ioBroker](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/iobroker_objekte.png)
 
 Sofern bis hierhin alles geklappt hat, macht es Sinn die Datenaufbereitung dauerhaft laufen zu lassen. Dazu muss das Skript als *Autostart* angelegt werden. Vorher noch sicherstellen, dass in der Datei *wetterstation.conf* der Parameter *debug=false* gesetzt ist (bei *true* läuft das Skript nur einmalig!).
