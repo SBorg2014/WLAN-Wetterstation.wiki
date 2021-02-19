@@ -15,11 +15,11 @@ Folgende Parameter sind den eigenen Gegebenheiten einzustellen:
 - **ANZAHL_DPxxx**: Anzahl der benutzten DP50/60/70/100/200 Zusatzsensoren
 - **WEB**<sup>(1)</sup>: HTTP oder HTTPS, je nachdem ob die Übertragung der Daten (un)verschlüsselt erfolgen soll. Dies muss natürlich dann auch im Simple-RESTful Adapter des ioBrokers aktiviert sein.
 - **AUTH_USER / AUTH_PASS**<sup>(1)</sup>: Username und Passwort falls die Nutzer-Authentifizierung benutzt werden soll. Sonst einfach leer lassen.
-- **WS_PORT**: Port an den die Wetterstation sendet. Dies wird in der WS View App eingestellt (Punkt 7 der Einstellungen)
+- **WS_PORT**: Port an den die Wetterstation sendet. Dies wird in der WS View App eingestellt (Punkt 7 der Einstellungen). Bei Protokoll #9 **muss** Port-Nummer 80 benutzt werden!
 - **WS_POLL**: Abfrageintervall der Wetterstation. Hier ist der Wert aus der WS View App zu übernehmen (Punkt 8 der Einstellungen)
-- **WS_ID**: Name der Wetterstation. Hier ist der Wert aus der WS View App zu übernehmen (Punkt 5 der Einstellungen)
-- **PRE_DP**: Ort, wo die Datenpunkte mit den Wetterinformationen im ioBroker angelegt werden soll (z.B. ***javascript.0.Wetterstation*** oder ***0_userdata.0.MeinWetter*** oä.)
-- **INFLUX_xxx**: IP, Port, Name der Datenbank, (ggf. Username und Passwort) der Influxdatenbank. Wird für die Datenpunkte Min-/Max-Aussentemperatur der letzten 24 Stunden und Min-/Max-/AVG-Aussentemperatur vor einem Jahr benötigt (diese bleiben sonst leer).
+- **WS_ID**: Name der Wetterstation. Hier ist der Wert aus der WS View App zu übernehmen (Punkt 5 der Einstellungen). Entfällt bei Nutzung des "Ecowitt"-Protokolls
+- **PRE_DP**: Ort, wo die Datenpunkte mit den Wetterinformationen im ioBroker angelegt werden soll (z.B. ***javascript.0.Wetterstation*** oder ***0_userdata.0.MeinWetter*** oä.). Dies ist seitens des ioBrokers nur unter "javascript..." oder "0_userdata..." zulässig!
+- **INFLUX_xxx**: IP, Port, Name der Datenbank, (ggf. Username und Passwort) der Influxdatenbank. Wird für die Datenpunkte Min-/Max-Aussentemperatur der letzten 24 Stunden und Min-/Max-/Avg-Aussentemperatur vor einem Jahr benötigt (diese Datenpunkte bleiben sonst leer).
 - **SONNENSCHEIN_TXTFORMAT**: in welchem Format die Textanzeige der Sonnenscheindauer erfolgen soll
 - **OpenSenseMap**: siehe bei Installation OpenSenseMap
 
@@ -29,7 +29,7 @@ Das war´s auch schon mit der Konfiguration des Skriptes.
 
 **Anlegen der Datenobjekte im ioBroker:**
 Wir öffnen _wetterstation.js_ aus dem Paket mit einem Texteditor, kopieren uns den gesamten Inhalt in die Zwischenablage und wechseln zum ioBroker. Dort wählen wir "Skripte" und legen per Klick auf das "+" ein neues Javascript vom Typ "Javascript" an. Speicherort (unter **common**) und Bezeichnung sind frei wählbar. In dieses leere Skript fügen wir nun den Inhalt der Zwischenablage ein. Falls eine andere Instanz des Javascript-Adapters oder eine andere Datenobjektstruktur benutzt wird, muss noch **let DP="javascript.0.Wetterstation."** angepasst (identische Einstellung wie in der _wetterstation.conf_ unter **PRE_DP**) werden. Beachtet unbedingt den Punkt hinter "Wetterstation"!
-Falls das Gateway und/oder Zusatzsensoren (DP50/60/70/100/200) benutzt werden muss deren Anzahl nun noch eingetragen werden.
+Falls das Gateway und/oder Zusatzsensoren (DP50/60/70/100/200 bzw. deren WHxxx-Derivate) benutzt werden muss deren Anzahl nun noch eingetragen werden.
 <br /><br />
 ![Datenobjekte in ioBroker](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/objekte_iobroker.png)
 Nun klicken wir auf "Speichern" und in der linken Liste auf das "rote Pausezeichen" bei dem neu angelegtem Skript. Nach ein paar Sekunden können wir dann das Skript durch anklicken des nun "grünen Playsymbols" wieder stoppen. Das Skript legt lediglich die Ordnerstruktur und die Datenobjekte an, damit man dies nicht einzeln per Hand erledigen muss 😉 Es muss nicht laufen und wird nicht mehr gebraucht (kann also sogar gelöscht werden).  
