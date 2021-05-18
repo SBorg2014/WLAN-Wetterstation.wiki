@@ -22,6 +22,7 @@ Folgende Parameter sind den eigenen Gegebenheiten einzustellen:
 - **INFLUX_xxx**: IP, Port, Name der Datenbank, (ggf. Username und Passwort) der Influxdatenbank. Wird für die Datenpunkte Min-/Max-Aussentemperatur der letzten 24 Stunden und Min-/Max-/Avg-Aussentemperatur vor einem Jahr benötigt (diese Datenpunkte bleiben sonst leer).
 - **SONNENSCHEIN_TXTFORMAT**: in welchem Format die Textanzeige der Sonnenscheindauer erfolgen soll
 - **OpenSenseMap**: siehe bei Installation OpenSenseMap
+- **Windy**: siehe bei Installation Windy
 
 <sup>(1)</sup> - erst ab Version V1.5.0<br />
 
