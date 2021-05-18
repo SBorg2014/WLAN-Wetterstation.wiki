@@ -3,6 +3,7 @@
 [Installation - Teil II](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---Teil-2)<br/>
 [Installation - eigener DNS-Server](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---eigener-DNS-Server)<br/>
 [Installation - OpenSenseMap (optional)](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---OpenSenseMap-(optional))<br/>
+[Installation - Windy (optional)](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---Windy)<br/>
 [Update auf neue Version](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Update-auf-eine-neue-Version)<br/>
 [Wetterstation-Statistik](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Wetterstation-Statistik)<br/>
 [FAQ / Troubleshooting](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/FAQ---Troubleshooting)<br/>
