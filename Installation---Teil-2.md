@@ -89,5 +89,5 @@ Nach dem Speichern der Datei und einem Neustart des Linux-Clients läuft die Dat
 ***
 Bei etwaigen Problemen lohnt ein Blick in die [FAQ](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/FAQ---Troubleshooting) <br>
 Für Statistik-Freaks lohnt sich eventuell auch das Addon [Wetterstation-Statistik](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Wetterstation-Statistik)<br>
-Wer seine Daten auf OpenSenseMap bereitstellen möchte, dem wird hier geholfen: [OpenSenseMap-Installation](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---OpenSenseMap-(optional))
+Wer seine Daten auf OpenSenseMap bereitstellen möchte, dem wird hier geholfen: [OpenSenseMap-Installation](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---OpenSenseMap-(optional))<br>
 Wer seine Daten auf Windy bereitstellen möchte, dem wird hier geholfen: [Windy-Installation](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---Windy)
