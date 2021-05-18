@@ -59,6 +59,6 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/
 <sup>(3)</sup> bei Nutzung des Ecowitt-Protokolls vom Skript berechnet   
 <sup>(4)</sup> benötigt logging per InfluxDB + Aktivierung in der wetterstation.conf   
 
-Alternativ können als Option die Daten auch ab V1.4.0 an [OpenSenseMap](https://opensensemap.org) übertragen werden.
+Alternativ können als Option die Daten auch ab V1.4.0 an [OpenSenseMap](https://opensensemap.org) übertragen werden und ab V2.6.0 auch an [Windy](https://www.windy.com) übertragen werden.   
 
 [weiter zur Installation](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation)
