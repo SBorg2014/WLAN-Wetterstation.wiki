@@ -4,4 +4,4 @@ Zum Starten, einfach das Dockerfile ([Download](https://github.com/SBorg2014/WLA
 
 Falls der Port in der *wetterstation.conf* angepasst wurde, müssen auch die Ports im **docker-compose.yml** angepasst werden.
 
-Danke @dan1-de für die Beschreibung und das Dockerfile. 
+Danke @[dan1-de](https://github.com/dan1-de) für die Beschreibung und das Dockerfile. 
