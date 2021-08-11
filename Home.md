@@ -50,7 +50,10 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/
 - ein DP60/WH57 Blitzsensor
 - bis zu 4 Stück DP70/WH55 Wasserleckage-Sensoren
 - bis zu 8 Stück DP100/WH51 Bodenfeuchte-Sensoren
-- bis zu 4 Stück DP200/WH43 PM2.5 Feinstaub-Sensoren      
+- bis zu 4 Stück DP200/WH43 PM2.5 Feinstaub-Sensoren  
+- ein DP250/WH45 5-In-1 CO2 / PM2.5 / PM10 / Temperatur / Luftfeuchte Innenraumsensor
+
+_**Die mögliche Anzahl der Zusatzsensoren ist nicht durch das Skript begrenzt, sondern wird vom Display und/oder Gateway bestimmt.**_    
    
 ***   
       
