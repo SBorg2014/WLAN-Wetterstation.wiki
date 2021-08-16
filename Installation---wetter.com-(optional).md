@@ -1,0 +1,1 @@
+Wir legen uns zu erst einen Account bei wetter.com an bzw. loggen uns bei einem bereits vorhandenen ein:  https://www.wetter.com/mein_wetter/login/
