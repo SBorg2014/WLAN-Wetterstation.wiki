@@ -13,5 +13,15 @@ Zumindest schon mal wenn man
 haben möchte. Sicherheitshalber erwähne ich es: man kann natürlich bspw. Temperaturen vor einem Jahr erst haben, wenn man auch mindestens ein Jahr schon die Daten loggt...  
 Diese Daten stellen die Stationen nicht zur Verfügung und werden vom WLAN-Skript aus der InfluxDB ermittelt.
 Nutzt man nun noch bspw. __Grafana__, braucht man *immer* eine Datenbank (=InfluxDB).  
+   
+### Welche Datenpunkte muss ich mindestens loggen?
+Für derzeit alle Funktionen des Shell-Skriptes müssen zumindest (bei Default-Struktur)
+ * javascript.0.Wetterstation.**Aussentemperatur**
+ * javascript.0.Wetterstation.**Wind_max**
+ * javascript.0.Wetterstation.**Regen_Tag**   
+
+per Influx geloggt werden.   
+   
+### Wie sehen die Einstellungen für das Logging idealerweise aus?   
 
 @work
