@@ -4,6 +4,7 @@
  * [Der Datenpunkt "Firmwareversion" zeigt nichts an](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/FAQ---Troubleshooting/#der-datenpunkt-firmwareversion-zeigt-nichts-an)
  * [Ist es möglich den Batteriestatus der Außeneinheit anzuzeigen](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/FAQ---Troubleshooting/#ist-es-m%C3%B6glich-den-batteriestatus-der-au%C3%9Feneinheit-anzuzeigen-)
  * [Trotz Einrichtung nach Anleitung bekomme ich keine Verbindung / Daten](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/FAQ---Troubleshooting/#trotz-einrichtung-nach-anleitung-bekomme-ich-keine-verbindung--daten)
+ * [Besonderheiten zum meteorologischen Sommer](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/FAQ---Troubleshooting/#besonderheiten-zum-meteorologischen-sommer)
    
 ## Was ist der Datenpunkt *"_Kommunikationsfehler*" ?
 Dieser sollte im Regelfall immer auf *false* stehen. Beim Starten des Skriptes wird er **immer** automatisch auf *false* gesetzt. Können zwei aufeinander folgende Datenpakete der Wetterstation nicht empfangen oder dekodiert werden, wird ein interner Fehlerzähler um eins erhöht. Falls anschließend wieder ein valides Datenpaket eintrifft/ausgewertet werden kann, wird der Fehlerzähler wieder um eins minimiert. Sollte dieser vor dem nächsten Reset (=Neustart des Skriptes) einen Wert von zehn erreichen, wird der Datenpunkt auf *true* gesetzt und weist damit auf einen Fehler hin (bspw. schwache Batterien in der Außeneinheit). Er verbleibt nun bis zum Neustart des Skriptes/Service auf *true*, da hier die Kommunikation massiv gestört war/wurde und überprüft werden sollte. Setzt man ihn von Hand auf *false* (oder startet den Service neu) und er bleibt nun auf *false*, war es wohl nur ein temporäres Problem ("BabyFon vom Nachbarn hat massiv gestört..."), springt er aber nach kurzer Zeit wieder auf *true*, liegt ein echtes (zu behebenes) Problem vor.
@@ -22,5 +23,10 @@ Eine mögliche Ursache kann eine "falsche" Version des benutzten netcats *nc* se
 Korrekt wäre "Connection to xxx.xxx.xxx.xxx xxxx port **[tcp/*] succeeded!**"<br />
 Dann sollte man mal auf die Openbsd-Variante switchen und den Test wiederholen: `[sudo] apt-get install netcat-openbsd`  
 
-Ab Version V2.7.0 wird dies nun automatisch geprüft. Solange das Skript/der Service nicht läuft, kann man es im Verzeichnis des WLAN-Skriptes mittels `./wetterstation.sh --debug` prüfen. Hier wird der Test auf eine korrekte Version wiederholt.  
- 
+Ab Version V2.7.0 wird dies nun automatisch geprüft. Solange das Skript/der Service nicht läuft, kann man es im Verzeichnis des WLAN-Skriptes mittels `./wetterstation.sh --debug` prüfen. Hier wird der Test auf eine korrekte Version wiederholt.
+
+## Besonderheiten zum meteorologischen Sommer
+Da der meteorologische Sommer vom 01. Juni bis zum 31. August dauert, werden auch nur für diesen Zeitraum die Temperatur und Regenmenge berücksichtigt. Dies geschieht bei aktivierter InfluxDB automatisch. Zum 01.01. werden die Daten des meteorologischen Sommers dann im ioBroker gelöscht.  
+Sollte man Daten für den Zeitraum geloggt haben, aber nach dem 31.08. erst auf die nötige V2.9.0 oder höher geupdated haben (oder aus einem anderen Grund), kann man die Berechnung auch von Hand ausführen. Einfach per Terminal in das Installationsverzeichnis des Shell-Skriptes wechseln und `./wetterstation.sh --metsommer` ausführen. Da vom 01.01. bis 31.05. eines Jahres noch keinerlei Daten vorliegen, wird in diesem Zeitraum auch die Ausführung verweigert.   
+Ab dem 01.06. liegen die Daten dann tagesaktuell um Mitternacht vor und werden bis zum 31.08. täglich aktualisiert, bis sie dann am 01.01. gelöscht werden. Eine Ausführung per Parameter "--metsommer" ist hier nicht mehr nötig und wird keine anderen Daten liefern.
+    
