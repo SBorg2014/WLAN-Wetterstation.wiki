@@ -87,7 +87,7 @@ Wichtig ist hierbei, falls es am Ende eingefügt wurde, dass nach dem *&* noch m
 Nach dem Speichern der Datei und einem Neustart des Linux-Clients läuft die Datenübertragung automatisch und die Wetterdaten werden im eingestellten Zeitintervall übermittelt (dies kann im Datenpunkt *Zeitstempel* überprüft werden). Kleiner Hinweis am Rande: Es funktioniert **nicht** das Skript in einer Putty-Session dauerhaft zu starten. Solange die Sitzung aktiv ist läuft es zwar, mit beenden der Sitzung wird dann aber auch das Skript beendet...
 
 ***
-Bei etwaigen Problemen lohnt ein Blick in die [FAQ](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/FAQ---Troubleshooting) <br>
+Bei etwaigen Fragen oder Problemen lohnt ein Blick in die [FAQ](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/FAQ---Troubleshooting) <br>
 Für Statistik-Freaks lohnt sich eventuell auch das Addon [Wetterstation-Statistik](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Wetterstation-Statistik)<br>
 Wer seine Daten auf OpenSenseMap bereitstellen möchte, dem wird hier geholfen: [OpenSenseMap-Installation](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---OpenSenseMap-(optional))<br>
 Wer seine Daten auf Windy bereitstellen möchte, dem wird hier geholfen: [Windy-Installation](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---Windy)<br/>
