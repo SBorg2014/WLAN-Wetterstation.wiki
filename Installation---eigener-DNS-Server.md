@@ -1,4 +1,4 @@
-Die bisherige/aktuelle Funktionsweise des Projektes basiert darauf, dass man zB. mittels einer App wie *WS View* einen eigenen Wetterdienst-Server eintragen kann. Auf diesem "Server" läuft dann das WLAN-Wetterstationskript und gaukelt so der Wetterstation einen Wetterdienst-Server vor, nimmt die Daten von der Wetterstation entgegen, dekodiert, konvertiert diese ggf. und wertet diese aus. Danach werden sie an den ioBroker und optional an OpenSenseMap geschickt.
+Die bisherige/aktuelle Funktionsweise des Projektes basiert darauf, dass man zB. mittels einer App wie *WS View* einen eigenen Wetterdienst-Server eintragen kann. Auf diesem "Server" läuft dann das WLAN-Wetterstationskript und gaukelt so der Wetterstation einen Wetterdienst-Server vor, nimmt die Daten von der Wetterstation entgegen, dekodiert, konvertiert diese ggf. und wertet diese aus. Danach werden sie an den ioBroker und optional an OpenSenseMap, Windy oder Wetter.com geschickt.
 
 Viele Stationen werden allerdings von der App nicht unterstützt und im Web-Interface der Station besteht keine Möglichkeit einen eigenen Wetterdienst-Server anzugeben.
 
