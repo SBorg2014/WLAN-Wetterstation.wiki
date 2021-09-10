@@ -19,7 +19,7 @@ Das Linux-Device kann z.B. der ioBroker-Server selbst sein (solange er unter Lin
 
 Um die Daten der WLAN-Wetterstation einlesen zu können, sind in der App einige Einstellungen vorzunehmen. Dies kann entweder bei der Erstinstallation oder auch später erfolgen (In den App-Einstellungen unter "Device List"). Aktuelle Version der App erforderlich, damit "customized server" überhaupt erst erscheint (am Ende der möglichen Wetterdienste). 
 
-Bei Nutzung des "Wunderground"-Protokolles:<br>
+Bei Nutzung des "Wunderground"-Protokolles ("Ecowitt" ist hinsichtlich Funktionalität und Unterstützung von Zusatzsensoren zu bevorzugen):<br>
 ![Relevante Einstellungen in WS View](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/WS_View_Config_Felder.png)
 
 1) Customized Server: muss eingeschaltet sein (Enable)
