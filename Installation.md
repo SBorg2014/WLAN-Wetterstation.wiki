@@ -54,7 +54,7 @@ Bei Nutzung des "Ecowitt"-Protokolles:<br>
 ***
 
 ### Vorbereitung zur Installation
-Zuerst laden wir uns das kpl. Package von GitHub herunter. Am besten das aktuelle Release: auf der Hauptseite des Projektes klicken wir auf **[releases](https://github.com/SBorg2014/WLAN-Wetterstation/releases)** --> __Source code (zip)__, speichern und entpacken dieses (_zip_ da wir von einem Windows-Rechner aus installieren wollen). 
+Zuerst laden wir uns das kpl. Package von GitHub herunter. Am besten das aktuelle Release: auf der Hauptseite des Projektes klicken wir auf **[releases](https://github.com/SBorg2014/WLAN-Wetterstation/releases)** --> __WLAN-Wetterstation.zip__, speichern und entpacken dieses. 
 
 > _**Wichtiger Hinweis:**_ Die Dateien _wetterstation.sh_, _wetterstation.sub_ und _wetterstation.conf_ dürfen **nicht** umbenannt werden!
 
