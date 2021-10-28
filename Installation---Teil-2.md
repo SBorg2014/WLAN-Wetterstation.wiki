@@ -13,7 +13,8 @@ Folgende Parameter sind den eigenen Gegebenheiten einzustellen:
 - **logging**: schreibt die empfangenen RAW-Werte der Wetterstation in die Datei *YYYYMMTT_station.log* im aktuellen Installationsverzeichnis. Mögliche Parameter sind true oder false, default _false_.
 - **IPP**: IP-Adresse des ioBrokers samt Port des Simple-RESTful Adapters. Format ist xxx.xxx.xxx.xxx:port_nr (z.B. 192.168.1.100:8087)
 - **WS_PROTOKOLL**: je nach gewähltem Protokoll in der APP bzw. Nutzung per eigenem DNS-Server (Protokoll #9)
-- **ANZAHL_DPxxx**: Anzahl der benutzten DP50/60/70/100/200/250 Zusatzsensoren
+- **ANZAHL_WHxxx**: Anzahl der benutzten WH31 Zusatzsensoren
+- **ANZAHL_DPxxx**: Anzahl der benutzten DP40/50/60/70/100/200/250/300 Zusatzsensoren
 - **WEB**<sup>(1)</sup>: HTTP oder HTTPS, je nachdem ob die Übertragung der Daten (un)verschlüsselt erfolgen soll. Dies muss natürlich dann auch im Simple-RESTful Adapter des ioBrokers aktiviert sein.
 - **AUTH_USER / AUTH_PASS**<sup>(1)</sup>: Username und Passwort falls die Nutzer-Authentifizierung benutzt werden soll. Sonst einfach leer lassen.
 - **WS_PORT**: Port an den die Wetterstation sendet. Dies wird in der WS View App eingestellt (Punkt 7 der Einstellungen). Bei Protokoll #9 **muss** Port-Nummer 80 benutzt werden!
