@@ -10,6 +10,7 @@ Um die Konfiguration anpassen zu können ist die Datei *wetterstation.conf* zu e
 Folgende Parameter sind den eigenen Gegebenheiten einzustellen:
 
 - **debug**: Ausgabe der Messwerte, mögliche Parameter sind true oder false, default _false_. Für den Erstversuch hilfreich, um zu sehen ob die Daten korrekt ankommen (gleiche Funktion wie der Aufruf mittels _--debug_). Bei _true_ wird die Ausführung des Skriptes aber nach einem Durchlauf abgebrochen!
+- **logging**: schreibt die empfangenen RAW-Werte der Wetterstation in die Datei *YYYYMMTT_station.log* im aktuellen Installationsverzeichnis. Mögliche Parameter sind true oder false, default _false_.
 - **IPP**: IP-Adresse des ioBrokers samt Port des Simple-RESTful Adapters. Format ist xxx.xxx.xxx.xxx:port_nr (z.B. 192.168.1.100:8087)
 - **WS_PROTOKOLL**: je nach gewähltem Protokoll in der APP bzw. Nutzung per eigenem DNS-Server (Protokoll #9)
 - **ANZAHL_DPxxx**: Anzahl der benutzten DP50/60/70/100/200/250 Zusatzsensoren
