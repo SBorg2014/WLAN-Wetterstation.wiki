@@ -23,9 +23,9 @@ Folgende Parameter sind den eigenen Gegebenheiten einzustellen:
 - **PRE_DP**: Ort, wo die Datenpunkte mit den Wetterinformationen im ioBroker angelegt werden soll (z.B. ***javascript.0.Wetterstation*** oder ***0_userdata.0.MeinWetter*** oä.). Dies ist seitens des ioBrokers nur unter "javascript..." oder "0_userdata..." zulässig!
 - **INFLUX_xxx**: IP, Port, Name der Datenbank, (ggf. Username und Passwort) der Influxdatenbank. Wird für die Datenpunkte Min-/Max-Aussentemperatur der letzten 24 Stunden, Min-/Max-/Avg-Aussentemperatur vor einem Jahr und meteorologischen Sommer benötigt (diese Datenpunkte bleiben sonst leer).
 - **SONNENSCHEIN_TXTFORMAT**: in welchem Format die Textanzeige der Sonnenscheindauer erfolgen soll
-- **WETTERCOM_ID** und **WETTERCOM_PW**: siehe bei Installation wetter.com
-- **OpenSenseMap**: siehe bei Installation OpenSenseMap
-- **Windy**: siehe bei Installation Windy
+- **WETTERCOM_ID** und **WETTERCOM_PW** (optional): siehe bei Installation wetter.com
+- **OpenSenseMap** (optional): siehe bei Installation OpenSenseMap
+- **Windy** (optional): siehe bei Installation Windy
 
 <sup>(1)</sup> - erst ab Version V1.5.0<br />
 
