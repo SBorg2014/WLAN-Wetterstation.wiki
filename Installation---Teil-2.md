@@ -7,9 +7,10 @@ Die _wetterstation.sh_ muss "ausführbar" sein (WinSCP) oder per Putty: `chmod +
 Um die Konfiguration anpassen zu können ist die Datei *wetterstation.conf* zu editieren (z.B. mittels "nano").
  > **Wichtig:** Möchte man später das Addon `Wetterstation-Statistik` nutzen, so **müssen** die Datenpunkte unter *javascript.x* oder *0_userdata.x* (x = Instanz; normalerweise "0") verbleiben, da nur hier der Javascript-Adapter das anlegen von Ordnern/Datenpunkten zulässt! Auch die Bezeichnungen wie bspw. "Aussentemperatur" der Datenpunkte dürfen nicht geändert werden, da dass Addon genau auf diese Bezeichnung später zugreift.
 
-Folgende Parameter sind den eigenen Gegebenheiten einzustellen:
+Folgende Parameter sind den eigenen Gegebenheiten einzustellen (Parameter in Kleinschrift sind eher nur für den temporären Einsatz gedacht):
 
 - **debug**: Ausgabe der Messwerte, mögliche Parameter sind true oder false, default _false_. Für den Erstversuch hilfreich, um zu sehen ob die Daten korrekt ankommen (gleiche Funktion wie der Aufruf mittels _--debug_). Bei _true_ wird die Ausführung des Skriptes aber nach einem Durchlauf abgebrochen!
+- **RESET_KOMFEHLER**: Verhalten des Datenpunktes "Kommunikationsfehler" bei einem Problem, mögliche Parameter sind true oder false, default _false_. Soll der Datenpunkt automatisch resettet werden? siehe auch [WiKi](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/FAQ---Troubleshooting/#was-ist-der-datenpunkt-_kommunikationsfehler-)
 - **logging**: schreibt die empfangenen RAW-Werte der Wetterstation in die Datei *YYYYMMTT_station.log* im aktuellen Installationsverzeichnis. Mögliche Parameter sind true oder false, default _false_.
 - **IPP**: IP-Adresse des ioBrokers samt Port des Simple-RESTful Adapters. Format ist xxx.xxx.xxx.xxx:port_nr (z.B. 192.168.1.100:8087)
 - **WS_PROTOKOLL**: je nach gewähltem Protokoll in der APP bzw. Nutzung per eigenem DNS-Server (Protokoll #9)
