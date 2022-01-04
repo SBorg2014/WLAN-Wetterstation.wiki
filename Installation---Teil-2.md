@@ -1,9 +1,13 @@
 ### Einrichtung des Skriptes auf dem Linux-Client
-Wir kopieren die drei Dateien *wetterstation.sh*, *wetterstation.sub* und *wetterstation.conf* aus dem entpackten Package mittels WinSCP in ein Verzeichnis auf dem Linux-Client. Dafür eignet sich ein "home"-Verzeichnis (wir nehmen mal **/home/iobroker** an). 
-Die _wetterstation.sh_ muss "ausführbar" sein (WinSCP) oder per Putty: `chmod +x wetterstation.sh` im /home/iobroker - Verzeichnis ausführen.
-
-**Konfiguration des Skriptes:**
-
+Wir kopieren die drei Dateien *wetterstation.sh*, *wetterstation.sub* und *wetterstation.conf* aus dem entpackten Package mittels WinSCP in ein Verzeichnis auf dem Linux-Client. Dafür eignet sich bspw. ein "home"-Verzeichnis (wir nehmen mal **/home/iobroker**<sup>(\*)</sup> an). 
+Die _wetterstation.sh_ muss "ausführbar" sein (WinSCP) oder per Putty: `chmod +x wetterstation.sh` im /home/iobroker - Verzeichnis ausführen. 
+  
+><sup>(\*)</sup> Dies dient nur als Beispiel. Bei einem Raspberry könnte dies zB. **/home/pi** sein, oder wenn ihr unter dem Usernamen *edgar* arbeitet/euch einloggt, dann eben **/home/edgar**. Ihr müsst nur die Rechte an diesem Verzeichnis (mit-)besitzen.
+   
+<br />   
+   
+### Konfiguration des Skriptes:  
+   
 Um die Konfiguration anpassen zu können ist die Datei *wetterstation.conf* zu editieren (z.B. mittels "nano").
  > **Wichtig:** Möchte man später das Addon `Wetterstation-Statistik` nutzen, so **müssen** die Datenpunkte unter *javascript.x* oder *0_userdata.x* (x = Instanz; normalerweise "0") verbleiben, da nur hier der Javascript-Adapter das anlegen von Ordnern/Datenpunkten zulässt! Auch die Bezeichnungen wie bspw. "Aussentemperatur" der Datenpunkte dürfen nicht geändert werden, da dass Addon genau auf diese Bezeichnung später zugreift.
 
@@ -53,18 +57,21 @@ Sofern bis hierhin alles geklappt hat, macht es Sinn die Datenaufbereitung dauer
 
 **Einstellung als Autostart (Möglichkeit #1 per systemd):**
 Sofern möglich sollte diese Variante benutzt werden, da sie wesentlich Anwender freundlicher ist.
+Mittels `./ws_updater.sh --service` geschieht dies automatisch, alternativ per Hand:
 Wir legen zuerst im Terminalfenster die nötige Datei an `sudo nano /etc/systemd/system/wetterstation.service`   
 Diese bekommt folgenden Inhalt:
 >[Unit]  
 >Description=Service für ioBroker Wetterstation   
 >   
 >[Service]   
+>User=   
+>Group=   
 >ExecStart=/home/iobroker/wetterstation.sh    
 >   
 >[Install]   
 >WantedBy=multi-user.target   
 
-Die *Beschreibung* ist frei wählbar, der *Service* muss ggf. entsprechend Eurem Pfades angepasst werden, je nach dem wo Ihr das Skript liegen habt.
+Die *Description* ist frei wählbar, der *Service* muss ggf. entsprechend Eurem Pfades angepasst werden, je nach dem wo Ihr das Skript liegen habt. *User* und *Group* sind idR. identisch. Hier wird der Name eingetragen unter dem ihr euch einloggt (beim Raspberry zB. standardmäßig __pi__)
 Speichern und mittels `sudo chmod +x /etc/systemd/system/wetterstation.service` ausführbar machen.  
 Damit das Skript verfügbar ist den Daemon neu laden: `sudo systemctl daemon-reload`   
 Damit es beim booten automatisch geladen wird: `sudo systemctl enable wetterstation.service`   
