@@ -15,7 +15,7 @@ Das Linux-Device kann z.B. der ioBroker-Server selbst sein (solange er unter Lin
 
 *24/7 = 24 Stunden am Tag, 7 Tage die Woche, oder einfach ausgedrückt _immer/rund um die Uhr_
 
-### Einstellungen in der WS VIEW App 
+### Einstellungen in der WS VIEW App (bei Stationen ohne **WS VIEW App**: siehe [DNS-Server](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---eigener-DNS-Server))
 
 Um die Daten der WLAN-Wetterstation einlesen zu können, sind in der App einige Einstellungen vorzunehmen. Dies kann entweder bei der Erstinstallation oder auch später erfolgen (In den App-Einstellungen unter "Device List"). Aktuelle Version der App erforderlich, damit "customized server" überhaupt erst erscheint (am Ende der möglichen Wetterdienste). 
 
