@@ -83,7 +83,7 @@ Steuern kann man das Skript dann folgendermaßen:
 Start: `sudo systemctl start wetterstation`   
 Stop: `sudo systemctl stop wetterstation`   
 Neustart (zB. bei Änderungen): `sudo systemctl restart wetterstation`   
-Status: `sudo systemctl status wetterstation`
+Status: `systemctl status wetterstation`
 
 ***
 
