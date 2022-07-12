@@ -16,8 +16,10 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/
 * Luftfeuchtigkeit Außen
 * Windgeschwindigkeit
 * Windgeschwindigkeit maximal
+* Windgeschwindigkeit &#248; der letzten 10 Minuten<sup>(1)</sup>
 * Windrichtung
 * Windrichtung als Text <sup>(2)</sup>
+* Windrichtung &#248; der letzten 10 Minuten<sup>(1)</sup>
 * Luftdruck absolut
 * Luftdruck relativ
 * Luftdrucktendenz <sup>(2)</sup>
