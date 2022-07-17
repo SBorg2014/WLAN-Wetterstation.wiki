@@ -76,11 +76,11 @@ Wir möchten es in unserem User-Verzeichnis unter *wetterstation* einrichten:
  * machen diesen ausführbar `chmod +x ws_updater`
  * starten die Installation `./ws_updater.sh --install`
    
-Fehlende Pakete werden nun nachinstalliert. Pauschal sind alle Fragen mit "J" beantwortbar. Zur Konfiguration sei [hier](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---Teil-2#konfiguration-des-skriptes) verwiesen.
+Fehlende Pakete werden nun nachinstalliert. Pauschal sind alle Fragen mit "J" beantwortbar. Zur Konfiguration sei [hier](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---Teil-2#konfiguration-des-skriptes) und folgende (Datenpunkte anlegen) verwiesen.
 
 
 
-### Vorbereitung zur Installation
+### Vorbereitung zur Installation (manuell von Hand)
 Zuerst laden wir uns das kpl. Package von GitHub herunter. Am besten das aktuelle Release: auf der Hauptseite des Projektes klicken wir auf **[releases](https://github.com/SBorg2014/WLAN-Wetterstation/releases)** --> __WLAN-Wetterstation.zip__, speichern und entpacken dieses. 
 
 
