@@ -52,19 +52,37 @@ Bei Nutzung des "Ecowitt"-Protokolles:<br>
 <br>
 
 ***
-
-### Vorbereitung zur Installation
-Zuerst laden wir uns das kpl. Package von GitHub herunter. Am besten das aktuelle Release: auf der Hauptseite des Projektes klicken wir auf **[releases](https://github.com/SBorg2014/WLAN-Wetterstation/releases)** --> __WLAN-Wetterstation.zip__, speichern und entpacken dieses. 
-
-> _**Wichtiger Hinweis:**_ Die Dateien _wetterstation.sh_, _wetterstation.sub_ und _wetterstation.conf_ dürfen **nicht** umbenannt werden!
-
+   
+### Installationsvoraussetzungen
+   
 **Benötigte Adapter**
 
 Um WLAN-Wetterstation verwenden zu können ist der **Simple RESTful API** Adapter im ioBroker zu installieren (Im ioBroker links auf "Adapter" und in Suchfeld "Filter" "simple" eingeben, den Adapter auswählen und unter "Installieren" auf das PLUS-Symbol klicken). Nach der Installation des Adapters sind keine weiteren Einstellungen nötig, zu **notieren** ist allerdings die Portnummer des Adapters. Dazu links auf "Instanzen" und den simple-api.x (x steht für eine Zahl meist 0, je nach Anzahl der Instanzen) mit einem Klick auf den Gabelschlüssel öffnen. Hieraus kann der Port entnommen werden (meist 8087). Dieser Port wird in der Datei _wetterstation.conf_ benötigt (_**IPP** Teil2 nach ":"_).
 
 **Benötigte Packages**
 
-Das Vorhandensein der Funktion "bc" und "jq" ist auf dem Linux-Client notwendig (bei Versionen größer V2.6.x des Skriptes werden die Abhängigkeiten mittels der Option *--debug* automatisch geprüft und ggf. automatisch nachinstalliert).<br> Alternativ öffnen wir eine Terminal-Sitzung mittels Putty zum Linux-Client und prüfen das Vorhandensein von "bc" mittels `which bc` und "jq" mittels `which jq` Bei einer Rückmeldung von bspw. "/usr/bin/bc" ist "bc" (analog "jq") installiert, passiert nichts, muss es installiert werden. Im Zweifel ist eine Installation empfehlenswert. Dabei wird es entweder installiert, geupdated oder es passiert einfach nichts. Die Installation erfolgt mit root-Rechten. Dazu `sudo apt-get install -y bc jq` (sofern aktuell keine root-Rechte des Users vorliegen) ausführen.
+Das Vorhandensein der Funktion "bc", "jq" und "dc" ist auf dem Linux-Client notwendig (bei Versionen größer V2.6.x des Skriptes werden die Abhängigkeiten mittels der Option *--debug* [oder bei Nutzung des *ws_updater*] automatisch geprüft und ggf. automatisch nachinstalliert).<br> Alternativ öffnen wir eine Terminal-Sitzung mittels Putty zum Linux-Client und prüfen das Vorhandensein von "bc" mittels `which bc`, "jq" mittels `which jq` und "dc" mittels 'which dc'. Bei einer Rückmeldung von bspw. "/usr/bin/bc" ist "bc" (analog "jq" und "dc") installiert. Passiert nichts, muss es installiert werden. Im Zweifel ist eine Installation empfehlenswert. Dabei wird es entweder installiert, geupdated oder es passiert einfach nichts. Die Installation erfolgt mit root-Rechten. Dazu `sudo apt-get install -y bc jq dc` (sofern aktuell keine root-Rechte des Users vorliegen) ausführen.
+   
+   
+> _**Wichtiger Hinweis:**_ Die Dateien _wetterstation.sh_, _wetterstation.sub_ und _wetterstation.conf_ dürfen **nicht** umbenannt werden!
+
+<br/><br/>
+### Automatische Installation (von Hand ist [hier](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation#vorbereitung-zur-installation) zu finden)
+Wir möchten es in unserem User-Verzeichnis unter *wetterstation* einrichten:
+ * dazu wechseln wir in unser "home"-Verzeichnis `cd ~`
+ * legen das Verzeichnis an `mkdir wetterstation`
+ * wechseln in das neue Verzeichnis `cd wetterstation`
+ * laden uns den *ws_updater* (dieser kann nicht nur updaten) herunter `wget -O ws_updater.sh https://raw.githubusercontent.com/SBorg2014/WLAN-Wetterstation/master/ws_updater.sh`
+ * machen diesen ausführbar `chmod +x ws_updater`
+ * starten die Installation `./ws_updater.sh --install`
+   
+Fehlende Pakete werden nun nachinstalliert. Pauschal sind alle Fragen mit "J" beantwortbar. Zur Konfiguration sei [hier](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---Teil-2#konfiguration-des-skriptes) verwiesen.
+
+
+
+### Vorbereitung zur Installation
+Zuerst laden wir uns das kpl. Package von GitHub herunter. Am besten das aktuelle Release: auf der Hauptseite des Projektes klicken wir auf **[releases](https://github.com/SBorg2014/WLAN-Wetterstation/releases)** --> __WLAN-Wetterstation.zip__, speichern und entpacken dieses. 
+
 
 [weiter zur Installation Teil-2](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---Teil-2)
 
