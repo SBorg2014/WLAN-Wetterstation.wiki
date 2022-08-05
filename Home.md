@@ -32,7 +32,7 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/
 * Regenmenge Jahr <sup>(1)</sup>
 * Regenmenge Jahr kumuliert <sup>(2)</sup>
 * Sonnenstrahlung
-* Temperaturtrend Außentemperatur der letzten Stunde
+* Temperaturtrend Außentemperatur der letzten Stunde <sup>(2)</sup>
 * UV Index
 * Zeitpunkt der Messung
 * Wettertrend <sup>(2)</sup>
