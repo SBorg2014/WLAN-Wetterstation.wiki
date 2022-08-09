@@ -14,11 +14,13 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/
 * gefühlte Temperatur <sup>(3)</sup>
 * Luftfeuchtigkeit Innen
 * Luftfeuchtigkeit Außen
+* Höhe der Wolkenbasis <sup>(2)</sup>
 * Windgeschwindigkeit
 * Windgeschwindigkeit maximal
 * Windgeschwindigkeit &#248; der letzten 10 Minuten<sup>(1) oder (2)</sup>
 * Windrichtung
 * Windrichtung als Text <sup>(2)</sup>
+* Windrichtung der letzten 10 Minuten als Text <sup>außer (1)</sup>
 * Windrichtung &#248; der letzten 10 Minuten<sup>(1) oder (2)</sup>
 * Luftdruck absolut
 * Luftdruck relativ
@@ -49,6 +51,7 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/
 * Durchschnittstemperatur und Regenmenge des meteorologischen Sommers (01.06. - 31.08.) <sup>(4)</sup>      
    
 **Zusatzsensoren (mittels Station oder Gateway DP1500/GW1000):**
+- bis zu 8 Stück DP10/WN35 Blattfeuchte-Sensoren
 - ein DP40/WH32 (bzw. WH26) Außentemperatur- und Luftfeuchtigkeitssensor
 - bis zu 8 Stück DP50/WH31 Temperatur-/Luftfeuchtigkeit-Sensoren
 - ein DP60/WH57 Blitzsensor
