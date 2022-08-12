@@ -20,7 +20,7 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/
 * Windgeschwindigkeit &#248; der letzten 10 Minuten<sup>(1) oder (2)</sup>
 * Windrichtung
 * Windrichtung als Text <sup>(2)</sup>
-* Windrichtung der letzten 10 Minuten als Text <sup>außer (1)</sup>
+* Windrichtung der letzten 10 Minuten als Text <sup>(2)</sup>
 * Windrichtung &#248; der letzten 10 Minuten<sup>(1) oder (2)</sup>
 * Luftdruck absolut
 * Luftdruck relativ
