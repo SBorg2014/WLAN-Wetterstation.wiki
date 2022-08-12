@@ -17,11 +17,11 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/
 * Höhe der Wolkenbasis <sup>(2)</sup>
 * Windgeschwindigkeit
 * Windgeschwindigkeit maximal
-* Windgeschwindigkeit &#248; der letzten 10 Minuten<sup>(1) oder (2)</sup>
+* Windgeschwindigkeit &#248; der letzten 10 Minuten <sup>(1) oder (2)</sup>
 * Windrichtung
 * Windrichtung als Text <sup>(2)</sup>
 * Windrichtung der letzten 10 Minuten als Text <sup>(2)</sup>
-* Windrichtung &#248; der letzten 10 Minuten<sup>(1) oder (2)</sup>
+* Windrichtung &#248; der letzten 10 Minuten<sup> (1) oder (2)</sup>
 * Luftdruck absolut
 * Luftdruck relativ
 * Luftdrucktendenz <sup>(2)</sup>
