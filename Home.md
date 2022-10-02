@@ -15,6 +15,7 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/
 * Luftfeuchtigkeit Innen
 * Luftfeuchtigkeit Außen
 * Höhe der Wolkenbasis <sup>(2)</sup>
+* Wetterwarnungen Schwüle, Tau/Nebel und Reif
 * Windgeschwindigkeit
 * Windgeschwindigkeit maximal
 * Windgeschwindigkeit &#248; der letzten 10 Minuten <sup>(1) oder (2)</sup>
@@ -61,6 +62,7 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/
 - ein DP250/WH45 5-In-1 CO2 / PM2.5 / PM10 / Temperatur / Luftfeuchte Innenraumsensor
 - ein DP300/WS68 Solarunterstütztes Anemometer mit UV-Lichtsensor
 - ein WH31 (bzw. WH25) Sensor
+- ein WS90 "Wittboy" Sensor
 
 _**Die mögliche Anzahl der Zusatzsensoren ist nicht durch das Skript begrenzt, sondern wird vom Display und/oder Gateway bestimmt.**_    
    
