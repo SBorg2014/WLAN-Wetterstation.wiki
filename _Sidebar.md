@@ -3,6 +3,7 @@
 [Installation - Teil II](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---Teil-2)<br/>
 [Installation - Docker](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---Docker)<br/>
 [Installation - eigener DNS-Server](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---eigener-DNS-Server)<br/>
+[Installation - AWEKAS.at (optional)](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation-AWEKAS.at-(optional))<br/>
 [Installation - OpenSenseMap (optional)](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---OpenSenseMap-(optional))<br/>
 [Installation - Windy (optional)](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---Windy-(optional))<br/>
 [Installation - Wetter.com (optional)](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---wetter.com-(optional))<br/>
