@@ -31,6 +31,8 @@ Folgende Parameter sind den eigenen Gegebenheiten einzustellen (Parameter in Kle
 - **WETTERCOM_ID** und **WETTERCOM_PW** (optional): siehe bei Installation wetter.com
 - **OpenSenseMap** (optional): siehe bei Installation OpenSenseMap
 - **Windy** (optional): siehe bei Installation Windy
+- **AWEKAS** (optional): siehe bei Installation AWEKAS
+
 
 <sup>(1)</sup> - erst ab Version V1.5.0<br />
 
