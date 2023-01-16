@@ -6,7 +6,9 @@ Falls noch kein Account existiert legen wir uns nun zuerst einen bei AWEKAS an.
 Lediglich zwei Dinge sind bei der Einrichtung zu beachten. Die "Wetterstation" muss so konfiguriert werden:
 ![Einrichtung](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/Awekas_Einrichtung_Station.png)
 
-Die "grünen" Schalter *können* angezeigt werden, müssen es aber nicht und können bei Bedarf je nach Wunsch ab-/angeschaltet werden. Die "roten" sind derzeit ohne Funktion. Sie können zwar ebenfalls eingeschaltet werden, nur werden hier aktuell keine Daten gesendet (trotz ev. vorhandener Sensoren).
+Die "grünen" Schalter *können* angezeigt werden, müssen es aber nicht und können bei Bedarf je nach Wunsch ab-/angeschaltet werden. Die "roten" sind derzeit ohne Funktion. Sie können zwar ebenfalls eingeschaltet werden, nur werden hier aktuell keine Daten gesendet (trotz ev. vorhandener Sensoren).<br>
+Beim Luftdruck kann ein Korrekturwert angegeben werden, da der angezeigte Wert in der Stationsseite sonst der Luftdruck auf Meereshöhe ist. Man braucht dazu nur seine Höhe ÜNN durch acht teilen. Beispiel: die Station befindet sich auf 80m über dem Meeresspiegel, geteilt durch 8 = ein Korrekturwert von 10<br>
+Die Innentemperatur und -luftfeuchtigkeit wird nur im (kostenpflichtigen) "Stationsweb" angezeigt. 
 
 Zudem muss das "Plus"-Paket aktiviert werden:
 ![Aktivierung Plus-Paket](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/Awekas_Einrichtung_Station1.png)
