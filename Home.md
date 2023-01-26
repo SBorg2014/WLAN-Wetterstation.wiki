@@ -63,8 +63,12 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/
 - ein DP300/WS68 Solarunterstütztes Anemometer mit UV-Lichtsensor
 - ein WH31 (bzw. WH25) Sensor
 - ein WS90 "Wittboy" Sensor
-
-_**Die mögliche Anzahl der Zusatzsensoren ist nicht durch das Skript begrenzt, sondern wird vom Display und/oder Gateway bestimmt.**_    
+- BRESSER®
+  * bis zu 4 Stück<sup>(1)</sup> _BRESSER® Thermo-/Hygro-Sensor 7 Kanal_ #7009999
+  
+<br>*<sup>(1)</sup> durch das verwendete Wunderground-Protokoll limitiert<br>
+__Die mögliche Anzahl der Zusatzsensoren ist nicht durch das Skript begrenzt, sondern wird vom Display und/oder Gateway bestimmt.__*
+<br><br> 
    
 ***   
       
