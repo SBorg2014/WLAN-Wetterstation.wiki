@@ -1,10 +1,10 @@
-Wenn man bereits InfluxDB V1.x<sup>(\*)</sup> nutzt, muss man nicht zwangsweise eine neue Datenbank anlegen, man kann auch eine bestehende nutzen. Wenn man sich extra eine eigene Datenbank für die Wetterdaten anlegt, muss man dann auch mit einer weiteren Instanz des Influx-Adapters im ioBroker arbeiten, denn aktuell kann eine Instanz des Adapters auch immer nur eine Datenbank bedienen!    
+Wenn man bereits InfluxDB nutzt, muss man nicht zwangsweise eine neue Datenbank anlegen, man kann auch eine bestehende nutzen. Wenn man sich extra eine eigene Datenbank für die Wetterdaten anlegt, muss man dann auch mit einer weiteren Instanz des Influx-Adapters im ioBroker arbeiten, denn aktuell kann eine Instanz des Adapters auch immer nur eine Datenbank bedienen!    
+Trotzdem ist die Idee mit mehreren Buckets zu arbeiten nicht die schlechteste. Man kann pro Bucket nur eine Retention Policy (=Aufbewahrungsrichtlinie) festlegen. Wollt ihr also bspw. die Wetterdaten/-messwerte behalten, loggt aber alles in einen Bucket (zB. den Zustand der Briefklappe [Stichwort: *"Post da..."*]), dann bleiben sämtliche weitere Messserien ebenfalls im Bucket enthalten. Das wird dann uU. eine extreme Datenflut und wen interessiert noch ob vor 3 Jahren die Briefklappe betätigt wurde...
 
 > Instanz.0 --> SmartHome  
 > Instanz.1 --> Wetterstation  
 > Instanz.n --> ...  
 
-<sup>(\*)</sup> V2.x wird aktuell (noch) nicht unterstützt!   
    
 Da dies hier keine WiKi zur InfluxDB oder des ioBroker-Adapters ist, sei an dieser Stelle auf entsprechende anderweitige Quellen verwiesen zur allgemeinen Konfiguration oder Inbetriebnahme derer.
 
