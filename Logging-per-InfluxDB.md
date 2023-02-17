@@ -37,6 +37,6 @@ Das kommt auf die Art der Daten an. Permanente (z.B. eine Temperatur, die gibt e
 Bei einer Temperatur wäre dies allerdings kontraproduktiv, da diese wohl weder in der Wüste, noch am Nord-/Südpol 24 Stunden lang auf das Hundertstel Grad konstant bleiben wird (bei aktivierter #2 wird jede Wertänderung aufgezeichnet).
 4. Sollte man korrekt auf den Messwert anpassen. Die Automatik hat schon das ein oder andere mal versagt, was später zu Problemen führen kann. Obige drei Messwerte sind alle vom Typ "Nummer".
 5. bitte nicht nutzen! Es mag zwar nachher in Influx einfacher zu handeln sein, da ich aber schlecht wissen kann wie der Einzelne den Datenpunkt benennt, funktionieren alle Abfragen (auch das Statistik-Addon) nur mit der Default-Datenstruktur!
-Beispiel: Datenpunkt im ioBroker __javascript.0.Wetterstation.Aussentemperatur__ --> wird auch genau so ohne Verwendung des Alias in Influx angelegt.   
-Ihr tragt nun einen Alias ein wie bspw. "Aussentemperatur", "Außentemp", "Temperatur draußen"... --> dann wird er so in Influx angelegt, das Shell-Skript oder Statistik-Addon fragt aber in Influx dann *javascript.0.Wetterstation.Aussentemperatur* ab, was nicht funktionieren kann... 
+Beispiel: Datenpunkt im ioBroker __0_userdata.0.Wetterstation.Aussentemperatur__ --> wird auch genau so ohne Verwendung des Alias in Influx angelegt.   
+Ihr tragt nun einen Alias ein wie bspw. "Aussentemperatur", "Außentemp", "Temperatur draußen"... --> dann wird er so in Influx angelegt, das Shell-Skript oder Statistik-Addon fragt aber in Influx dann *0_userdata.0.Wetterstation.Aussentemperatur* ab, was nicht funktionieren kann... 
     
