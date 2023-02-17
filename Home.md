@@ -75,7 +75,7 @@ __Die mögliche Anzahl der Zusatzsensoren ist nicht durch das Skript begrenzt, s
 <sup>(1)</sup> sofern dies die Wetterstation unterstützt  
 <sup>(2)</sup> wird vom Shell-Skript berechnet / erzeugt   
 <sup>(3)</sup> bei Nutzung des Ecowitt-Protokolls vom Skript berechnet   
-<sup>(4)</sup> benötigt logging per [InfluxDB V1.x](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Logging-per-InfluxDB) + Aktivierung in der wetterstation.conf   
+<sup>(4)</sup> benötigt logging per [InfluxDB V1.x](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Logging-per-InfluxDB) (Shellskript-Versionen bis V2.x) oder InfluxDB V2.x (Shellskript-Versionen ab V3.x) + Aktivierung in der wetterstation.conf   
 
 Alternativ können als Option die Daten auch an [AWEKAS.at](https://www.awekas.at), [OpenSenseMap](https://opensensemap.org), [Windy](https://www.windy.com) und an [wetter.com](https://www.wetter.com) übertragen werden.   
 
