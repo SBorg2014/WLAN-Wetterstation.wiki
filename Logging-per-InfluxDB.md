@@ -13,6 +13,7 @@ Zumindest schon mal wenn man
  * Min/Max Außentemperatur Heute (0:00 Uhr bis 23:59 Uhr)
  * Min/Max Außentemperatur der letzten 24 Stunden (aktuelle Uhrzeit minus 24 Stunden)
  * Min/Max/Avg Außentemperatur vor einem Jahr  
+ * Windböe maximal
 
 haben möchte. Sicherheitshalber erwähne ich es: man kann natürlich bspw. Temperaturen vor einem Jahr erst haben, wenn man auch mindestens ein Jahr schon die Daten loggt...  
 Diese Daten stellen die Stationen nicht zur Verfügung und werden vom WLAN-Skript aus der InfluxDB ermittelt.
