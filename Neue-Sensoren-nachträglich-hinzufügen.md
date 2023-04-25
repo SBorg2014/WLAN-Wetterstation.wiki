@@ -10,3 +10,7 @@ Wurden die Sensoren bereits erfolgreich am Display/Gateway angemeldet (hier sei 
 ANZAHL_DP50=3
 ```
 Nun genügt noch ein `systemctl restart wetterstation` im Terminal und kurze Zeit später sollten die Messwerte in den neuen Datenpunkten eintreffen.
+
+---
+
+Gelegentlich (Ursache bis dato unbekannt) kann es vorkommen, dass, obwohl die Datenpunkte im ioBroker angelegt wurden und alles gut aussieht, nach dem Restart des Wetterstation-Skriptes keine Werte in die Datenpunkte geschrieben werden. Dies kann passieren wenn etliche Datenpunkte per Javascript gleichzeitig angelegt werden (und vermutlich der SimpleAPI-Adapter nicht korrekt mitbekommt). Hier hilft es den Web- und SimpleAPI-Adapter zu restarten (oder alternativ den kompletten ioBroker). Später, oder im laufenden Betrieb tritt der Fehler nicht mehr auf.
