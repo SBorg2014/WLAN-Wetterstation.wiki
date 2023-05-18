@@ -21,9 +21,9 @@ Nutzt man nun noch bspw. __Grafana__, braucht man *immer* eine Datenbank (=Influ
    
 ### Welche Datenpunkte muss ich mindestens loggen?
 Für derzeit alle Funktionen des Shell-Skriptes müssen zumindest (bei Default-Struktur)
- * javascript.0.Wetterstation.**Aussentemperatur**
- * javascript.0.Wetterstation.**Wind_max**
- * javascript.0.Wetterstation.**Regen_Tag**   
+ * 0_userdata.0.Wetterstation.**Aussentemperatur**
+ * 0_userdata.0.Wetterstation.**Wind_max**
+ * 0_userdata.0.Wetterstation.**Regen_Tag**   
 
 per Influx geloggt werden.   
    
@@ -41,3 +41,6 @@ Bei einer Temperatur wäre dies allerdings kontraproduktiv, da diese wohl weder 
 Beispiel: Datenpunkt im ioBroker __0_userdata.0.Wetterstation.Aussentemperatur__ --> wird auch genau so ohne Verwendung des Alias in Influx angelegt.   
 Ihr tragt nun einen Alias ein wie bspw. "Aussentemperatur", "Außentemp", "Temperatur draußen"... --> dann wird er so in Influx angelegt, das Shell-Skript oder Statistik-Addon fragt aber in Influx dann *0_userdata.0.Wetterstation.Aussentemperatur* ab, was nicht funktionieren kann... 
     
+   
+### Kann ich die Influx-Verbindung testen?
+Wenn in *Aussentemperatur* schon geloggt wurde, liefert ein `./wetterstation.sh --influx_test` (erst ab V3.1.0 verfügbar) bei bestandener Verbindung auch ein Ergebnis.
