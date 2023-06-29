@@ -7,6 +7,7 @@
 [Installation - OpenSenseMap (optional)](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---OpenSenseMap-(optional))<br/>
 [Installation - Windy (optional)](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---Windy-(optional))<br/>
 [Installation - Wetter.com (optional)](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---wetter.com-(optional))<br/>
+[Installation - WeatherObservationsWebsite (optional)](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation-WeatherObservationsWebsite-(optional))<br/>
 [Installation - Deinstallieren](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Deinstallieren-des-Projektes)<br/>
 [Neue(n) Sensor(en) hinzufügen](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Neue-Sensoren-nachtr%C3%A4glich-hinzuf%C3%BCgen)<br/>
 [Logging per InfluxDB (optional)](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Logging-per-InfluxDB)<br/>
