@@ -16,7 +16,4 @@ Den "AuthKey" und die "Site ID" tragen wir nun in die *wetterstation.conf* ein u
 
 Nun wird alle 6 Minuten (xx:00 Uhr, xx:06 Uhr, xx:12 Uhr,...,xx:54 Uhr) ein Datenpaket an WOW geschickt.
   
-  
 
-
-@work
