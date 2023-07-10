@@ -6,7 +6,13 @@ Diese werden wir später benötigen (WOW_AUTHKEY) und ist nötig damit Daten üb
   
 Bei **"Site Data Preferences"** müssen dann folgende Punkte aktiviert werden:  
 ![Setup](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/WOW%20Settings1.png)
-![Setup](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/WOW%20Settings2.png)
+![Setup](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/WOW%20Settings2.png)  
+Nun können wir die Stationsseite speichern und können diese im obigen Menü unter **"My Sites"** abrufen.
+
+Hier finden wir die 2. Angabe die wir für den Datenversand benötigen, die sogenannte "Site ID" (WOW_SITEID) [Beispiel: (6a571450-df53-e611-9401-0003ff5987fd)]:  
+![SiteID](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/WOW%20Settings3.png)  
+  
+  
 
 
 @work
