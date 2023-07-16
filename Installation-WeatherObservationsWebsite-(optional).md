@@ -5,7 +5,8 @@ Hier ist unter **"2. Site Details"** bei *"Authentication Key"* eine sechsstelli
 Diese werden wir später benötigen (WOW_AUTHKEY) und ist nötig damit Daten übertragen werden dürfen. Weitere Daten sind optional und können eingegeben werden.  
   
 Bei **"Site Data Preferences"** müssen dann folgende Punkte aktiviert werden:  
-![Setup](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/WOW%20Settings1.png)
+![Setup](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/WOW%20Settings1.png)  
+![Setup](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/WOW%20Settings1a.png)  
 ![Setup](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/WOW%20Settings2.png)  
 Nun können wir die Stationsseite speichern und können diese im obigen Menü unter **"My Sites"** abrufen.
 
