@@ -60,7 +60,7 @@ Bei Nutzung des "Ecowitt"-Protokolles:<br>
 In einigen Distributionen (zB. Debian im Proxmox-Container) ist in der Grundinstallation weder ein Userkonto angelegt, noch das Paket "sudo" installiert (was in diesem Fall auch nicht notwendig ist, denn ohne Userkonto wird als *root* gearbeitet). Es gibt **keinen** Grund ein oder im System als *root* zu betreiben/arbeiten! Ich empfehle **dringendst** ein Userkonto einzurichten:
 
 - "**sudo**" Paket nachinstallieren: **`apt-get install sudo`**
-- neuen User z.B. "**wetter**" anlegen: **`useradd -m wetter`** aufrufen und Passwort eintragen. Bei allen anderen Abfragen kann der leere Default mit Enter übernommen werden
+- neuen User z.B. "**wetter**" anlegen: **`adduser wetter`** aufrufen und Passwort eintragen. Bei allen anderen Abfragen kann der leere Default mit Enter übernommen werden
 - der User "**wetter**" muss der "**sudo**" Gruppe zugeordnet werden: **`usermod -aG sudo wetter`**
 - danach mit User "**wetter**" und vergebenem Passwort einloggen und mit der Installation fortfahren 
    
