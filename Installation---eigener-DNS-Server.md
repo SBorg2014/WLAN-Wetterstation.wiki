@@ -13,4 +13,5 @@ Nichts anderes macht auch die Wetterstation, nur eben mit anderer Adresse und IP
 Hier setzt nun der "Trick" an. Wir nutzen einen eigenen DNS-Server wie bspw. *dnsmasq* oder *Pi-hole*, um die Anfragen an Wunderground/Ecowitt nicht mehr ins WWW zu lassen, sondern "verbiegen" sie in unser eigens Netzwerk auf unseren eigenen Wetterdienst-Server (oder einfach ausgedrückt auf den Rechner, auf dem das WLAN-Wetterstationskript läuft).
 
 Für Pi-hole hat **XxJooO** freundlicherweise eine sehr ausführliche Beschreibung erstellt: [ioBroker-Forum](https://forum.iobroker.net/topic/41901/wlan-wetterstation-sborg-alternative-installation)
-
+  
+Da Ports kleiner als 1024 idR. root-Rechte benötigen und wir durch das "verbiegen" Port 80 nutzen müssen, kann man mittels `sudo setcap CAP_NET_BIND_SERVICE=+eip /usr/bin/nc.openbsd` auch dem normalen User den Port zugänglich machen. Dies sollte aber nur auf internen Rechnern erfolgen, keinesfalls für Systeme die über das Internet erreichbar sind!
