@@ -109,4 +109,6 @@ Wer seine Daten auf OpenSenseMap bereitstellen möchte, dem wird hier geholfen: 
 Wer seine Daten auf Windy bereitstellen möchte, dem wird hier geholfen: [Windy-Installation](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---Windy)<br/>
 Wer seine Daten auf Wetter.com bereitstellen möchte, dem wird hier geholfen: [wetter.com-Installation](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation---wetter.com-(optional))<br/>
 Wer seine Daten auf AWEKAS.at bereitstellen möchte, dem wird hier geholfen: [AWEKAS.at-Installation](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation-AWEKAS.at-(optional))<br/>
+Wer seine Daten auf WeatherObservationsWebsite bereitstellen möchte, dem wird hier geholfen: [WeatherObservationsWebsite-Installation](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation-WeatherObservationsWebsite-(optional))<br/>
+
 
