@@ -32,6 +32,7 @@ Folgende Parameter sind den eigenen Gegebenheiten einzustellen (Parameter in Kle
 - **OpenSenseMap** (optional): siehe bei Installation OpenSenseMap
 - **Windy** (optional): siehe bei Installation Windy
 - **AWEKAS** (optional): siehe bei Installation AWEKAS
+- **WeatherObservationsWebsite (WOW)** (optional): siehe bei Installation WeatherObservationsWebsite 
 
 
 <br />
