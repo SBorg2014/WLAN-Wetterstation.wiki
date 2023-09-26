@@ -53,8 +53,9 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/
    
 **Zusatzsensoren (mittels Station oder Gateway DP1500/DP2000/GW1000/GW2000A):**
 - bis zu 8 Stück DP10/WN35 Blattfeuchte-Sensoren
+- bis zu 8 Stück DP30/WN31 Temperaturen-Sensoren
 - ein DP40/WH32 (bzw. WH26) Außentemperatur- und Luftfeuchtigkeitssensor
-- bis zu 8 Stück DP50/WH31 Temperatur-/Luftfeuchtigkeit-Sensoren
+- bis zu 8 Stück DP50/WH31A Temperatur-/Luftfeuchtigkeit-Sensoren
 - ein DP60/WH57 Blitzsensor
 - bis zu 4 Stück DP70/WH55 Wasserleckage-Sensoren
 - bis zu 8 Stück DP100/WH51 Bodenfeuchte-Sensoren
