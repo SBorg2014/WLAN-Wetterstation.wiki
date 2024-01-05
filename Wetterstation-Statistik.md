@@ -19,7 +19,7 @@ Wir können das Skript nun starten und die Datenpunkte werden im angegebenen Ord
 Die Datenpunkte im Einzelnen:
  1. **Control** - zeigt einige Informationen an und dient zur weiteren Konfiguration des Skriptes (Einstellungen die man ggf. öfters ändert oder zB. über die VIS verändern möchte). ***Änderungen werden aus Sicherheitsgründen erst zum Schedule ausgeführt!*** Sonst ein falscher Klick und die Daten wären sofort weg...<br>![Datenpunktordner Control](https://github.com/SBorg2014/WLAN-Wetterstation/blob/master/Bilder/Wetterstatistik_DP_Control.png)<br>
   1.1. *AutoDelete_Data* - **[Zahl: 0...n]** wann sollen Daten in **Data** (siehe Punkt 2.) gelöscht werden? (Beispiel 36 wären also nach 3 Jahren). Man sollte mindestens 12 Monate vorhalten, Erklärung warum folgt weiter unten.<br>
-  1.2. *AutoReset_Jahresstatistik* - **[Zahl: 0,1,2]** was soll am 01.01. des Jahres mit den Statiskdaten passieren?<br>
+  1.2. *AutoReset_Jahresstatistik* - **[Zahl: 0,1,2]** was soll am 01.01. des Jahres mit den Statistikdaten passieren?<br>
      `0 = Aus | die Daten werden einfach fortlaufend weitergeführt`<br> 
      `1 = Ein | die Werte werden "genullt" und ggf. (zB. Höchst-/Tiefstwert) auf Extreme gesetzt, damit dann wieder korrekte Höchst-/Tiefstwerte oä. ermittelt werden können`<br>
      `2 = Ein+Backup | wie 1, nur werden zusätzlich Daten in einer Jahresstatistik gespeichert`<br>
