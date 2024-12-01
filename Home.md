@@ -15,7 +15,7 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/
 * Luftfeuchtigkeit Innen
 * Luftfeuchtigkeit Außen
 * Höhe der Wolkenbasis <sup>(2)</sup>
-* Wetterwarnungen Schwüle, Tau/Nebel und Reif <sup>(2)</sup>
+* Wetterwarnungen für Schwüle, Tau/Nebel und Reif <sup>(2)</sup>
 * Windgeschwindigkeit
 * Windgeschwindigkeit maximal <sup>(1) oder (2)[benötigt aber (4)]</sup>
 * Windgeschwindigkeit &#248; der letzten 10 Minuten <sup>(1) oder (2)</sup>
@@ -65,9 +65,9 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/
 - ein WH31 (bzw. WH25) Sensor
 - ein WS90 "Wittboy" Sensor
 - BRESSER®
-  * bis zu 4 Stück<sup>(1)</sup> _BRESSER® Thermo-/Hygro-Sensor 7 Kanal_ #7009999
+  * bis zu 4 Stück<sup>(5)</sup> _BRESSER® Thermo-/Hygro-Sensor 7 Kanal_ #7009999
   
-<br>*<sup>(1)</sup> durch das verwendete Wunderground-Protokoll limitiert<br>
+<br>*<sup>(5)</sup> durch das verwendete Wunderground-Protokoll limitiert<br>
 __Die mögliche Anzahl der Zusatzsensoren ist nicht durch das Skript begrenzt, sondern wird vom Display und/oder Gateway bestimmt.__*
 <br><br> 
    
