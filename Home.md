@@ -58,7 +58,7 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/
 - bis zu 8 Stück DP50/WH31A Temperatur-/Luftfeuchtigkeit-Sensoren
 - ein DP60/WH57 Blitzsensor
 - bis zu 4 Stück DP70/WH55 Wasserleckage-Sensoren
-- bis zu 8 Stück DP100/WH51[L] Bodenfeuchte-Sensoren
+- bis zu 16 Stück DP100/WH51[L] Bodenfeuchte-Sensoren
 - bis zu 4 Stück DP200/WH43 PM2.5 Feinstaub-Sensoren  
 - ein DP250/WH45 5-In-1 CO2 / PM2.5 / PM10 / Temperatur / Luftfeuchte Innenraumsensor
 - ein DP300/WS68 Solarunterstütztes Anemometer mit UV-Lichtsensor
