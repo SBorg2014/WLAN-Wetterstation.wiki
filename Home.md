@@ -15,7 +15,7 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/
 * Luftfeuchtigkeit Innen
 * Luftfeuchtigkeit Außen
 * Höhe der Wolkenbasis <sup>(2)</sup>
-* (Wasserdampf-)Drucksättigungsdefizit VPD
+* (Wasserdampf-)Drucksättigungsdefizit VPD <sup>(1)</sup>
 * Wetterwarnungen für Schwüle, Tau/Nebel und Reif <sup>(2)</sup>
 * Windgeschwindigkeit
 * Windgeschwindigkeit maximal <sup>(1) oder (2)[benötigt aber (4)]</sup>
@@ -74,7 +74,7 @@ __Die mögliche Anzahl der Zusatzsensoren ist nicht durch das Skript begrenzt, s
    
 ***   
       
-<sup>(1)</sup> sofern dies die Wetterstation unterstützt  
+<sup>(1)</sup> sofern dies die Wetterstation/Gateway unterstützt  
 <sup>(2)</sup> wird vom Shell-Skript berechnet / erzeugt   
 <sup>(3)</sup> bei Nutzung des Ecowitt-Protokolls vom Skript berechnet   
 <sup>(4)</sup> benötigt logging per [InfluxDB V2.x](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Logging-per-InfluxDB) + Aktivierung in der wetterstation.conf   
