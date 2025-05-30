@@ -15,6 +15,7 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/
 * Luftfeuchtigkeit Innen
 * Luftfeuchtigkeit Außen
 * Höhe der Wolkenbasis <sup>(2)</sup>
+* (Wasserdampf-)Drucksättigungsdefizit VPD
 * Wetterwarnungen für Schwüle, Tau/Nebel und Reif <sup>(2)</sup>
 * Windgeschwindigkeit
 * Windgeschwindigkeit maximal <sup>(1) oder (2)[benötigt aber (4)]</sup>
