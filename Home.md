@@ -52,7 +52,7 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/
 * Vorjahreswerte von Regenmenge, Sonnenscheindauer und Solarenergie <sup>(2)</sup>   
 * Durchschnittstemperatur und Regenmenge des meteorologischen Sommers (01.06. - 31.08.) <sup>(4)</sup>      
    
-**Zusatzsensoren (mittels Station oder Gateway DP1500/DP2000/GW1000/GW2000A):**
+**Zusatzsensoren (mittels Station oder Gateway DP1500/DP2000/GW1000/GW2000A/GW3000A):**
 - bis zu 8 Stück DP10/WN35 Blattfeuchte-Sensoren
 - bis zu 8 Stück DP30/WH31 Temperaturen-Sensoren
 - ein DP40/WH32 (bzw. WH26) Außentemperatur- und Luftfeuchtigkeitssensor
