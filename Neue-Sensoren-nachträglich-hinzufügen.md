@@ -1,4 +1,4 @@
-Falls im Javascript-Adapter das *wetterstation.js*-Skript (oder wie ihr es genannt hattet) zum Anlegen der Datenpunkte im ioB nicht mehr vorhanden ist, zuerst aktuelle Version von GitHub laden und wieder im Javascript-Adapter wieder neu anlegen und den Inhalt der *wetterstation.js* einfügen. <br>
+Falls im Javascript-Adapter das *wetterstation.js*-Skript (oder wie ihr es genannt hattet) zum Anlegen der Datenpunkte im ioB nicht mehr vorhanden ist, zuerst aktuelle Version von GitHub laden und wieder im Javascript-Adapter neu anlegen und den Inhalt der *wetterstation.js* einfügen. <br>
 Nun die Anzahl der entsprechenden Sensoren im Skript eintragen (zB. sind 3x DH50 ganz neu hinzugekommen): 
 ```
 let DP50  = 3;  // Anzahl der DP50/WH31 Sensoren  (max. 8 Stück)
