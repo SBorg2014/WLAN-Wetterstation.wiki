@@ -28,6 +28,7 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/
 * Luftdruck relativ
 * Luftdrucktendenz <sup>(2)</sup>
 * Regenrate pro Stunde
+* Regenereignis <sup>(6)</sup>
 * Regenstatus <sup>(2)</sup>
 * letztes Regenereignis und -menge <sup>(2)</sup>
 * Regenmenge Tag
@@ -64,6 +65,8 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/
 - ein DP250/WH45 5-In-1 CO2 / PM2.5 / PM10 / Temperatur / Luftfeuchte Innenraumsensor
 - ein DP300/WS68 Solarunterstütztes Anemometer mit UV-Lichtsensor
 - ein WH31 (bzw. WH25) Sensor
+- ein WH40H Sensor
+- ein WS80 Sensor
 - ein WS90 "Wittboy" Sensor
 - BRESSER®
   * bis zu 4 Stück<sup>(5)</sup> _BRESSER® Thermo-/Hygro-Sensor 7 Kanal_ #7009999
@@ -78,7 +81,7 @@ __Die mögliche Anzahl der Zusatzsensoren ist nicht durch das Skript begrenzt, s
 <sup>(2)</sup> wird vom Shell-Skript berechnet / erzeugt   
 <sup>(3)</sup> bei Nutzung des Ecowitt-Protokolls vom Skript berechnet   
 <sup>(4)</sup> benötigt logging per [InfluxDB V2.x](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Logging-per-InfluxDB) + Aktivierung in der wetterstation.conf   
-
+<sup>(6)</sup> nur möglich bei Regensensoren auf Piezo-Basis (WS80/WS90) und Unterstützung durch deren Firmware
 Alternativ können als Option die Daten auch an [AWEKAS.at](https://www.awekas.at), [OpenSenseMap](https://opensensemap.org), [Windy](https://www.windy.com), [WeatherObservationsWebsite (WOW)](https://wow.metoffice.gov.uk/) und an [wetter.com](https://www.wetter.com) übertragen werden.   
 
 [weiter zur Installation](https://github.com/SBorg2014/WLAN-Wetterstation/wiki/Installation)
