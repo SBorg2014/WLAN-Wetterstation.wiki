@@ -58,6 +58,7 @@ Mit diesem Projekt ist es möglich die Wetterdaten einer WLAN-Wetterstation und/
 - bis zu 8 Stück DP30/WH31 Temperaturen-Sensoren
 - ein DP40/WH32 (bzw. WH26) Außentemperatur- und Luftfeuchtigkeitssensor
 - bis zu 8 Stück DP50/WH31A Temperatur-/Luftfeuchtigkeit-Sensoren
+- bis zu 16 Stück WH52 Bodenfeuchte-/Temperatur-/EC-Sensoren
 - ein DP60/WH57 Blitzsensor
 - bis zu 4 Stück DP70/WH55 Wasserleckage-Sensoren
 - bis zu 16 Stück DP100/WH51[L] Bodenfeuchte-Sensoren
