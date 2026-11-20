@@ -1,0 +1,4 @@
+Falls im Installationsverzeichnis eine Datei mit dem Namen `wetterdata_forward.sh` (muss ausführbar sein) liegt, wird diese ab der Version V3.8.0 automatisch bei jedem empfangenen Datenpaket ausgeführt. Die Beispieldatei würde nach umbenennen und ändern auf die korrekte URL das komplette Datenpaket (RAW) dort hinschicken. Im Beispiel ein PWS-Dashboard.
+Oder man publisht einzelne Werte an einen MQTT-Server, oder Daten direkt an einen ESP und zeigt diese mittels Display/E-Ink etc. an, oder...
+> [!CAUTION]
+> Zum Ausführen der `wetterdata_forward.sh` wird das Skript verlassen. Sollte dort ein Fehler vorhanden sein und das Skript nicht mehr ordnungsgemäß beendet werden, wird auch das Wetterskript nicht mehr weiter fortgeführt!  
